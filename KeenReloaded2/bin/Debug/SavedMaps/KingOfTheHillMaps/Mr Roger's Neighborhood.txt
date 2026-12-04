@@ -241,7 +241,7 @@ keen6_industrial_pole_middle|3936|2841|12|32|15|keen6_industrial_pole_middle|MID
 keen6_industrial_pole_middle|3936|2871|12|32|15|keen6_industrial_pole_middle|MIDDLE|KEEN6_INDUSTRIAL
 keen6_transporter|2056|2339|96|128|15|1|2|40
 keen6_transporter|2289|2339|96|128|15|2|1|40
-point_based_mirage_hill|509|2232|324|256|15|[750,1650,1300,1850,1400,2240,2500,2240,2500,1400,2400,450,1400,2640,509,2232]|20|1000|100|5000
+point_based_mirage_hill|509|2232|324|256|15|[750,1650,1300,1850,1400,2240,2500,2240,2400,1400,2350,450,1400,2640,509,2232]|20|1000|100|5000
 keen6_door|2100|2128|124|126|16|KEEN6|2|1
 keen6_door|2049|2339|124|126|16|KEEN6|1|2
 random_item_generator_closed|60|2770|124|92|18|2000

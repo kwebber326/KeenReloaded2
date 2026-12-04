@@ -1,7 +1,9 @@
 765|717
-keen4_no_diving|733|88|32|32|keen4_no_diving.bmp|False|0
-keen4_no_diving|354|685|32|32|keen4_no_diving.bmp|False|0
-keen4_no_diving|101|95|32|32|keen4_no_diving.bmp|False|0
+keen4_no_diving|733|88|32|32|keen4_no_diving|False|0
+keen4_no_diving|354|685|32|32|keen4_no_diving|False|0
+keen4_no_diving|101|95|32|32|keen4_no_diving|False|0
+keen6_outer_space_bg5|127|275|64|32|keen6_outer_space_bg5|False|0
+keen6_world_map_planet_ground_plain|120|228|32|32|keen6_world_map_planet_ground_plain|False|0
 keen4_village_c1|178|499|112|80|10|test level|testing|Secret of the Oracle|aliens.wav|a3e8fde2-aaa4-4c31-a49f-e85cb551575b|[34,16,32,48]|[0,0,33,80,64,0,48,80,32,66,31,12]|[]|NORMAL
 keen4_village_c1|409|488|112|80|10|test level|testing|Secret of the Oracle|aliens.wav|07def0bd-6a1f-492a-85c4-c820f0db9ded|[34,16,32,48]|[0,0,33,80,64,0,48,80,32,66,31,12]|[]|ROTATE_180
 keen4_village_c1|427|287|112|80|10|test level||Secret of the Oracle|aliens.wav|4f6df485-fad4-418c-868e-670790dfb06b|[34,16,32,48]|[0,0,33,80,64,0,48,80,32,66,31,12]|[]|ROTATE_LEFT_90
