@@ -344,10 +344,10 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
                     _sprite = spriteSet[_currentWalkSprite];
                     break;
                 case BipState.LOOKING:
-                    _sprite = Properties.Resources.keen6_bip_look;
+                    _sprite = SpriteSheet.SpriteSheet.BipLook;
                     break;
                 case BipState.SQUASHED:
-                    _sprite = Properties.Resources.keen6_bip_squashed;
+                    _sprite = SpriteSheet.SpriteSheet.BipSquashed;
                     break;
             }
         }

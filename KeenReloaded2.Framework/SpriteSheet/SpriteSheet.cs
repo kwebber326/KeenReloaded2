@@ -2502,6 +2502,62 @@ namespace KeenReloaded2.Framework.SpriteSheet
             }
         }
 
+        private static Image _bipShipLeft;
+
+        public static Image BipShipLeft
+        {
+            get
+            {
+                if (_bipShipLeft == null)
+                {
+                    _bipShipLeft = Properties.Resources.keen6_bip_ship_left;
+                }
+                return _bipShipLeft;
+            }
+        }
+
+        private static Image _bipShipRight;
+
+        public static Image BipShipRight
+        {
+            get
+            {
+                if (_bipShipRight == null)
+                {
+                    _bipShipRight = Properties.Resources.keen6_bip_ship_right;
+                }
+                return _bipShipRight;
+            }
+        }
+
+        private static Image _bipShipDestroyedLeft;
+
+        public static Image BipShipDestroyedLeft
+        {
+            get
+            {
+                if (_bipShipDestroyedLeft == null)
+                {
+                    _bipShipDestroyedLeft = Properties.Resources.keen6_bip_ship_destroyed_left;
+                }
+                return _bipShipDestroyedLeft;
+            }
+        }
+
+        private static Image _bipShipDestroyedRight;
+
+        public static Image BipShipDestroyedRight
+        {
+            get
+            {
+                if (_bipShipDestroyedRight == null)
+                {
+                    _bipShipDestroyedRight = Properties.Resources.keen6_bip_ship_destroyed_right;
+                }
+                return _bipShipDestroyedRight;
+            }
+        }
+
         #endregion
 
         #region Keen 6 Bip
@@ -2543,6 +2599,150 @@ namespace KeenReloaded2.Framework.SpriteSheet
                     };
                 }
                 return _bipRightImages;
+            }
+        }
+
+        private static Image _bipLook;
+
+        public static Image BipLook
+        {
+            get
+            {
+                if (_bipLook == null)
+                {
+                    _bipLook = Properties.Resources.keen6_bip_look;
+                }
+                return _bipLook;
+            }
+        }
+
+        private static Image _bipSquashed;
+
+        public static Image BipSquashed
+        {
+            get
+            {
+                if (_bipSquashed == null)
+                {
+                    _bipSquashed = Properties.Resources.keen6_bip_squashed;
+                }
+                return _bipSquashed;
+            }
+        }
+
+        #endregion
+
+        #region Keen 6 Bip Platform Operator
+
+        private static Image _bipPlatformOperatorDown;
+
+        public static Image BipPlatformOperatorDown
+        {
+            get
+            {
+                if (_bipPlatformOperatorDown == null)
+                {
+                    _bipPlatformOperatorDown = Properties.Resources.keen6_bip_platform_down;
+                }
+                return _bipPlatformOperatorDown;
+            }
+        }
+
+        private static Image _bipPlatformOperatorUp;
+
+        public static Image BipPlatformOperatorUp
+        {
+            get
+            {
+                if (_bipPlatformOperatorUp == null)
+                {
+                    _bipPlatformOperatorUp = Properties.Resources.keen6_bip_platform_up;
+                }
+                return _bipPlatformOperatorUp;
+            }
+        }
+
+        private static Image _bipPlatformOperatorLeft;
+
+        public static Image BipPlatformOperatorLeft
+        {
+            get
+            {
+                if (_bipPlatformOperatorLeft == null)
+                {
+                    _bipPlatformOperatorLeft = Properties.Resources.keen6_bip_platform_left;
+                }
+                return _bipPlatformOperatorLeft;
+            }
+        }
+
+        private static Image _bipPlatformOperatorRight;
+
+        public static Image BipPlatformOperatorRight
+        {
+            get
+            {
+                if (_bipPlatformOperatorRight == null)
+                {
+                    _bipPlatformOperatorRight = Properties.Resources.keen6_bip_platform_right;
+                }
+                return _bipPlatformOperatorRight;
+            }
+        }
+
+        private static Image _bipPlatformOperatorUpLeft;
+
+        public static Image BipPlatformOperatorUpLeft
+        {
+            get
+            {
+                if (_bipPlatformOperatorUpLeft == null)
+                {
+                    _bipPlatformOperatorUpLeft = Properties.Resources.keen6_bip_platform_up_left;
+                }
+                return _bipPlatformOperatorUpLeft;
+            }
+        }
+
+        private static Image _bipPlatformOperatorUpRight;
+
+        public static Image BipPlatformOperatorUpRight
+        {
+            get
+            {
+                if (_bipPlatformOperatorUpRight == null)
+                {
+                    _bipPlatformOperatorUpRight = Properties.Resources.keen6_bip_platform_up_right;
+                }
+                return _bipPlatformOperatorUpRight;
+            }
+        }
+
+        private static Image _bipPlatformOperatorDownLeft;
+
+        public static Image BipPlatformOperatorDownLeft
+        {
+            get
+            {
+                if (_bipPlatformOperatorDownLeft == null)
+                {
+                    _bipPlatformOperatorDownLeft = Properties.Resources.keen6_bip_platform_down_left;
+                }
+                return _bipPlatformOperatorDownLeft;
+            }
+        }
+
+        private static Image _bipPlatformOperatorDownRight;
+
+        public static Image BipPlatformOperatorDownRight
+        {
+            get
+            {
+                if (_bipPlatformOperatorDownRight == null)
+                {
+                    _bipPlatformOperatorDownRight = Properties.Resources.keen6_bip_platform_down_right;
+                }
+                return _bipPlatformOperatorDownRight;
             }
         }
 

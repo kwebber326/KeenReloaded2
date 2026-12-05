@@ -375,8 +375,8 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
             {
                 case BipShipState.FLYING:
                     _sprite = _direction == Enums.Direction.LEFT
-                        ? Properties.Resources.keen6_bip_ship_left
-                        : Properties.Resources.keen6_bip_ship_right;
+                        ? SpriteSheet.SpriteSheet.BipShipLeft
+                        : SpriteSheet.SpriteSheet.BipShipRight;
                     break;
                 case BipShipState.TURNING:
                     var spriteSet = _direction == Enums.Direction.LEFT ? _turnRightSprites : _turnLeftSprites;
@@ -385,8 +385,8 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
                     break;
                 case BipShipState.DESTROYED:
                     _sprite = _direction == Enums.Direction.LEFT
-                      ? Properties.Resources.keen6_bip_ship_destroyed_left
-                      : Properties.Resources.keen6_bip_ship_destroyed_right;
+                      ? SpriteSheet.SpriteSheet.BipShipDestroyedLeft
+                      : SpriteSheet.SpriteSheet.BipShipDestroyedRight;
                     break;
             }
         }

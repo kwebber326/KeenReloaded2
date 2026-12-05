@@ -47,21 +47,21 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
             {
                 case Direction.DOWN:
                 default:
-                    return Properties.Resources.keen6_bip_platform_down;
+                    return SpriteSheet.SpriteSheet.BipPlatformOperatorDown;
                 case Direction.UP:
-                    return Properties.Resources.keen6_bip_platform_up;
+                    return SpriteSheet.SpriteSheet.BipPlatformOperatorUp;
                 case Direction.LEFT:
-                    return Properties.Resources.keen6_bip_platform_left;
+                    return SpriteSheet.SpriteSheet.BipPlatformOperatorLeft;
                 case Direction.RIGHT:
-                    return Properties.Resources.keen6_bip_platform_right;
+                    return SpriteSheet.SpriteSheet.BipPlatformOperatorRight;
                 case Direction.UP_LEFT:
-                    return Properties.Resources.keen6_bip_platform_up_left;
+                    return SpriteSheet.SpriteSheet.BipPlatformOperatorUpLeft;
                 case Direction.UP_RIGHT:
-                    return Properties.Resources.keen6_bip_platform_up_right;
+                    return SpriteSheet.SpriteSheet.BipPlatformOperatorUpRight;
                 case Direction.DOWN_LEFT:
-                    return Properties.Resources.keen6_bip_platform_down_left;
+                    return SpriteSheet.SpriteSheet.BipPlatformOperatorDownLeft;
                 case Direction.DOWN_RIGHT:
-                    return Properties.Resources.keen6_bip_platform_down_right;
+                    return SpriteSheet.SpriteSheet.BipPlatformOperatorDownRight;
             }
         }
 
