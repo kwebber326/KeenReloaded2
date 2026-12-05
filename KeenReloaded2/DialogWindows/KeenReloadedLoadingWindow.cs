@@ -2,6 +2,7 @@
 using KeenReloaded2.Entities;
 using KeenReloaded2.Framework.GameEntities.Animations;
 using KeenReloaded2.Framework.GameEventArgs;
+using KeenReloaded2.Framework.SpriteSheet;
 using KeenReloaded2.Utilities;
 using System;
 using System.Collections.Generic;
@@ -102,7 +103,7 @@ namespace KeenReloaded2.DialogWindows
             EnableTextWrapping();
             base.KeenReloadedMessageWindow_Load(this, EventArgs.Empty);
             string sound = this.GetSoundFromEpisode(episode);
-            pbLoadingImage.Image = Properties.Resources.Keen_level_entry1;
+            pbLoadingImage.Image = SpriteSheet.KeenLevelEntryImages[0];
             this.soundPlayer1.MuteMusic();
             
             this.PublishSoundPlayEvent(sound);
@@ -194,15 +195,7 @@ namespace KeenReloaded2.DialogWindows
 
         private void InitializeAnimation()
         {
-            _keenAnimation = new Animation(new List<Image>
-            {
-                Properties.Resources.Keen_level_entry1,
-                Properties.Resources.Keen_level_entry2,
-                Properties.Resources.Keen_level_entry3,
-                Properties.Resources.Keen_level_entry4,
-                Properties.Resources.Keen_level_entry6,
-                Properties.Resources.Keen_level_entry7,
-            }, 200, false);
+            _keenAnimation = new Animation(SpriteSheet.KeenLevelEntryImages, 200, false);
             _keenAnimation.AnimationMoveNext += _keenAnimation_AnimationMoveNext;
             _keenAnimation.AnimationEnd += _keenAnimation_AnimationEnd;
             _keenAnimation.Start();

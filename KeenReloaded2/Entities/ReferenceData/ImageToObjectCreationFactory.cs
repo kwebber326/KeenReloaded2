@@ -35,7 +35,7 @@ namespace KeenReloaded2.Entities.ReferenceData
     public static class ImageToObjectCreationFactory
     {
         #region tile type dictionary
-        private static Dictionary<Type, List<string>> _tileTypeDictionary = new Dictionary<Type, List<string>>()
+        private static readonly Dictionary<Type, List<string>> _tileTypeDictionary = new Dictionary<Type, List<string>>()
             {
                 {
                     typeof(CeilingTile),
@@ -227,7 +227,7 @@ namespace KeenReloaded2.Entities.ReferenceData
         #endregion
 
         #region point type dictionary
-        private static Dictionary<string, PointItemType> _pointImageTypeDict = new Dictionary<string, PointItemType>()
+        private static readonly Dictionary<string, PointItemType> _pointImageTypeDict = new Dictionary<string, PointItemType>()
         {
             { nameof(Properties.Resources.keen4_shikadi_soda1), PointItemType.KEEN4_SHIKADI_SODA },
             { nameof(Properties.Resources.keen4_three_tooth_gum1), PointItemType.KEEN4_THREE_TOOTH_GUM },
@@ -5350,7 +5350,7 @@ namespace KeenReloaded2.Entities.ReferenceData
         }
 
         #region reference data
-        private static Dictionary<string, MapMakerObject> _imageObjectMapping = GetBackgroundObjectData();
+        private static readonly Dictionary<string, MapMakerObject> _imageObjectMapping = GetBackgroundObjectData();
 
         #endregion
 

@@ -3919,6 +3919,20 @@ namespace KeenReloaded2.Framework.SpriteSheet
         }
         #endregion
 
+        #region Level Entry
+
+        public static readonly List<Image> KeenLevelEntryImages = new List<Image>()
+        {
+                Properties.Resources.Keen_level_entry1,
+                Properties.Resources.Keen_level_entry2,
+                Properties.Resources.Keen_level_entry3,
+                Properties.Resources.Keen_level_entry4,
+                Properties.Resources.Keen_level_entry6,
+                Properties.Resources.Keen_level_entry7,
+        };
         #endregion
+
+        #endregion
+
     }
 }

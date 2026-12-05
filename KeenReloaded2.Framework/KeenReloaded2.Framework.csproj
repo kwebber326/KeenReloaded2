@@ -6809,5 +6809,23 @@
   <ItemGroup>
     <None Include="Resources\keen6_cloud_large2.png" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Keen_level_entry7.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Keen_level_entry6.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Keen_level_entry4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Keen_level_entry3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Keen_level_entry2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Keen_level_entry1.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
