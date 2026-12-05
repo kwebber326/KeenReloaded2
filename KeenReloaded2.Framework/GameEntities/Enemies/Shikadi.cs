@@ -476,8 +476,8 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
                     break;
                 case ShikadiState.FIRING:
                     _sprite = _direction == Enums.Direction.LEFT
-                      ? Properties.Resources.keen5_standard_shikadi_shoot_left
-                      : Properties.Resources.keen5_standard_shikadi_shoot_right;
+                      ? SpriteSheet.SpriteSheet.ShikadiShootLeft
+                      : SpriteSheet.SpriteSheet.ShikadiShootRight;
                     break;
             }
 

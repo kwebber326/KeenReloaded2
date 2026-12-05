@@ -28,7 +28,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
 
         private void Initialize()
         {
-            _sprite = Properties.Resources.keen6_nospike_confused;
+            _sprite = SpriteSheet.SpriteSheet.NospikeQuestionMark;
         }
 
         public void Update()

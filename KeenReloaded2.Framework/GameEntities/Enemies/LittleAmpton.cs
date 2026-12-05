@@ -32,27 +32,12 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
         private Dictionary<int, Image> _calibrateStateSprites = SpriteSheet.SpriteSheet.Keen5LittleAmptonCalibrationImages;
 
         private int _currentMoveSprite;
-        private Image[] _moveLeftSprites = new Image[]{
-            Properties.Resources.keen5_little_ampton_left1,
-            Properties.Resources.keen5_little_ampton_left2,
-            Properties.Resources.keen5_little_ampton_left3,
-            Properties.Resources.keen5_little_ampton_left4
-        };
+        private Image[] _moveLeftSprites = SpriteSheet.SpriteSheet.LittleAmptonMoveLeftImages;
 
-        private Image[] _moveRightSprites = new Image[]{
-            Properties.Resources.keen5_little_ampton_right1,
-            Properties.Resources.keen5_little_ampton_right2,
-            Properties.Resources.keen5_little_ampton_right3,
-            Properties.Resources.keen5_little_ampton_right4
-        };
+        private Image[] _moveRightSprites = SpriteSheet.SpriteSheet.LittleAmptonMoveRightImages;
 
         private int _currentStunnedSprite;
-        private Image[] _stunnedSprites = new Image[]{
-            Properties.Resources.keen5_little_ampton_stunned1,
-            Properties.Resources.keen5_little_ampton_stunned2,
-            Properties.Resources.keen5_little_ampton_stunned3,
-            Properties.Resources.keen5_little_ampton_stunned4
-        };
+        private Image[] _stunnedSprites = SpriteSheet.SpriteSheet.LittleAmptonStunnedImages;
         private Enums.Direction _direction;
         private CommanderKeen _keen;
 
@@ -548,7 +533,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
             switch (_state)
             {
                 case LittleAmptonState.ON_POLE:
-                    _sprite = Properties.Resources.keen5_little_ampton_pole;
+                    _sprite = SpriteSheet.SpriteSheet.LittleAmptonPole;
                     break;
                 case LittleAmptonState.MOVING:
                     var spriteSet = this.Direction == Enums.Direction.LEFT ? _moveLeftSprites : _moveRightSprites;
@@ -559,7 +544,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
                     _sprite = spriteSet[_currentMoveSprite];
                     break;
                 case LittleAmptonState.LOOKING:
-                    _sprite = Properties.Resources.keen5_little_ampton_look;
+                    _sprite = SpriteSheet.SpriteSheet.LittleAmptonLook;
                     break;
                 case LittleAmptonState.STUNNED:
                     if (_currentStunnedSprite >= _stunnedSprites.Length)

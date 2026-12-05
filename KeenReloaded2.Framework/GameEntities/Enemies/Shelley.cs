@@ -20,33 +20,13 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
         private const int MOVE_SPRITE_CHANGE_DELAY = 2;
         private int _currentMoveSpriteChangeDelayTick;
         private int _currentMoveSprite;
-        private readonly Image[] _moveLeftSprites = new Image[]
-        {
-            Properties.Resources.keen5_shelley_left1,
-            Properties.Resources.keen5_shelley_left2,
-            Properties.Resources.keen5_shelley_left3,
-            Properties.Resources.keen5_shelley_left4
-        };
+        private readonly Image[] _moveLeftSprites = SpriteSheet.SpriteSheet.ShelleyMoveLeftImages;
 
-        private readonly Image[] _moveRightSprites = new Image[]
-        {
-            Properties.Resources.keen5_shelley_right1,
-            Properties.Resources.keen5_shelley_right2,
-            Properties.Resources.keen5_shelley_right3,
-            Properties.Resources.keen5_shelley_right4
-        };
+        private readonly Image[] _moveRightSprites = SpriteSheet.SpriteSheet.ShelleyMoveRightImages;
 
-        private readonly Image[] _jumpLeftSprites = new Image[]
-        {
-            Properties.Resources.keen5_shelley_jump_left1,
-            Properties.Resources.keen5_shelley_jump_left2
-        };
+        private readonly Image[] _jumpLeftSprites = SpriteSheet.SpriteSheet.ShelleyJumpLeftImages;
 
-        private readonly Image[] _jumpRightSprites = new Image[]
-        {
-            Properties.Resources.keen5_shelley_jump_right1,
-            Properties.Resources.keen5_shelley_jump_right2
-        };
+        private readonly Image[] _jumpRightSprites = SpriteSheet.SpriteSheet.ShelleyJumpRightImages;
         private readonly int _zIndex;
         private Direction _direction;
         private const int FALL_VELOCITY = 20;
@@ -249,8 +229,8 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
             {
                 this.State = ShelleyState.LOOKING;
                 _sprite = this.Direction == Enums.Direction.LEFT
-                    ? Properties.Resources.keen5_shelley_left4
-                    : Properties.Resources.keen5_shelley_right4;
+                    ? SpriteSheet.SpriteSheet.ShelleyMoveLeftImages[3]
+                    : SpriteSheet.SpriteSheet.ShelleyMoveRightImages[3];
                 _currentLookTime = 0;
             }
 

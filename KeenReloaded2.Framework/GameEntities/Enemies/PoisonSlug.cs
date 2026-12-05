@@ -47,33 +47,13 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
         private readonly int _zIndex;
         private int _currentJumpHeight = 0;
 
-        private Image[] _moveLeftImages = new Image[]
-        {
-            Properties.Resources.keen4_slug_move_left1,
-            Properties.Resources.keen4_slug_move_left2
-        };
+        private Image[] _moveLeftImages = SpriteSheet.SpriteSheet.PoisonSlugMoveLeftImages;
 
-        private Image[] _moveRightImages = new Image[]
-        {
-            Properties.Resources.keen4_slug_move_right1,
-            Properties.Resources.keen4_slug_move_right2
-        };
+        private Image[] _moveRightImages = SpriteSheet.SpriteSheet.PoisonSlugMoveRightImages;
 
-        private Image[] _stunImages1 = new Image[]
-        {
-            Properties.Resources.keen4_slug_stunned1_1,
-            Properties.Resources.keen4_slug_stunned1_2,
-            Properties.Resources.keen4_slug_stunned1_3,
-            Properties.Resources.keen4_slug_stunned1_4
-        };
+        private Image[] _stunImages1 = SpriteSheet.SpriteSheet.PoisonSlugStunned1Images;
 
-        private Image[] _stunImages2 = new Image[]
-        {
-            Properties.Resources.keen4_slug_stunned2_1,
-            Properties.Resources.keen4_slug_stunned2_2,
-            Properties.Resources.keen4_slug_stunned2_3,
-            Properties.Resources.keen4_slug_stunned2_4
-        };
+        private Image[] _stunImages2 = SpriteSheet.SpriteSheet.PoisonSlugStunned2Images;
 
         public PoisonSlug(Rectangle area, SpaceHashGrid grid, int zIndex)
             : base(grid, area)
@@ -527,7 +507,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
                     }
                     break;
                 case SlugMoveState.POOPING:
-                    _sprite = this.Direction == Enums.Direction.LEFT ? Properties.Resources.keen4_slug_poop_left : Properties.Resources.keen4_slug_poop_right;
+                    _sprite = this.Direction == Enums.Direction.LEFT ? SpriteSheet.SpriteSheet.PoisonSlugPoopLeft : SpriteSheet.SpriteSheet.PoisonSlugPoopRight;
                     break;
                 case SlugMoveState.STUNNED:
                     var oldSprite = _sprite;

@@ -123,7 +123,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
                 if (!_striking)
                 {
                     _striking = true;
-                    _sprite = Properties.Resources.keen4_thundercloud_thunder;
+                    _sprite = SpriteSheet.SpriteSheet.ThunderCloudThunder;
                     LightningBolt bolt = new LightningBolt(_collisionGrid, new Rectangle(this.HitBox.X + 32, this.HitBox.Bottom - 16, 48, 142), this.ZIndex - 1);
                     bolt.Removed += new EventHandler<ObjectEventArgs>(bolt_Removed);
                     OnBoltCreated(bolt);
@@ -287,10 +287,10 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
             switch (_moveState)
             {
                 case ThunderCloudMoveState.DORMANT:
-                    _sprite = Properties.Resources.keen4_thundercloud_dormant;
+                    _sprite = SpriteSheet.SpriteSheet.ThunderCloudDormant;
                     break;
                 case ThunderCloudMoveState.PURSUING:
-                    _sprite = Properties.Resources.keen4_thundercloud_no_thunder;
+                    _sprite = SpriteSheet.SpriteSheet.ThunderCloudNoThunder;
                     break;
                 case ThunderCloudMoveState.STRIKING:
                     if (_currentStrikingSpriteTick < STRIKE_SPRITE_CHANGE_DELAY)
@@ -301,7 +301,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
                     {
                         _currentStrikingSpriteTick = 0;
                         _currentStrikeTick++;
-                        _sprite = _thunderSprite ? Properties.Resources.keen4_thundercloud_thunder : Properties.Resources.keen4_thundercloud_no_thunder;
+                        _sprite = _thunderSprite ? SpriteSheet.SpriteSheet.ThunderCloudThunder : SpriteSheet.SpriteSheet.ThunderCloudNoThunder;
                         _thunderSprite = !_thunderSprite;
                     }
                     break;

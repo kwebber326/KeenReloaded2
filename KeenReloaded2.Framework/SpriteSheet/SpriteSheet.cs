@@ -2370,6 +2370,296 @@ namespace KeenReloaded2.Framework.SpriteSheet
 
         #endregion
 
+        #region Mad Mushroom
+
+        private static Image[] _madMushroomBounceLeftImages;
+
+        public static Image[] MadMushroomBounceLeftImages
+        {
+            get
+            {
+                if (_madMushroomBounceLeftImages == null)
+                {
+                    _madMushroomBounceLeftImages = new Image[]
+                    {
+                        Properties.Resources.keen4_mad_mushroom_left1,
+                        Properties.Resources.keen4_mad_mushroom_left2
+                    };
+                }
+                return _madMushroomBounceLeftImages;
+            }
+        }
+
+        private static Image[] _madMushroomBounceRightImages;
+
+        public static Image[] MadMushroomBounceRightImages
+        {
+            get
+            {
+                if (_madMushroomBounceRightImages == null)
+                {
+                    _madMushroomBounceRightImages = new Image[]
+                    {
+                        Properties.Resources.keen4_mad_mushroom_right1,
+                        Properties.Resources.keen4_mad_mushroom_right2
+                    };
+                }
+                return _madMushroomBounceRightImages;
+            }
+        }
+
+        #endregion
+
+        #region Mimrock
+
+        private static Image[] _mimrockWalkLeftImages;
+
+        public static Image[] MimrockWalkLeftImages
+        {
+            get
+            {
+                if (_mimrockWalkLeftImages == null)
+                {
+                    _mimrockWalkLeftImages = new Image[]
+                    {
+                        Properties.Resources.keen4_mimrock_walk_left1,
+                        Properties.Resources.keen4_mimrock_walk_left2,
+                        Properties.Resources.keen4_mimrock_walk_left3,
+                        Properties.Resources.keen4_mimrock_walk_left4
+                    };
+                }
+                return _mimrockWalkLeftImages;
+            }
+        }
+
+        private static Image[] _mimrockWalkRightImages;
+
+        public static Image[] MimrockWalkRightImages
+        {
+            get
+            {
+                if (_mimrockWalkRightImages == null)
+                {
+                    _mimrockWalkRightImages = new Image[]
+                    {
+                        Properties.Resources.keen4_mimrock_walk_right1,
+                        Properties.Resources.keen4_mimrock_walk_right2,
+                        Properties.Resources.keen4_mimrock_walk_right3,
+                        Properties.Resources.keen4_mimrock_walk_right4
+                    };
+                }
+                return _mimrockWalkRightImages;
+            }
+        }
+
+        private static Image[] _mimrockStunnedImages;
+
+        public static Image[] MimrockStunnedImages
+        {
+            get
+            {
+                if (_mimrockStunnedImages == null)
+                {
+                    _mimrockStunnedImages = new Image[]
+                    {
+                        Properties.Resources.keen4_mimrock_stun1,
+                        Properties.Resources.keen4_mimrock_stun2,
+                        Properties.Resources.keen4_mimrock_stun3,
+                        Properties.Resources.keen4_mimrock_stun4
+                    };
+                }
+                return _mimrockStunnedImages;
+            }
+        }
+
+        private static Image[] _mimrockFallLeftImages;
+
+        public static Image[] MimrockFallLeftImages
+        {
+            get
+            {
+                if (_mimrockFallLeftImages == null)
+                {
+                    _mimrockFallLeftImages = new Image[]
+                    {
+                        Properties.Resources.keen4_mimrock_fall_left1,
+                        Properties.Resources.keen4_mimrock_fall_left2
+                    };
+                }
+                return _mimrockFallLeftImages;
+            }
+        }
+
+        private static Image[] _mimrockFallRightImages;
+
+        public static Image[] MimrockFallRightImages
+        {
+            get
+            {
+                if (_mimrockFallRightImages == null)
+                {
+                    _mimrockFallRightImages = new Image[]
+                    {
+                        Properties.Resources.keen4_mimrock_fall_right1,
+                        Properties.Resources.keen4_mimrock_fall_right2
+                    };
+                }
+                return _mimrockFallRightImages;
+            }
+        }
+
+        private static Image _mimrockWait;
+
+        public static Image MimrockWait
+        {
+            get
+            {
+                if (_mimrockWait == null)
+                {
+                    _mimrockWait = Properties.Resources.keen4_mimrock_wait;
+                }
+                return _mimrockWait;
+            }
+        }
+
+        private static Image _mimrockJumpLeft;
+
+        public static Image MimrockJumpLeft
+        {
+            get
+            {
+                if (_mimrockJumpLeft == null)
+                {
+                    _mimrockJumpLeft = Properties.Resources.keen4_mimrock_jump_left;
+                }
+                return _mimrockJumpLeft;
+            }
+        }
+
+        private static Image _mimrockJumpRight;
+
+        public static Image MimrockJumpRight
+        {
+            get
+            {
+                if (_mimrockJumpRight == null)
+                {
+                    _mimrockJumpRight = Properties.Resources.keen4_mimrock_jump_right;
+                }
+                return _mimrockJumpRight;
+            }
+        }
+
+        #endregion
+
+        #region Poison Slug
+
+        private static Image[] _poisonSlugMoveLeftImages;
+
+        public static Image[] PoisonSlugMoveLeftImages
+        {
+            get
+            {
+                if (_poisonSlugMoveLeftImages == null)
+                {
+                    _poisonSlugMoveLeftImages = new Image[]
+                    {
+                        Properties.Resources.keen4_slug_move_left1,
+                        Properties.Resources.keen4_slug_move_left2
+                    };
+                }
+                return _poisonSlugMoveLeftImages;
+            }
+        }
+
+        private static Image[] _poisonSlugMoveRightImages;
+
+        public static Image[] PoisonSlugMoveRightImages
+        {
+            get
+            {
+                if (_poisonSlugMoveRightImages == null)
+                {
+                    _poisonSlugMoveRightImages = new Image[]
+                    {
+                        Properties.Resources.keen4_slug_move_right1,
+                        Properties.Resources.keen4_slug_move_right2
+                    };
+                }
+                return _poisonSlugMoveRightImages;
+            }
+        }
+
+        private static Image[] _poisonSlugStunned1Images;
+
+        public static Image[] PoisonSlugStunned1Images
+        {
+            get
+            {
+                if (_poisonSlugStunned1Images == null)
+                {
+                    _poisonSlugStunned1Images = new Image[]
+                    {
+                        Properties.Resources.keen4_slug_stunned1_1,
+                        Properties.Resources.keen4_slug_stunned1_2,
+                        Properties.Resources.keen4_slug_stunned1_3,
+                        Properties.Resources.keen4_slug_stunned1_4
+                    };
+                }
+                return _poisonSlugStunned1Images;
+            }
+        }
+
+        private static Image[] _poisonSlugStunned2Images;
+
+        public static Image[] PoisonSlugStunned2Images
+        {
+            get
+            {
+                if (_poisonSlugStunned2Images == null)
+                {
+                    _poisonSlugStunned2Images = new Image[]
+                    {
+                        Properties.Resources.keen4_slug_stunned2_1,
+                        Properties.Resources.keen4_slug_stunned2_2,
+                        Properties.Resources.keen4_slug_stunned2_3,
+                        Properties.Resources.keen4_slug_stunned2_4
+                    };
+                }
+                return _poisonSlugStunned2Images;
+            }
+        }
+
+        private static Image _poisonSlugPoopLeft;
+
+        public static Image PoisonSlugPoopLeft
+        {
+            get
+            {
+                if (_poisonSlugPoopLeft == null)
+                {
+                    _poisonSlugPoopLeft = Properties.Resources.keen4_slug_poop_left;
+                }
+                return _poisonSlugPoopLeft;
+            }
+        }
+
+        private static Image _poisonSlugPoopRight;
+
+        public static Image PoisonSlugPoopRight
+        {
+            get
+            {
+                if (_poisonSlugPoopRight == null)
+                {
+                    _poisonSlugPoopRight = Properties.Resources.keen4_slug_poop_right;
+                }
+                return _poisonSlugPoopRight;
+            }
+        }
+
+        #endregion
+
         #region Schoolfish
 
         private static Image[] _schoolFishLeftImages = new Image[]
@@ -2400,6 +2690,130 @@ namespace KeenReloaded2.Framework.SpriteSheet
             }
         }
 
+
+        #endregion
+
+        #region Sky Pest
+
+        private static Image[] _skyPestFlyLeftImages;
+
+        public static Image[] SkyPestFlyLeftImages
+        {
+            get
+            {
+                if (_skyPestFlyLeftImages == null)
+                {
+                    _skyPestFlyLeftImages = new Image[]
+                    {
+                        Properties.Resources.keen4_skypest_flyleft1,
+                        Properties.Resources.keen4_skypest_flyleft2
+                    };
+                }
+                return _skyPestFlyLeftImages;
+            }
+        }
+
+        private static Image[] _skyPestFlyRightImages;
+
+        public static Image[] SkyPestFlyRightImages
+        {
+            get
+            {
+                if (_skyPestFlyRightImages == null)
+                {
+                    _skyPestFlyRightImages = new Image[]
+                    {
+                        Properties.Resources.keen4_skypest_fly_right1,
+                        Properties.Resources.keen4_skypest_fly_right2
+                    };
+                }
+                return _skyPestFlyRightImages;
+            }
+        }
+
+        private static Image[] _skyPestWaitImages;
+
+        public static Image[] SkyPestWaitImages
+        {
+            get
+            {
+                if (_skyPestWaitImages == null)
+                {
+                    _skyPestWaitImages = new Image[]
+                    {
+                        Properties.Resources.keen4_skypest_wait,
+                        Properties.Resources.keen4_skypest_wait_lick1,
+                        Properties.Resources.keen4_skypest_wait_lick2,
+                        Properties.Resources.keen4_skypest_wait_lick3,
+                        Properties.Resources.keen4_skypest_wait_lick4,
+                        Properties.Resources.keen4_skypest_wait_lick5,
+                        Properties.Resources.keen4_skypest_wait_lick6,
+                        Properties.Resources.keen4_skypest_wait_lick7
+                    };
+                }
+                return _skyPestWaitImages;
+            }
+        }
+
+        private static Image _skyPestDead;
+
+        public static Image SkyPestDead
+        {
+            get
+            {
+                if (_skyPestDead == null)
+                {
+                    _skyPestDead = Properties.Resources.keen4_skypest_dead;
+                }
+                return _skyPestDead;
+            }
+        }
+
+        #endregion
+
+        #region Thunder Cloud
+
+        private static Image _thunderCloudDormant;
+
+        public static Image ThunderCloudDormant
+        {
+            get
+            {
+                if (_thunderCloudDormant == null)
+                {
+                    _thunderCloudDormant = Properties.Resources.keen4_thundercloud_dormant;
+                }
+                return _thunderCloudDormant;
+            }
+        }
+
+        private static Image _thunderCloudThunder;
+
+        public static Image ThunderCloudThunder
+        {
+            get
+            {
+                if (_thunderCloudThunder == null)
+                {
+                    _thunderCloudThunder = Properties.Resources.keen4_thundercloud_thunder;
+                }
+                return _thunderCloudThunder;
+            }
+        }
+
+        private static Image _thunderCloudNoThunder;
+
+        public static Image ThunderCloudNoThunder
+        {
+            get
+            {
+                if (_thunderCloudNoThunder == null)
+                {
+                    _thunderCloudNoThunder = Properties.Resources.keen4_thundercloud_no_thunder;
+                }
+                return _thunderCloudNoThunder;
+            }
+        }
 
         #endregion
 
@@ -2669,6 +3083,210 @@ namespace KeenReloaded2.Framework.SpriteSheet
         }
         #endregion
 
+        #region Little Ampton
+
+        private static Image[] _littleAmptonMoveLeftImages;
+
+        public static Image[] LittleAmptonMoveLeftImages
+        {
+            get
+            {
+                if (_littleAmptonMoveLeftImages == null)
+                {
+                    _littleAmptonMoveLeftImages = new Image[]
+                    {
+                        Properties.Resources.keen5_little_ampton_left1,
+                        Properties.Resources.keen5_little_ampton_left2,
+                        Properties.Resources.keen5_little_ampton_left3,
+                        Properties.Resources.keen5_little_ampton_left4
+                    };
+                }
+                return _littleAmptonMoveLeftImages;
+            }
+        }
+
+        private static Image[] _littleAmptonMoveRightImages;
+
+        public static Image[] LittleAmptonMoveRightImages
+        {
+            get
+            {
+                if (_littleAmptonMoveRightImages == null)
+                {
+                    _littleAmptonMoveRightImages = new Image[]
+                    {
+                        Properties.Resources.keen5_little_ampton_right1,
+                        Properties.Resources.keen5_little_ampton_right2,
+                        Properties.Resources.keen5_little_ampton_right3,
+                        Properties.Resources.keen5_little_ampton_right4
+                    };
+                }
+                return _littleAmptonMoveRightImages;
+            }
+        }
+
+        private static Image[] _littleAmptonStunnedImages;
+
+        public static Image[] LittleAmptonStunnedImages
+        {
+            get
+            {
+                if (_littleAmptonStunnedImages == null)
+                {
+                    _littleAmptonStunnedImages = new Image[]
+                    {
+                        Properties.Resources.keen5_little_ampton_stunned1,
+                        Properties.Resources.keen5_little_ampton_stunned2,
+                        Properties.Resources.keen5_little_ampton_stunned3,
+                        Properties.Resources.keen5_little_ampton_stunned4
+                    };
+                }
+                return _littleAmptonStunnedImages;
+            }
+        }
+
+        private static Image _littleAmptonPole;
+
+        public static Image LittleAmptonPole
+        {
+            get
+            {
+                if (_littleAmptonPole == null)
+                {
+                    _littleAmptonPole = Properties.Resources.keen5_little_ampton_pole;
+                }
+                return _littleAmptonPole;
+            }
+        }
+
+        private static Image _littleAmptonLook;
+
+        public static Image LittleAmptonLook
+        {
+            get
+            {
+                if (_littleAmptonLook == null)
+                {
+                    _littleAmptonLook = Properties.Resources.keen5_little_ampton_look;
+                }
+                return _littleAmptonLook;
+            }
+        }
+
+        #endregion
+
+        #region Robo Red
+
+        private static Image _roboRedLeft;
+
+        public static Image RoboRedLeft
+        {
+            get
+            {
+                if (_roboRedLeft == null)
+                {
+                    _roboRedLeft = Properties.Resources.keen5_robo_red_left;
+                }
+                return _roboRedLeft;
+            }
+        }
+
+        private static Image _roboRedRight;
+
+        public static Image RoboRedRight
+        {
+            get
+            {
+                if (_roboRedRight == null)
+                {
+                    _roboRedRight = Properties.Resources.keen5_robo_red_right;
+                }
+                return _roboRedRight;
+            }
+        }
+
+        #endregion
+
+        #region Shelley
+
+        private static Image[] _shelleyMoveLeftImages;
+
+        public static Image[] ShelleyMoveLeftImages
+        {
+            get
+            {
+                if (_shelleyMoveLeftImages == null)
+                {
+                    _shelleyMoveLeftImages = new Image[]
+                    {
+                        Properties.Resources.keen5_shelley_left1,
+                        Properties.Resources.keen5_shelley_left2,
+                        Properties.Resources.keen5_shelley_left3,
+                        Properties.Resources.keen5_shelley_left4
+                    };
+                }
+                return _shelleyMoveLeftImages;
+            }
+        }
+
+        private static Image[] _shelleyMoveRightImages;
+
+        public static Image[] ShelleyMoveRightImages
+        {
+            get
+            {
+                if (_shelleyMoveRightImages == null)
+                {
+                    _shelleyMoveRightImages = new Image[]
+                    {
+                        Properties.Resources.keen5_shelley_right1,
+                        Properties.Resources.keen5_shelley_right2,
+                        Properties.Resources.keen5_shelley_right3,
+                        Properties.Resources.keen5_shelley_right4
+                    };
+                }
+                return _shelleyMoveRightImages;
+            }
+        }
+
+        private static Image[] _shelleyJumpLeftImages;
+
+        public static Image[] ShelleyJumpLeftImages
+        {
+            get
+            {
+                if (_shelleyJumpLeftImages == null)
+                {
+                    _shelleyJumpLeftImages = new Image[]
+                    {
+                        Properties.Resources.keen5_shelley_jump_left1,
+                        Properties.Resources.keen5_shelley_jump_left2
+                    };
+                }
+                return _shelleyJumpLeftImages;
+            }
+        }
+
+        private static Image[] _shelleyJumpRightImages;
+
+        public static Image[] ShelleyJumpRightImages
+        {
+            get
+            {
+                if (_shelleyJumpRightImages == null)
+                {
+                    _shelleyJumpRightImages = new Image[]
+                    {
+                        Properties.Resources.keen5_shelley_jump_right1,
+                        Properties.Resources.keen5_shelley_jump_right2
+                    };
+                }
+                return _shelleyJumpRightImages;
+            }
+        }
+
+        #endregion
+
         #region Shikadi Master
         private static Image[] _shikadiMasterLookImages;
 
@@ -2747,6 +3365,34 @@ namespace KeenReloaded2.Framework.SpriteSheet
                 return _shockwaveImages;
             }
         }
+
+        private static Image _shikadiMasterShootLeft;
+
+        public static Image ShikadiMasterShootLeft
+        {
+            get
+            {
+                if (_shikadiMasterShootLeft == null)
+                {
+                    _shikadiMasterShootLeft = Properties.Resources.keen5_shikadi_master_shoot_left;
+                }
+                return _shikadiMasterShootLeft;
+            }
+        }
+
+        private static Image _shikadiMasterShootRight;
+
+        public static Image ShikadiMasterShootRight
+        {
+            get
+            {
+                if (_shikadiMasterShootRight == null)
+                {
+                    _shikadiMasterShootRight = Properties.Resources.keen5_shikadi_master_shoot_right;
+                }
+                return _shikadiMasterShootRight;
+            }
+        }
         #endregion
 
 
@@ -2782,6 +3428,34 @@ namespace KeenReloaded2.Framework.SpriteSheet
                     };
                 }
                 return _shikadiMineExplodeImages;
+            }
+        }
+
+        private static Image _shikadiMineIdle;
+
+        public static Image ShikadiMineIdle
+        {
+            get
+            {
+                if (_shikadiMineIdle == null)
+                {
+                    _shikadiMineIdle = Properties.Resources.keen5_shikadi_mine;
+                }
+                return _shikadiMineIdle;
+            }
+        }
+
+        private static Image _shikadiMineEyeIdle;
+
+        public static Image ShikadiMineEyeIdle
+        {
+            get
+            {
+                if (_shikadiMineEyeIdle == null)
+                {
+                    _shikadiMineEyeIdle = Properties.Resources.keen5_shikadi_mine_eye;
+                }
+                return _shikadiMineEyeIdle;
             }
         }
         #endregion
@@ -2901,6 +3575,34 @@ namespace KeenReloaded2.Framework.SpriteSheet
             }
         }
 
+        private static Image _shockShundJumpLeft;
+
+        public static Image ShockShundJumpLeft
+        {
+            get
+            {
+                if (_shockShundJumpLeft == null)
+                {
+                    _shockShundJumpLeft = Properties.Resources.keen5_shockshund_jump_left;
+                }
+                return _shockShundJumpLeft;
+            }
+        }
+
+        private static Image _shockShundJumpRight;
+
+        public static Image ShockShundJumpRight
+        {
+            get
+            {
+                if (_shockShundJumpRight == null)
+                {
+                    _shockShundJumpRight = Properties.Resources.keen5_shockshund_jump_right;
+                }
+                return _shockShundJumpRight;
+            }
+        }
+
         #endregion
 
         #region Slicestar
@@ -2963,6 +3665,133 @@ namespace KeenReloaded2.Framework.SpriteSheet
 
         #endregion
 
+        #region Sparky
+
+        private static Image[] _sparkyChangeDirectionImages;
+
+        public static Image[] SparkyChangeDirectionImages
+        {
+            get
+            {
+                if (_sparkyChangeDirectionImages == null)
+                {
+                    _sparkyChangeDirectionImages = new Image[]
+                    {
+                        Properties.Resources.keen5_sparky_change_direction1,
+                        Properties.Resources.keen5_sparky_change_direction2,
+                        Properties.Resources.keen5_sparky_change_direction3
+                    };
+                }
+                return _sparkyChangeDirectionImages;
+            }
+        }
+
+        private static Image[] _sparkyMoveLeftImages;
+
+        public static Image[] SparkyMoveLeftImages
+        {
+            get
+            {
+                if (_sparkyMoveLeftImages == null)
+                {
+                    _sparkyMoveLeftImages = new Image[]
+                    {
+                        Properties.Resources.keen5_sparky_left1,
+                        Properties.Resources.keen5_sparky_left2,
+                        Properties.Resources.keen5_sparky_left3,
+                        Properties.Resources.keen5_sparky_left4
+                    };
+                }
+                return _sparkyMoveLeftImages;
+            }
+        }
+
+        private static Image[] _sparkyMoveRightImages;
+
+        public static Image[] SparkyMoveRightImages
+        {
+            get
+            {
+                if (_sparkyMoveRightImages == null)
+                {
+                    _sparkyMoveRightImages = new Image[]
+                    {
+                        Properties.Resources.keen5_sparky_right1,
+                        Properties.Resources.keen5_sparky_right2,
+                        Properties.Resources.keen5_sparky_right3,
+                        Properties.Resources.keen5_sparky_right4
+                    };
+                }
+                return _sparkyMoveRightImages;
+            }
+        }
+
+        private static Image[] _sparkyStunnedImages;
+
+        public static Image[] SparkyStunnedImages
+        {
+            get
+            {
+                if (_sparkyStunnedImages == null)
+                {
+                    _sparkyStunnedImages = new Image[]
+                    {
+                        Properties.Resources.keen5_sparky_stunned1,
+                        Properties.Resources.keen5_sparky_stunned2,
+                        Properties.Resources.keen5_sparky_stunned3,
+                        Properties.Resources.keen5_sparky_stunned4
+                    };
+                }
+                return _sparkyStunnedImages;
+            }
+        }
+
+        #endregion
+
+        #region Sphereful
+
+        private static Image[] _spherefulMoveImages;
+
+        public static Image[] SpherefulMoveImages
+        {
+            get
+            {
+                if (_spherefulMoveImages == null)
+                {
+                    _spherefulMoveImages = new Image[]
+                    {
+                        Properties.Resources.keen5_sphereful1,
+                        Properties.Resources.keen5_sphereful2,
+                        Properties.Resources.keen5_sphereful3,
+                        Properties.Resources.keen5_sphereful4
+                    };
+                }
+                return _spherefulMoveImages;
+            }
+        }
+
+        private static Image[] _spherefulOrbImages;
+
+        public static Image[] SpherefulOrbImages
+        {
+            get
+            {
+                if (_spherefulOrbImages == null)
+                {
+                    _spherefulOrbImages = new Image[]
+                    {
+                        Properties.Resources.keen5_sphereful_orb1,
+                        Properties.Resources.keen5_sphereful_orb2,
+                        Properties.Resources.keen5_sphereful_orb3,
+                        Properties.Resources.keen5_sphereful_orb4
+                    };
+                }
+                return _spherefulOrbImages;
+            }
+        }
+
+        #endregion
+
         #region Spindred
         private static Image[] _spindredImages;
         public static Image[] SpindredImages
@@ -2982,6 +3811,90 @@ namespace KeenReloaded2.Framework.SpriteSheet
                 return _spindredImages;
             }
         }
+        #endregion
+
+        #region Spirogrip
+
+        private static Image[] _spirogripRotateImages;
+
+        public static Image[] SpirogripRotateImages
+        {
+            get
+            {
+                if (_spirogripRotateImages == null)
+                {
+                    _spirogripRotateImages = new Image[]
+                    {
+                        Properties.Resources.keen5_spirogrip_rotate1,
+                        Properties.Resources.keen5_spirogrip_rotate2,
+                        Properties.Resources.keen5_spirogrip_rotate3,
+                        Properties.Resources.keen5_spirogrip_rotate4,
+                        Properties.Resources.keen5_spirogrip_rotate5,
+                        Properties.Resources.keen5_spirogrip_rotate6,
+                        Properties.Resources.keen5_spirogrip_rotate7,
+                        Properties.Resources.keen5_spirogrip_rotate8
+                    };
+                }
+                return _spirogripRotateImages;
+            }
+        }
+
+        private static Image _spirogripLeft;
+
+        public static Image SpirogripLeft
+        {
+            get
+            {
+                if (_spirogripLeft == null)
+                {
+                    _spirogripLeft = Properties.Resources.keen5_spirogrip_left;
+                }
+                return _spirogripLeft;
+            }
+        }
+
+        private static Image _spirogripRight;
+
+        public static Image SpirogripRight
+        {
+            get
+            {
+                if (_spirogripRight == null)
+                {
+                    _spirogripRight = Properties.Resources.keen5_spirogrip_right;
+                }
+                return _spirogripRight;
+            }
+        }
+
+        private static Image _spirogripUp;
+
+        public static Image SpirogripUp
+        {
+            get
+            {
+                if (_spirogripUp == null)
+                {
+                    _spirogripUp = Properties.Resources.keen5_spirogrip_up;
+                }
+                return _spirogripUp;
+            }
+        }
+
+        private static Image _spirogripDown;
+
+        public static Image SpirogripDown
+        {
+            get
+            {
+                if (_spirogripDown == null)
+                {
+                    _spirogripDown = Properties.Resources.keen5_spirogrip_down;
+                }
+                return _spirogripDown;
+            }
+        }
+
         #endregion
 
         #region Shikadi
@@ -3064,6 +3977,72 @@ namespace KeenReloaded2.Framework.SpriteSheet
                 return _shikadiStunnedImages;
             }
         }
+
+        private static Image _shikadiShootLeft;
+
+        public static Image ShikadiShootLeft
+        {
+            get
+            {
+                if (_shikadiShootLeft == null)
+                {
+                    _shikadiShootLeft = Properties.Resources.keen5_standard_shikadi_shoot_left;
+                }
+                return _shikadiShootLeft;
+            }
+        }
+
+        private static Image _shikadiShootRight;
+
+        public static Image ShikadiShootRight
+        {
+            get
+            {
+                if (_shikadiShootRight == null)
+                {
+                    _shikadiShootRight = Properties.Resources.keen5_standard_shikadi_shoot_right;
+                }
+                return _shikadiShootRight;
+            }
+        }
+        #endregion
+
+        #region Volte Face
+
+        private static Image[] _volteFaceMoveImages;
+
+        public static Image[] VolteFaceMoveImages
+        {
+            get
+            {
+                if (_volteFaceMoveImages == null)
+                {
+                    _volteFaceMoveImages = new Image[]
+                    {
+                        Properties.Resources.keen5_volte_face1,
+                        Properties.Resources.keen5_volte_face2,
+                        Properties.Resources.keen5_volte_face3,
+                        Properties.Resources.keen5_volte_face4
+                    };
+                }
+                return _volteFaceMoveImages;
+            }
+        }
+
+        private static Image _volteFaceStunned;
+
+        public static Image VolteFaceStunned
+        {
+            get
+            {
+                if (_volteFaceStunned == null)
+                {
+                    _volteFaceStunned = Properties.Resources.keen5_volte_face_stunned;
+                }
+                return _volteFaceStunned;
+            }
+        }
+
         #endregion
 
         #endregion
@@ -4314,6 +5293,38 @@ namespace KeenReloaded2.Framework.SpriteSheet
             }
         }
 
+        private static Image _nospikeLook;
+
+        public static Image NospikeLook
+        {
+            get
+            {
+                if (_nospikeLook == null)
+                {
+                    _nospikeLook = Properties.Resources.keen6_nospike_look;
+                }
+                return _nospikeLook;
+            }
+        }
+
+        #endregion
+
+        #region Keen 6 Nospike Question Mark
+
+        private static Image _nospikeQuestionMark;
+
+        public static Image NospikeQuestionMark
+        {
+            get
+            {
+                if (_nospikeQuestionMark == null)
+                {
+                    _nospikeQuestionMark = Properties.Resources.keen6_nospike_confused;
+                }
+                return _nospikeQuestionMark;
+            }
+        }
+
         #endregion
 
         #region Keen 6 Ceilick
@@ -4490,6 +5501,20 @@ namespace KeenReloaded2.Framework.SpriteSheet
                     };
                 }
                 return _orbatrixAttackImages;
+            }
+        }
+
+        private static Image _orbatrixClose;
+
+        public static Image OrbatrixClose
+        {
+            get
+            {
+                if (_orbatrixClose == null)
+                {
+                    _orbatrixClose = Properties.Resources.keen6_orbatrix_close;
+                }
+                return _orbatrixClose;
             }
         }
 

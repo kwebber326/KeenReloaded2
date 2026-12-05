@@ -35,17 +35,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
         private const int WAIT_TIME_BEFORE_ROTATE = 15;
         private int _currentRotateWaitTimeTick;
 
-        private Image[] _rotateSprites = new Image[]
-        {
-            Properties.Resources.keen5_spirogrip_rotate1,
-            Properties.Resources.keen5_spirogrip_rotate2,
-            Properties.Resources.keen5_spirogrip_rotate3,
-            Properties.Resources.keen5_spirogrip_rotate4,
-            Properties.Resources.keen5_spirogrip_rotate5,
-            Properties.Resources.keen5_spirogrip_rotate6,
-            Properties.Resources.keen5_spirogrip_rotate7,
-            Properties.Resources.keen5_spirogrip_rotate8
-        };
+        private Image[] _rotateSprites = SpriteSheet.SpriteSheet.SpirogripRotateImages;
 
         private Point[] _rotateOffsets = new Point[]
         {
@@ -71,7 +61,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
 
         private void Initialize()
         {
-            _sprite = Properties.Resources.keen5_spirogrip_rotate5;
+            _sprite = SpriteSheet.SpriteSheet.SpirogripRotateImages[4];
             _originalPos = new Point(this.HitBox.X, this.HitBox.Y);
             _state = SpiroGripState.ROTATING;
             this.ResetRandomVariable();
@@ -410,19 +400,19 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
             {
                 case 1:
                     this.Direction = Enums.Direction.LEFT;
-                    _sprite = Properties.Resources.keen5_spirogrip_left;
+                    _sprite = SpriteSheet.SpriteSheet.SpirogripLeft;
                     break;
                 case 2:
                     this.Direction = Enums.Direction.RIGHT;
-                    _sprite = Properties.Resources.keen5_spirogrip_right;
+                    _sprite = SpriteSheet.SpriteSheet.SpirogripRight;
                     break;
                 case 3:
                     this.Direction = Enums.Direction.UP;
-                    _sprite = Properties.Resources.keen5_spirogrip_up;
+                    _sprite = SpriteSheet.SpriteSheet.SpirogripUp;
                     break;
                 case 4:
                     this.Direction = Enums.Direction.DOWN;
-                    _sprite = Properties.Resources.keen5_spirogrip_down;
+                    _sprite = SpriteSheet.SpriteSheet.SpirogripDown;
                     break;
             }
         }

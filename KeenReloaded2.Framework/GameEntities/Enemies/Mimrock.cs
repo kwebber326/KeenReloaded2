@@ -49,42 +49,16 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
         private bool _isBouncing;
         private const int BOUNCE_HEIGHT = 10;
         private readonly int _zIndex;
-        private Image[] _runLeftSprites = new Image[]
-        {
-            Properties.Resources.keen4_mimrock_walk_left1,
-            Properties.Resources.keen4_mimrock_walk_left2,
-            Properties.Resources.keen4_mimrock_walk_left3,
-            Properties.Resources.keen4_mimrock_walk_left4,
-        };
+        private Image[] _runLeftSprites = SpriteSheet.SpriteSheet.MimrockWalkLeftImages;
 
-        private Image[] _runRightSprites = new Image[]
-        {
-            Properties.Resources.keen4_mimrock_walk_right1,
-            Properties.Resources.keen4_mimrock_walk_right2,
-            Properties.Resources.keen4_mimrock_walk_right3,
-            Properties.Resources.keen4_mimrock_walk_right4,
-        };
+        private Image[] _runRightSprites = SpriteSheet.SpriteSheet.MimrockWalkRightImages;
 
         private int _currentStunSprite;
-        private Image[] _stunSprites = new Image[]
-        {
-            Properties.Resources.keen4_mimrock_stun1,
-            Properties.Resources.keen4_mimrock_stun2,
-            Properties.Resources.keen4_mimrock_stun3,
-            Properties.Resources.keen4_mimrock_stun4,
-        };
+        private Image[] _stunSprites = SpriteSheet.SpriteSheet.MimrockStunnedImages;
         private int _currentFallImage;
-        private Image[] _fallLeftImages = new Image[]
-        {
-            Properties.Resources.keen4_mimrock_fall_left1,
-            Properties.Resources.keen4_mimrock_fall_left2
-        };
+        private Image[] _fallLeftImages = SpriteSheet.SpriteSheet.MimrockFallLeftImages;
 
-        private Image[] _fallRightImages = new Image[]
-        {
-            Properties.Resources.keen4_mimrock_fall_right1,
-            Properties.Resources.keen4_mimrock_fall_right2
-        };
+        private Image[] _fallRightImages = SpriteSheet.SpriteSheet.MimrockFallRightImages;
 
         public Mimrock(Rectangle area, SpaceHashGrid grid, int zIndex)
             : base(grid, area)
@@ -105,7 +79,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
             if (this.MoveState != Enums.MoveState.STUNNED)
             {
                 this.MoveState = Enums.MoveState.STUNNED;
-                _sprite = Properties.Resources.keen4_mimrock_stun1;
+                _sprite = SpriteSheet.SpriteSheet.MimrockStunnedImages[0];
                 _currentSpriteChangeDelayTick = 0;
             }
         }
@@ -528,7 +502,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
             switch (_moveState)
             {
                 case Enums.MoveState.STANDING:
-                    _sprite = Properties.Resources.keen4_mimrock_wait;
+                    _sprite = SpriteSheet.SpriteSheet.MimrockWait;
                     break;
                 case Enums.MoveState.RUNNING:
                     var spriteSet = this.Direction == Enums.Direction.LEFT ? _runLeftSprites : _runRightSprites;
@@ -549,7 +523,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
                     this.HitBox = new Rectangle(this.HitBox.X, this.HitBox.Y + heightDiff, _sprite.Width, _sprite.Height);
                     break;
                 case Enums.MoveState.JUMPING:
-                    _sprite = this.Direction == Enums.Direction.LEFT ? Properties.Resources.keen4_mimrock_jump_left : Properties.Resources.keen4_mimrock_jump_right;
+                    _sprite = this.Direction == Enums.Direction.LEFT ? SpriteSheet.SpriteSheet.MimrockJumpLeft : SpriteSheet.SpriteSheet.MimrockJumpRight;
                     break;
             }
 

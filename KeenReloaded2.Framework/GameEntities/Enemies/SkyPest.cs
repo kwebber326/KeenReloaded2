@@ -35,30 +35,12 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
 
         private const int CHASE_KEEN_CHANCE = 3;
         private readonly int _zIndex;
-        private Image[] _leftFlyingImages = new Image[]
-        {
-            Properties.Resources.keen4_skypest_flyleft1,
-            Properties.Resources.keen4_skypest_flyleft2
-        };
+        private Image[] _leftFlyingImages = SpriteSheet.SpriteSheet.SkyPestFlyLeftImages;
 
-        private Image[] _rightFlyingImages = new Image[]
-        {
-            Properties.Resources.keen4_skypest_fly_right1,
-            Properties.Resources.keen4_skypest_fly_right2
-        };
+        private Image[] _rightFlyingImages = SpriteSheet.SpriteSheet.SkyPestFlyRightImages;
 
         private int _currentStandingImage;
-        private Image[] _standingImages = new Image[]
-        {
-            Properties.Resources.keen4_skypest_wait,
-            Properties.Resources.keen4_skypest_wait_lick1,
-            Properties.Resources.keen4_skypest_wait_lick2,
-            Properties.Resources.keen4_skypest_wait_lick3,
-            Properties.Resources.keen4_skypest_wait_lick4,
-            Properties.Resources.keen4_skypest_wait_lick5,
-            Properties.Resources.keen4_skypest_wait_lick6,
-            Properties.Resources.keen4_skypest_wait_lick7,
-        };
+        private Image[] _standingImages = SpriteSheet.SpriteSheet.SkyPestWaitImages;
 
         public SkyPest(Rectangle area, SpaceHashGrid grid,  int zIndex)
             : base(grid, area)
@@ -551,7 +533,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
                     }
                     break;
                 case SkyPestState.SQUASHED:
-                    _sprite = Properties.Resources.keen4_skypest_dead;
+                    _sprite = SpriteSheet.SpriteSheet.SkyPestDead;
                     break;
             }
             var heightDifference = oldSprite == null ? 0 : oldSprite.Height - _sprite.Height;

@@ -498,7 +498,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
                 case NospikeState.LOOKING:
                 case NospikeState.CONFUSED:
                 case NospikeState.FALLING:
-                    _sprite = Properties.Resources.keen6_nospike_look;
+                    _sprite = SpriteSheet.SpriteSheet.NospikeLook;
                     AdjustHitboxFromPrevious(previousHitbox);
                     break;
                 case NospikeState.PATROLLING:

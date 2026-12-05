@@ -28,13 +28,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
         private int _currentNodeIndex;
 
         private int _currentMoveSprite;
-        private Image[] _moveSprites = new Image[]
-        {
-            Properties.Resources.keen5_volte_face1,
-            Properties.Resources.keen5_volte_face2,
-            Properties.Resources.keen5_volte_face3,
-            Properties.Resources.keen5_volte_face4
-        };
+        private Image[] _moveSprites = SpriteSheet.SpriteSheet.VolteFaceMoveImages;
         private bool _currentLocationReached;
 
         public VolteFace(Rectangle area, SpaceHashGrid grid, int zIndex, List<Point> locationNodes)
@@ -105,7 +99,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
         private void UpdateSprite()
         {
             if (_isStunned)
-                _sprite = Properties.Resources.keen5_volte_face_stunned;
+                _sprite = SpriteSheet.SpriteSheet.VolteFaceStunned;
             else
             {
                 if (_updateSpriteDelayTick++ == UPDATE_SPRITE_DELAY)

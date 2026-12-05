@@ -48,38 +48,15 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
         private const int VISION_DISTANCE_Y = 200;
 
         private int _currentLookSprite;
-        private Image[] _lookSprites = new Image[]
-        {
-            Properties.Resources.keen5_sparky_change_direction1,
-            Properties.Resources.keen5_sparky_change_direction2,
-            Properties.Resources.keen5_sparky_change_direction3
-        };
+        private Image[] _lookSprites = SpriteSheet.SpriteSheet.SparkyChangeDirectionImages;
 
         private int _currentMoveSprite;
-        private Image[] _moveLeftSprites = new Image[]
-        {
-            Properties.Resources.keen5_sparky_left1,
-            Properties.Resources.keen5_sparky_left2,
-            Properties.Resources.keen5_sparky_left3,
-            Properties.Resources.keen5_sparky_left4
-        };
+        private Image[] _moveLeftSprites = SpriteSheet.SpriteSheet.SparkyMoveLeftImages;
 
-        private Image[] _moveRightSprites = new Image[]
-        {
-            Properties.Resources.keen5_sparky_right1,
-            Properties.Resources.keen5_sparky_right2,
-            Properties.Resources.keen5_sparky_right3,
-            Properties.Resources.keen5_sparky_right4
-        };
+        private Image[] _moveRightSprites = SpriteSheet.SpriteSheet.SparkyMoveRightImages;
 
         private int _currentStunnedSprite;
-        private Image[] _stunnedSprites = new Image[]
-        {
-            Properties.Resources.keen5_sparky_stunned1,
-            Properties.Resources.keen5_sparky_stunned2,
-            Properties.Resources.keen5_sparky_stunned3,
-            Properties.Resources.keen5_sparky_stunned4
-        };
+        private Image[] _stunnedSprites = SpriteSheet.SpriteSheet.SparkyStunnedImages;
         private Enums.Direction _direction;
 
         public Sparky(Rectangle area, SpaceHashGrid grid, int zIndex)
@@ -293,7 +270,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
             if (this.State != SparkyState.STUNNED)
             {
                 this.State = SparkyState.STUNNED;
-                _sprite = Properties.Resources.keen5_sparky_stunned1;
+                _sprite = SpriteSheet.SpriteSheet.SparkyStunnedImages[0];
                 return;
             }
             var spriteIndex = _currentStunnedSprite;

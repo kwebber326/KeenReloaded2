@@ -247,10 +247,10 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
             switch (_direction)
             {
                 case Enums.Direction.LEFT:
-                    _sprite = Properties.Resources.keen5_robo_red_left;
+                    _sprite = SpriteSheet.SpriteSheet.RoboRedLeft;
                     break;
                 case Enums.Direction.RIGHT:
-                    _sprite = Properties.Resources.keen5_robo_red_right;
+                    _sprite = SpriteSheet.SpriteSheet.RoboRedRight;
                     break;
             }
         }

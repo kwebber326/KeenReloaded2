@@ -395,7 +395,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
             switch (_state)
             {
                 case ShikadiMasterState.FALLING:
-                    _sprite = Properties.Resources.keen5_shikadi_master_teleport1;
+                    _sprite = SpriteSheet.SpriteSheet.ShikadiMasterTeleportImages[0];
                     break;
                 case ShikadiMasterState.LOOKING:
                     var spriteSet = SpriteSheet.SpriteSheet.ShikadiMasterLookImages;
@@ -407,8 +407,8 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
                     break;
                 case ShikadiMasterState.FIRING:
                     _sprite = _direction == Enums.Direction.LEFT
-                        ? Properties.Resources.keen5_shikadi_master_shoot_left
-                        : Properties.Resources.keen5_shikadi_master_shoot_right;
+                        ? SpriteSheet.SpriteSheet.ShikadiMasterShootLeft
+                        : SpriteSheet.SpriteSheet.ShikadiMasterShootRight;
                     break;
                 case ShikadiMasterState.TELEPORTING:
                     spriteSet = SpriteSheet.SpriteSheet.ShikadiMasterTeleportImages;

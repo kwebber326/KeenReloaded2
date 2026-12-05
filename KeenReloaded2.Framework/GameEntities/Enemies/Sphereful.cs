@@ -43,19 +43,14 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
         private const int SPRITE_CHANGE_DELAY = 1;
         private readonly int _zIndex;
         private int _currentSprite;
-        private Image[] _sprites = new Image[] {
-            Properties.Resources.keen5_sphereful1,
-            Properties.Resources.keen5_sphereful2,
-            Properties.Resources.keen5_sphereful3,
-            Properties.Resources.keen5_sphereful4
-        };
+        private Image[] _sprites = SpriteSheet.SpriteSheet.SpherefulMoveImages;
 
         private List<LocatedDisappearingImage> _orbs = new List<LocatedDisappearingImage>()
         {
-            new LocatedDisappearingImage() { Image = Properties.Resources.keen5_sphereful_orb1, Visible = true },
-            new LocatedDisappearingImage() { Image = Properties.Resources.keen5_sphereful_orb2, Visible = true },
-            new LocatedDisappearingImage() { Image = Properties.Resources.keen5_sphereful_orb3, Visible = false },
-            new LocatedDisappearingImage() { Image = Properties.Resources.keen5_sphereful_orb4, Visible = false }
+            new LocatedDisappearingImage() { Image = SpriteSheet.SpriteSheet.SpherefulOrbImages[0], Visible = true },
+            new LocatedDisappearingImage() { Image = SpriteSheet.SpriteSheet.SpherefulOrbImages[1], Visible = true },
+            new LocatedDisappearingImage() { Image = SpriteSheet.SpriteSheet.SpherefulOrbImages[2], Visible = false },
+            new LocatedDisappearingImage() { Image = SpriteSheet.SpriteSheet.SpherefulOrbImages[3], Visible = false }
         };
 
         private bool _bouncingAway;

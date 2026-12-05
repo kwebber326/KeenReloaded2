@@ -619,7 +619,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
                     break;
                 case OrbatrixState.PREPARING_ATTACK:
                 case OrbatrixState.PREPARING_MOVE:
-                    _sprite = Properties.Resources.keen6_orbatrix_close;
+                    _sprite = SpriteSheet.SpriteSheet.OrbatrixClose;
                     break;
                 case OrbatrixState.ATTACKING:
                     if (_currentAttackSprite >= _attackSprites.Length)
@@ -629,7 +629,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
                     _sprite = _attackSprites[_currentAttackSprite];
                     break;
                 case OrbatrixState.ASCENDING:
-                    _sprite = Properties.Resources.keen6_orbatrix_attack1;
+                    _sprite = SpriteSheet.SpriteSheet.OrbatrixAttackImages[0];
                     break;
             }
         }

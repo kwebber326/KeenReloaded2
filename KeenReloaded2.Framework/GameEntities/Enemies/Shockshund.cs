@@ -156,7 +156,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
 
                     break;
                 case ShockshundState.JUMPING:
-                    _sprite = _direction == Enums.Direction.LEFT ? Properties.Resources.keen5_shockshund_jump_left : Properties.Resources.keen5_shockshund_jump_right;
+                    _sprite = _direction == Enums.Direction.LEFT ? SpriteSheet.SpriteSheet.ShockShundJumpLeft : SpriteSheet.SpriteSheet.ShockShundJumpRight;
                     break;
                 case ShockshundState.WALKING:
                     var spriteSet = _direction == Enums.Direction.LEFT ? SpriteSheet.SpriteSheet.ShockShundWalkLeftSprites : SpriteSheet.SpriteSheet.ShockShundWalkRightSprites;

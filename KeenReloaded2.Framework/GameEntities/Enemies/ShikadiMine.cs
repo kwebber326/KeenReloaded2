@@ -466,16 +466,16 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
             {
                 case ShikadiMineState.LOOKING:
                 case ShikadiMineState.FOLLOWING:
-                    _sprite = Properties.Resources.keen5_shikadi_mine;
+                    _sprite = SpriteSheet.SpriteSheet.ShikadiMineIdle;
                     break;
                 case ShikadiMineState.SELF_DESTRUCT_SEQUENCE_INITIATED:
                     if (_currentSelfDestructSequenceNum % 2 == 0)
                     {
-                        _sprite = Properties.Resources.keen5_shikadi_mine_self_destruct_sequence1;
+                        _sprite = SpriteSheet.SpriteSheet.ShikadiMineSelfDestructImages[0];
                     }
                     else
                     {
-                        _sprite = Properties.Resources.keen5_shikadi_mine_self_destruct_sequence2;
+                        _sprite = SpriteSheet.SpriteSheet.ShikadiMineSelfDestructImages[1];
                     }
                     break;
                 case ShikadiMineState.EXPLODING:
@@ -686,7 +686,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
             if (mine == null)
                 throw new ArgumentNullException("shikadi mine eye must be associated with a shikadi mine");
             _zIndex = mine.ZIndex + 1;
-            _sprite = Properties.Resources.keen5_shikadi_mine_eye;
+            _sprite = SpriteSheet.SpriteSheet.ShikadiMineEyeIdle;
             _area = new Rectangle(new Point(mine.HitBox.Location.X + (mine.HitBox.Width / 2 - this._sprite.Width / 2), mine.HitBox.Location.Y + (mine.HitBox.Height / 2 - this._sprite.Height / 2)), _sprite.Size);
         }
 

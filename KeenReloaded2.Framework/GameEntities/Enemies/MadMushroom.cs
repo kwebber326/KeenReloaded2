@@ -96,11 +96,11 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
         {
             if (this.Direction == Enums.Direction.RIGHT)
             {
-                _sprite = _atPeakJump ? Properties.Resources.keen4_mad_mushroom_right2 : Properties.Resources.keen4_mad_mushroom_right1;
+                _sprite = _atPeakJump ? SpriteSheet.SpriteSheet.MadMushroomBounceRightImages[1] : SpriteSheet.SpriteSheet.MadMushroomBounceRightImages[0];
             }
             else
             {
-                _sprite = _atPeakJump ? Properties.Resources.keen4_mad_mushroom_left2 : Properties.Resources.keen4_mad_mushroom_left1;
+                _sprite = _atPeakJump ? SpriteSheet.SpriteSheet.MadMushroomBounceLeftImages[1] : SpriteSheet.SpriteSheet.MadMushroomBounceLeftImages[0];
             }
         }
 
