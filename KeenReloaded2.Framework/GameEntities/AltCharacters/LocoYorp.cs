@@ -24,123 +24,64 @@ namespace KeenReloaded2.Framework.GameEntities.AltCharacters
 
         private void Initialize()
         {
-            _keenPogoRightSprites = new Image[]
-            {
-                Properties.Resources.yorp_pogo_right1,
-                Properties.Resources.yorp_pogo_right2,
-            };
+            _keenPogoRightSprites = SpriteSheet.SpriteSheet.LocoYorpPogoRightSprites;
 
             _keenPogoRight1 = _keenPogoRightSprites[0];
             _keenPogoRight2 = _keenPogoRightSprites[1];
 
-            _keenPogoLeftSprites = new Image[]
-            {
-                Properties.Resources.yorp_pogo_left1,
-                Properties.Resources.yorp_pogo_left2,
-            };
+            _keenPogoLeftSprites = SpriteSheet.SpriteSheet.LocoYorpPogoLeftSprites;
 
             _keenPogoLeft1 = _keenPogoLeftSprites[0];
             _keenPogoLeft2 = _keenPogoLeftSprites[1];
 
-            _keenRunRightSprites = new Image[]
-            {
-                Properties.Resources.yorp_run_right1,
-                Properties.Resources.yorp_run_right2,
-                Properties.Resources.yorp_run_right3,
-                Properties.Resources.yorp_run_right4
-            };
+            _keenRunRightSprites = SpriteSheet.SpriteSheet.LocoYorpRunRightSprites;
 
-            _keenRunLeftSprites = new Image[]
-            {
-                Properties.Resources.yorp_run_left1,
-                Properties.Resources.yorp_run_left2,
-                Properties.Resources.yorp_run_left3,
-                Properties.Resources.yorp_run_left4
-            };
+            _keenRunLeftSprites = SpriteSheet.SpriteSheet.LocoYorpRunLeftSprites;
 
-            _keenClimbRightSprites = new Image[]
-            {
-                Properties.Resources.yorp_wall_climb_right1,
-                Properties.Resources.yorp_wall_climb_right2,
-                Properties.Resources.yorp_wall_climb_right3,
-                Properties.Resources.yorp_wall_climb_right4
-            };
+            _keenClimbRightSprites = SpriteSheet.SpriteSheet.LocoYorpClimbRightSprites;
 
-            _keenClimbLeftSprites = new Image[]
-            {
-                Properties.Resources.yorp_wall_climb_left1,
-                Properties.Resources.yorp_wall_climb_left2,
-                Properties.Resources.yorp_wall_climb_left3,
-                Properties.Resources.yorp_wall_climb_left4
-            };
+            _keenClimbLeftSprites = SpriteSheet.SpriteSheet.LocoYorpClimbLeftSprites;
 
-            _keenClimbUpPoleRightSprites = new Image[]
-            {
-                Properties.Resources.yorp_pole_climb_left1,
-                Properties.Resources.yorp_pole_climb_left2,
-                Properties.Resources.yorp_pole_climb_left3
-            };
+            _keenClimbUpPoleRightSprites = SpriteSheet.SpriteSheet.LocoYorpClimbUpPoleRightSprites;
 
-            _keenClimbUpPoleLeftSprites = new Image[]
-            {
-                Properties.Resources.yorp_pole_climb_right1,
-                Properties.Resources.yorp_pole_climb_right2,
-                Properties.Resources.yorp_pole_climb_right3
-            };
+            _keenClimbUpPoleLeftSprites = SpriteSheet.SpriteSheet.LocoYorpClimbUpPoleLeftSprites;
 
-            _keenClimbDownPoleSprites = new Image[]
-            {
-                Properties.Resources.yorp_shimmy_down1,
-                Properties.Resources.yorp_shimmy_down2,
-                Properties.Resources.yorp_shimmy_down3,
-                Properties.Resources.yorp_shimmy_down4,
-            };
+            _keenClimbDownPoleSprites = SpriteSheet.SpriteSheet.LocoYorpClimbDownPoleSprites;
 
-            _keenLookDownSprites = new Image[]
-            {
-                Properties.Resources.yorp_duck,
-                Properties.Resources.yorp_duck
-            };
+            _keenLookDownSprites = SpriteSheet.SpriteSheet.LocoYorpLookDownSprites;
 
-            _keenDoorEnterSprites = new Image[]
-            {
-                Properties.Resources.yorp_walk_through_door1,
-                Properties.Resources.yorp_walk_through_door2,
-                Properties.Resources.yorp_walk_through_door3,
-                Properties.Resources.yorp_walk_through_door4,
-                Properties.Resources.yorp_walk_through_door5
-            };
+            _keenDoorEnterSprites = SpriteSheet.SpriteSheet.LocoYorpDoorEnterSprites;
 
-            _keenShootUpAerial = Properties.Resources.yorp_shoot_up_aerial;
-            _keenShootDownAerial = Properties.Resources.yorp_shoot_down_aerial;
-            _keenShootRightAerial = Properties.Resources.yorp_shoot_right_aerial;
-            _keenShootLeftAerial = Properties.Resources.yorp_shoot_left_aerial;
+            _keenShootUpAerial = SpriteSheet.SpriteSheet.LocoYorpShootUpAerial;
+            _keenShootDownAerial = SpriteSheet.SpriteSheet.LocoYorpShootDownAerial;
+            _keenShootRightAerial = SpriteSheet.SpriteSheet.LocoYorpShootRightAerial;
+            _keenShootLeftAerial = SpriteSheet.SpriteSheet.LocoYorpShootLeftAerial;
 
-            _keenShootUp = Properties.Resources.yorp_shoot_up_standing;
-            _keenShootLeft = Properties.Resources.yorp_shoot_left_standing;
-            _keenShootRight = Properties.Resources.yorp_shoot_right_standing;
+            _keenShootUp = SpriteSheet.SpriteSheet.LocoYorpShootUp;
+            _keenShootLeft = SpriteSheet.SpriteSheet.LocoYorpShootLeft;
+            _keenShootRight = SpriteSheet.SpriteSheet.LocoYorpShootRight;
 
-            _keenShootDownRightPole = Properties.Resources.yorp_shoot_down_pole_right;
-            _keenShootUpRightPole = Properties.Resources.yorp_shoot_up_pole_right;
-            _keenShootDownLeftPole = Properties.Resources.yorp_shoot_down_pole_left;
-            _keenShootUpLeftPole = Properties.Resources.yorp_shoot_up_pole_left;
-            _keenShootPoleLeft = Properties.Resources.yorp_shoot_left_pole;
-            _keenShootPoleRight = Properties.Resources.yorp_shoot_right_pole;
+            _keenShootDownRightPole = SpriteSheet.SpriteSheet.LocoYorpShootDownRightPole;
+            _keenShootUpRightPole = SpriteSheet.SpriteSheet.LocoYorpShootUpRightPole;
+            _keenShootDownLeftPole = SpriteSheet.SpriteSheet.LocoYorpShootDownLeftPole;
+            _keenShootUpLeftPole = SpriteSheet.SpriteSheet.LocoYorpShootUpLeftPole;
+            _keenShootPoleLeft = SpriteSheet.SpriteSheet.LocoYorpShootPoleLeft;
+            _keenShootPoleRight = SpriteSheet.SpriteSheet.LocoYorpShootPoleRight;
 
-            _keenLookUp = Properties.Resources.yorp_look_up;
-            _keenEnterDoor1 = Properties.Resources.yorp_walk_through_door1;
-            _keenStunned = Properties.Resources.yorp_dead1;
-            _keenStandright = Properties.Resources.yorp_right_standing;
-            _keenStandLeft = Properties.Resources.yorp_left_standing;
-            _keenFallRight = Properties.Resources.yorp_fall_right;
-            _keenFallLeft = Properties.Resources.yorp_fall_left;
-            _keenJumpLeft1 = Properties.Resources.yorp_jump_left1;
-            _keenJumpRight1 = Properties.Resources.yorp_jump_right1;
-            _keenHangLeft = Properties.Resources.yorp_wall_hang_left;
-            _keenHangRight = Properties.Resources.yorp_wall_hang_right;
+            _keenLookUp = SpriteSheet.SpriteSheet.LocoYorpLookUp;
+            _keenEnterDoor1 = SpriteSheet.SpriteSheet.LocoYorpEnterDoor1;
+            _keenStunned = SpriteSheet.SpriteSheet.LocoYorpStunned;
+            _keenStandright = SpriteSheet.SpriteSheet.LocoYorpStandRight;
+            _keenStandLeft = SpriteSheet.SpriteSheet.LocoYorpStandLeft;
+            _keenFallRight = SpriteSheet.SpriteSheet.LocoYorpFallRight;
+            _keenFallLeft = SpriteSheet.SpriteSheet.LocoYorpFallLeft;
+            _keenJumpLeft1 = SpriteSheet.SpriteSheet.LocoYorpJumpLeft1;
+            _keenJumpRight1 = SpriteSheet.SpriteSheet.LocoYorpJumpRight1;
+            _keenHangLeft = SpriteSheet.SpriteSheet.LocoYorpHangLeft;
+            _keenHangRight = SpriteSheet.SpriteSheet.LocoYorpHangRight;
 
-            _keenDead1 = Properties.Resources.yorp_dead1;
-            _keenDead2 = Properties.Resources.yorp_dead2;
+            _keenDead1 = SpriteSheet.SpriteSheet.LocoYorpDead1;
+            _keenDead2 = SpriteSheet.SpriteSheet.LocoYorpDead2;
 
             this.UpdateSprite();
         }

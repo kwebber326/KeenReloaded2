@@ -25,123 +25,64 @@ namespace KeenReloaded2.Framework.GameEntities.AltCharacters
 
         private void Initialize()
         {
-            _keenPogoRightSprites = new Image[]
-            {
-                Properties.Resources.baby_louie_pogo_right1,
-                Properties.Resources.baby_louie_pogo_right2,
-            };
+            _keenPogoRightSprites = SpriteSheet.SpriteSheet.BabyLouiePogoRightSprites;
 
             _keenPogoRight1 = _keenPogoRightSprites[0];
             _keenPogoRight2 = _keenPogoRightSprites[1];
 
-            _keenPogoLeftSprites = new Image[]
-            {
-                Properties.Resources.baby_louie_pogo_left1,
-                Properties.Resources.baby_louie_pogo_left2,
-            };
+            _keenPogoLeftSprites = SpriteSheet.SpriteSheet.BabyLouiePogoLeftSprites;
 
             _keenPogoLeft1 = _keenPogoLeftSprites[0];
             _keenPogoLeft2 = _keenPogoLeftSprites[1];
 
-            _keenRunRightSprites = new Image[]
-            {
-                Properties.Resources.baby_louie_run_right1,
-                Properties.Resources.baby_louie_run_right2,
-                Properties.Resources.baby_louie_run_right3,
-                Properties.Resources.baby_louie_run_right4
-            };
+            _keenRunRightSprites = SpriteSheet.SpriteSheet.BabyLouieRunRightSprites;
 
-            _keenRunLeftSprites = new Image[]
-            {
-                Properties.Resources.baby_louie_run_left1,
-                Properties.Resources.baby_louie_run_left2,
-                Properties.Resources.baby_louie_run_left3,
-                Properties.Resources.baby_louie_run_left4
-            };
+            _keenRunLeftSprites = SpriteSheet.SpriteSheet.BabyLouieRunLeftSprites;
 
-            _keenClimbRightSprites = new Image[]
-            {
-                Properties.Resources.baby_louie_wall_climb_right1,
-                Properties.Resources.baby_louie_wall_climb_right2,
-                Properties.Resources.baby_louie_wall_climb_right3,
-                Properties.Resources.baby_louie_wall_climb_right4
-            };
+            _keenClimbRightSprites = SpriteSheet.SpriteSheet.BabyLouieClimbRightSprites;
 
-            _keenClimbLeftSprites = new Image[]
-            {
-                Properties.Resources.baby_louie_wall_climb_left1,
-                Properties.Resources.baby_louie_wall_climb_left2,
-                Properties.Resources.baby_louie_wall_climb_left3,
-                Properties.Resources.baby_louie_wall_climb_left4
-            };
+            _keenClimbLeftSprites = SpriteSheet.SpriteSheet.BabyLouieClimbLeftSprites;
 
-            _keenClimbUpPoleRightSprites = new Image[]
-            {
-                Properties.Resources.baby_louie_pole_left1,
-                Properties.Resources.baby_louie_pole_left2,
-                Properties.Resources.baby_louie_pole_left3
-            };
+            _keenClimbUpPoleRightSprites = SpriteSheet.SpriteSheet.BabyLouieClimbUpPoleRightSprites;
 
-            _keenClimbUpPoleLeftSprites = new Image[]
-            {
-                Properties.Resources.baby_louie_pole_right1,
-                Properties.Resources.baby_louie_pole_right2,
-                Properties.Resources.baby_louie_pole_right3
-            };
+            _keenClimbUpPoleLeftSprites = SpriteSheet.SpriteSheet.BabyLouieClimbUpPoleLeftSprites;
 
-            _keenClimbDownPoleSprites = new Image[]
-            {
-                Properties.Resources.baby_louie_shimmy_down1,
-                Properties.Resources.baby_louie_shimmy_down2,
-                Properties.Resources.baby_louie_shimmy_down3,
-                Properties.Resources.baby_louie_shimmy_down4,
-            };
+            _keenClimbDownPoleSprites = SpriteSheet.SpriteSheet.BabyLouieClimbDownPoleSprites;
 
-            _keenLookDownSprites = new Image[]
-            {
-                Properties.Resources.baby_louie_duck,
-                Properties.Resources.baby_louie_duck
-            };
+            _keenLookDownSprites = SpriteSheet.SpriteSheet.BabyLouieLookDownSprites;
 
-            _keenDoorEnterSprites = new Image[]
-            {
-                Properties.Resources.baby_louie_walk_through_door1,
-                Properties.Resources.baby_louie_walk_through_door2,
-                Properties.Resources.baby_louie_walk_through_door3,
-                Properties.Resources.baby_louie_walk_through_door4,
-                Properties.Resources.baby_louie_walk_through_door5
-            };
+            _keenDoorEnterSprites = SpriteSheet.SpriteSheet.BabyLouieDoorEnterSprites;
 
-            _keenShootUpAerial = Properties.Resources.baby_louie_shoot_up_aerial;
-            _keenShootDownAerial = Properties.Resources.baby_louie_shoot_down_aerial;
-            _keenShootRightAerial = Properties.Resources.baby_louie_shoot_right_aerial;
-            _keenShootLeftAerial = Properties.Resources.baby_louie_shoot_left_aerial;
+            _keenShootUpAerial = SpriteSheet.SpriteSheet.BabyLouieShootUpAerial;
+            _keenShootDownAerial = SpriteSheet.SpriteSheet.BabyLouieShootDownAerial;
+            _keenShootRightAerial = SpriteSheet.SpriteSheet.BabyLouieShootRightAerial;
+            _keenShootLeftAerial = SpriteSheet.SpriteSheet.BabyLouieShootLeftAerial;
 
-            _keenShootUp = Properties.Resources.baby_louie_shoot_up_standing;
-            _keenShootLeft = Properties.Resources.baby_louie_shoot_left_standing;
-            _keenShootRight = Properties.Resources.baby_louie_shoot_right_standing;
+            _keenShootUp = SpriteSheet.SpriteSheet.BabyLouieShootUp;
+            _keenShootLeft = SpriteSheet.SpriteSheet.BabyLouieShootLeft;
+            _keenShootRight = SpriteSheet.SpriteSheet.BabyLouieShootRight;
 
-            _keenShootDownRightPole = Properties.Resources.baby_louie_shoot_down_pole_right;
-            _keenShootUpRightPole = Properties.Resources.baby_louie_shoot_up_pole_right;
-            _keenShootDownLeftPole = Properties.Resources.baby_louie_shoot_down_pole_left;
-            _keenShootUpLeftPole = Properties.Resources.baby_louie_shoot_up_pole_left;
-            _keenShootPoleLeft = Properties.Resources.baby_louie_shoot_left_pole;
-            _keenShootPoleRight = Properties.Resources.baby_louie_shoot_right_pole;
+            _keenShootDownRightPole = SpriteSheet.SpriteSheet.BabyLouieShootDownRightPole;
+            _keenShootUpRightPole = SpriteSheet.SpriteSheet.BabyLouieShootUpRightPole;
+            _keenShootDownLeftPole = SpriteSheet.SpriteSheet.BabyLouieShootDownLeftPole;
+            _keenShootUpLeftPole = SpriteSheet.SpriteSheet.BabyLouieShootUpLeftPole;
+            _keenShootPoleLeft = SpriteSheet.SpriteSheet.BabyLouieShootPoleLeft;
+            _keenShootPoleRight = SpriteSheet.SpriteSheet.BabyLouieShootPoleRight;
 
-            _keenLookUp = Properties.Resources.baby_louie_look_up;
-            _keenEnterDoor1 = Properties.Resources.baby_louie_walk_through_door1;
-            _keenStunned = Properties.Resources.baby_louie_dead1;
-            _keenStandright = Properties.Resources.baby_louie_stand_right;
-            _keenStandLeft = Properties.Resources.baby_louie_stand_left;
-            _keenFallRight = Properties.Resources.baby_louie_fall_right;
-            _keenFallLeft = Properties.Resources.baby_louie_fall_left;
-            _keenJumpLeft1 = Properties.Resources.baby_louie_jump_left1;
-            _keenJumpRight1 = Properties.Resources.baby_louie_jump_right1;
-            _keenHangLeft = Properties.Resources.baby_louie_wall_hang_left;
-            _keenHangRight = Properties.Resources.baby_louie_wall_hang_right;
+            _keenLookUp = SpriteSheet.SpriteSheet.BabyLouieLookUp;
+            _keenEnterDoor1 = SpriteSheet.SpriteSheet.BabyLouieEnterDoor1;
+            _keenStunned = SpriteSheet.SpriteSheet.BabyLouieStunned;
+            _keenStandright = SpriteSheet.SpriteSheet.BabyLouieStandRight;
+            _keenStandLeft = SpriteSheet.SpriteSheet.BabyLouieStandLeft;
+            _keenFallRight = SpriteSheet.SpriteSheet.BabyLouieFallRight;
+            _keenFallLeft = SpriteSheet.SpriteSheet.BabyLouieFallLeft;
+            _keenJumpLeft1 = SpriteSheet.SpriteSheet.BabyLouieJumpLeft1;
+            _keenJumpRight1 = SpriteSheet.SpriteSheet.BabyLouieJumpRight1;
+            _keenHangLeft = SpriteSheet.SpriteSheet.BabyLouieHangLeft;
+            _keenHangRight = SpriteSheet.SpriteSheet.BabyLouieHangRight;
 
-            _keenDead1 = Properties.Resources.baby_louie_dead1;
-            _keenDead2 = Properties.Resources.baby_louie_dead2;
+            _keenDead1 = SpriteSheet.SpriteSheet.BabyLouieDead1;
+            _keenDead2 = SpriteSheet.SpriteSheet.BabyLouieDead2;
 
             this.UpdateSprite();
         }

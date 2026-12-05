@@ -554,123 +554,64 @@ namespace KeenReloaded2.Framework.GameEntities.Players
         private HashSet<CollisionObject> _rightPushingObjects = new HashSet<CollisionObject>();
 
         private int _currentRunImage = 0;
-        protected Image[] _keenPogoRightSprites = new Image[]
-        {
-            Properties.Resources.keen_pogo_right1,
-            Properties.Resources.keen_pogo_right2
-        };
+        protected Image[] _keenPogoRightSprites = SpriteSheet.SpriteSheet.KeenPogoRightSprites;
 
-        protected Image[] _keenPogoLeftSprites = new Image[]
-       {
-            Properties.Resources.keen_pogo_left1,
-            Properties.Resources.keen_pogo_left2
-       };
+        protected Image[] _keenPogoLeftSprites = SpriteSheet.SpriteSheet.KeenPogoLeftSprites;
 
-        protected Image[] _keenRunRightSprites = new Image[]
-        {
-            Properties.Resources.keen_run_right1,
-            Properties.Resources.keen_run_right2,
-            Properties.Resources.keen_run_right3,
-            Properties.Resources.keen_run_right4
-        };
+        protected Image[] _keenRunRightSprites = SpriteSheet.SpriteSheet.KeenRunRightSprites;
 
-        protected Image[] _keenRunLeftSprites = new Image[]
-        {
-            Properties.Resources.keen_run_left1,
-            Properties.Resources.keen_run_left2,
-            Properties.Resources.keen_run_left3,
-            Properties.Resources.keen_run_left4
-        };
+        protected Image[] _keenRunLeftSprites = SpriteSheet.SpriteSheet.KeenRunLeftSprites;
 
-        protected Image[] _keenClimbRightSprites = new Image[]
-        {
-            Properties.Resources.keen_climb_right1,
-            Properties.Resources.keen_climb_right2,
-            Properties.Resources.keen_climb_right3,
-            Properties.Resources.keen_climb_right4
-        };
+        protected Image[] _keenClimbRightSprites = SpriteSheet.SpriteSheet.KeenClimbRightSprites;
 
-        protected Image[] _keenClimbLeftSprites = new Image[]
-        {
-            Properties.Resources.keen_climb_left1,
-            Properties.Resources.keen_climb_left2,
-            Properties.Resources.keen_climb_left3,
-            Properties.Resources.keen_climb_left4
-        };
+        protected Image[] _keenClimbLeftSprites = SpriteSheet.SpriteSheet.KeenClimbLeftSprites;
 
-        protected Image[] _keenClimbUpPoleLeftSprites = new Image[]
-        {
-            Properties.Resources.keen_pole_left1,
-            Properties.Resources.keen_pole_left2,
-            Properties.Resources.keen_pole_left3
-        };
+        protected Image[] _keenClimbUpPoleLeftSprites = SpriteSheet.SpriteSheet.KeenClimbUpPoleLeftSprites;
 
-        protected Image[] _keenClimbUpPoleRightSprites = new Image[]
-        {
-            Properties.Resources.keen_pole_right1,
-            Properties.Resources.keen_pole_right2,
-            Properties.Resources.keen_pole_right3
-        };
+        protected Image[] _keenClimbUpPoleRightSprites = SpriteSheet.SpriteSheet.KeenClimbUpPoleRightSprites;
 
-        protected Image[] _keenClimbDownPoleSprites = new Image[]
-        {
-            Properties.Resources.keen_shimmy_down1,
-            Properties.Resources.keen_shimmy_down2,
-            Properties.Resources.keen_shimmy_down3,
-            Properties.Resources.keen_shimmy_down4,
-        };
+        protected Image[] _keenClimbDownPoleSprites = SpriteSheet.SpriteSheet.KeenClimbDownPoleSprites;
 
-        protected Image[] _keenLookDownSprites = new Image[]
-        {
-             Properties.Resources.keen_look_down1,
-             Properties.Resources.keen_look_down2
-        };
+        protected Image[] _keenLookDownSprites = SpriteSheet.SpriteSheet.KeenLookDownSprites;
 
-        protected Image[] _keenDoorEnterSprites = new Image[]
-        {
-            Properties.Resources.keen_enter_door1,
-            Properties.Resources.keen_enter_door2,
-            Properties.Resources.keen_enter_door3,
-            Properties.Resources.keen_enter_door4,
-            Properties.Resources.keen_enter_door5
-        };
+        protected Image[] _keenDoorEnterSprites = SpriteSheet.SpriteSheet.KeenDoorEnterSprites;
 
         #region solo image fields
-        protected Image _keenShootUpAerial = Properties.Resources.keen_shoot_up_aerial;
-        protected Image _keenShootDownAerial = Properties.Resources.keen_shoot_down_aerial;
-        protected Image _keenShootRightAerial = Properties.Resources.keen_shoot_right_aerial;
-        protected Image _keenShootLeftAerial = Properties.Resources.keen_shoot_left_aerial;
+        protected Image _keenShootUpAerial = SpriteSheet.SpriteSheet.KeenShootUpAerial;
+        protected Image _keenShootDownAerial = SpriteSheet.SpriteSheet.KeenShootDownAerial;
+        protected Image _keenShootRightAerial = SpriteSheet.SpriteSheet.KeenShootRightAerial;
+        protected Image _keenShootLeftAerial = SpriteSheet.SpriteSheet.KeenShootLeftAerial;
 
-        protected Image _keenShootUp = Properties.Resources.keen_shoot_up;
-        protected Image _keenShootLeft = Properties.Resources.keen_shoot_left_standing;
-        protected Image _keenShootRight = Properties.Resources.keen_shoot_right_standing;
+        protected Image _keenShootUp = SpriteSheet.SpriteSheet.KeenShootUp;
+        protected Image _keenShootLeft = SpriteSheet.SpriteSheet.KeenShootLeft;
+        protected Image _keenShootRight = SpriteSheet.SpriteSheet.KeenShootRight;
 
-        protected Image _keenShootDownRightPole = Properties.Resources.keen_shoot_down_pole_right;
-        protected Image _keenShootUpRightPole = Properties.Resources.keen_shoot_up_pole_right;
-        protected Image _keenShootDownLeftPole = Properties.Resources.keen_shoot_down_pole_left;
-        protected Image _keenShootUpLeftPole = Properties.Resources.keen_shoot_up_pole_left;
-        protected Image _keenShootPoleLeft = Properties.Resources.keen_shoot_left_pole;
-        protected Image _keenShootPoleRight = Properties.Resources.keen_shoot_right_pole;
+        protected Image _keenShootDownRightPole = SpriteSheet.SpriteSheet.KeenShootDownRightPole;
+        protected Image _keenShootUpRightPole = SpriteSheet.SpriteSheet.KeenShootUpRightPole;
+        protected Image _keenShootDownLeftPole = SpriteSheet.SpriteSheet.KeenShootDownLeftPole;
+        protected Image _keenShootUpLeftPole = SpriteSheet.SpriteSheet.KeenShootUpLeftPole;
+        protected Image _keenShootPoleLeft = SpriteSheet.SpriteSheet.KeenShootPoleLeft;
+        protected Image _keenShootPoleRight = SpriteSheet.SpriteSheet.KeenShootPoleRight;
 
-        protected Image _keenLookUp = Properties.Resources.keen_look_up;
-        protected Image _keenEnterDoor1 = Properties.Resources.keen_enter_door1;
-        protected Image _keenStunned = Properties.Resources.keen_stunned;
-        protected Image _keenStandright = Properties.Resources.keen_stand_right;
-        protected Image _keenStandLeft = Properties.Resources.keen_stand_left;
-        protected Image _keenFallRight = Properties.Resources.keen_fall_right;
-        protected Image _keenFallLeft = Properties.Resources.keen_fall_left;
-        protected Image _keenJumpLeft1 = Properties.Resources.keen_jump_left1;
-        protected Image _keenJumpRight1 = Properties.Resources.keen_jump_right1;
-        protected Image _keenHangLeft = Properties.Resources.keen_hang_left;
-        protected Image _keenHangRight = Properties.Resources.keen_hang_right;
+        protected Image _keenLookUp = SpriteSheet.SpriteSheet.KeenLookUp;
+        protected Image _keenEnterDoor1 = SpriteSheet.SpriteSheet.KeenEnterDoor1;
+        protected Image _keenStunned = SpriteSheet.SpriteSheet.KeenStunned;
+        protected Image _keenStandright = SpriteSheet.SpriteSheet.KeenStandRight;
+        protected Image _keenStandLeft = SpriteSheet.SpriteSheet.KeenStandLeft;
+        protected Image _keenFallRight = SpriteSheet.SpriteSheet.KeenFallRight;
+        protected Image _keenFallLeft = SpriteSheet.SpriteSheet.KeenFallLeft;
+        protected Image _keenJumpLeft1 = SpriteSheet.SpriteSheet.KeenJumpLeft1;
+        protected Image _keenJumpRight1 = SpriteSheet.SpriteSheet.KeenJumpRight1;
+        protected Image _keenHangLeft = SpriteSheet.SpriteSheet.KeenHangLeft;
+        protected Image _keenHangRight = SpriteSheet.SpriteSheet.KeenHangRight;
 
-        protected Image _keenDead1 = Properties.Resources.keen_dead1;
-        protected Image _keenDead2 = Properties.Resources.keen_dead2;
+        protected Image _keenDead1 = SpriteSheet.SpriteSheet.KeenDead1;
+        protected Image _keenDead2 = SpriteSheet.SpriteSheet.KeenDead2;
 
-        protected Image _keenPogoRight1 = Properties.Resources.keen_pogo_right1;
-        protected Image _keenPogoRight2 = Properties.Resources.keen_pogo_right2;
-        protected Image _keenPogoLeft1 = Properties.Resources.keen_pogo_left1;
-        protected Image _keenPogoLeft2 = Properties.Resources.keen_pogo_left2;
+        protected Image _keenPogoRight1 = SpriteSheet.SpriteSheet.KeenPogoRight1;
+        protected Image _keenPogoRight2 = SpriteSheet.SpriteSheet.KeenPogoRight2;
+        protected Image _keenPogoLeft1 = SpriteSheet.SpriteSheet.KeenPogoLeft1;
+        protected Image _keenPogoLeft2 = SpriteSheet.SpriteSheet.KeenPogoLeft2;
 
         #endregion
 

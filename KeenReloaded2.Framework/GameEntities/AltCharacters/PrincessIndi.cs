@@ -25,123 +25,64 @@ namespace KeenReloaded2.Framework.GameEntities.AltCharacters
 
         private void Initialize()
         {
-            _keenPogoRightSprites = new Image[]
-            {
-                Properties.Resources.princess_indi_pogo_right1,
-                Properties.Resources.princess_indi_pogo_right2,
-            };
+            _keenPogoRightSprites = SpriteSheet.SpriteSheet.PrincessIndiPogoRightSprites;
 
             _keenPogoRight1 = _keenPogoRightSprites[0];
             _keenPogoRight2 = _keenPogoRightSprites[1];
 
-            _keenPogoLeftSprites = new Image[]
-            {
-                Properties.Resources.princess_indi_pogo_left1,
-                Properties.Resources.princess_indi_pogo_left2,
-            };
+            _keenPogoLeftSprites = SpriteSheet.SpriteSheet.PrincessIndiPogoLeftSprites;
 
             _keenPogoLeft1 = _keenPogoLeftSprites[0];
             _keenPogoLeft2 = _keenPogoLeftSprites[1];
 
-            _keenRunRightSprites = new Image[]
-            {
-                Properties.Resources.princess_indi_run_right1,
-                Properties.Resources.princess_indi_run_right2,
-                Properties.Resources.princess_indi_run_right3,
-                Properties.Resources.princess_indi_run_right4
-            };
+            _keenRunRightSprites = SpriteSheet.SpriteSheet.PrincessIndiRunRightSprites;
 
-            _keenRunLeftSprites = new Image[]
-            {
-                Properties.Resources.princess_indi_run_left1,
-                Properties.Resources.princess_indi_run_left2,
-                Properties.Resources.princess_indi_run_left3,
-                Properties.Resources.princess_indi_run_left4
-            };
+            _keenRunLeftSprites = SpriteSheet.SpriteSheet.PrincessIndiRunLeftSprites;
 
-            _keenClimbRightSprites = new Image[]
-            {
-                Properties.Resources.princess_indi_wall_climb_right1,
-                Properties.Resources.princess_indi_wall_climb_right2,
-                Properties.Resources.princess_indi_wall_climb_right3,
-                Properties.Resources.princess_indi_wall_climb_right4
-            };
+            _keenClimbRightSprites = SpriteSheet.SpriteSheet.PrincessIndiClimbRightSprites;
 
-            _keenClimbLeftSprites = new Image[]
-            {
-                Properties.Resources.princess_indi_wall_climb_left1,
-                Properties.Resources.princess_indi_wall_climb_left2,
-                Properties.Resources.princess_indi_wall_climb_left3,
-                Properties.Resources.princess_indi_wall_climb_left4
-            };
+            _keenClimbLeftSprites = SpriteSheet.SpriteSheet.PrincessIndiClimbLeftSprites;
 
-            _keenClimbUpPoleRightSprites = new Image[]
-            {
-                Properties.Resources.princess_indi_pole_left1,
-                Properties.Resources.princess_indi_pole_left2,
-                Properties.Resources.princess_indi_pole_left3
-            };
+            _keenClimbUpPoleRightSprites = SpriteSheet.SpriteSheet.PrincessIndiClimbUpPoleRightSprites;
 
-            _keenClimbUpPoleLeftSprites = new Image[]
-            {
-                Properties.Resources.princess_indi_pole_right1,
-                Properties.Resources.princess_indi_pole_right2,
-                Properties.Resources.princess_indi_pole_right3
-            };
+            _keenClimbUpPoleLeftSprites = SpriteSheet.SpriteSheet.PrincessIndiClimbUpPoleLeftSprites;
 
-            _keenClimbDownPoleSprites = new Image[]
-            {
-                Properties.Resources.princess_indi_shimmy_down1,
-                Properties.Resources.princess_indi_shimmy_down2,
-                Properties.Resources.princess_indi_shimmy_down3,
-                Properties.Resources.princess_indi_shimmy_down4,
-            };
+            _keenClimbDownPoleSprites = SpriteSheet.SpriteSheet.PrincessIndiClimbDownPoleSprites;
 
-            _keenLookDownSprites = new Image[]
-            {
-                Properties.Resources.princess_indi_duck,
-                Properties.Resources.princess_indi_duck
-            };
+            _keenLookDownSprites = SpriteSheet.SpriteSheet.PrincessIndiLookDownSprites;
 
-            _keenDoorEnterSprites = new Image[]
-            {
-                Properties.Resources.princess_indi_walk_through_door1,
-                Properties.Resources.princess_indi_walk_through_door2,
-                Properties.Resources.princess_indi_walk_through_door3,
-                Properties.Resources.princess_indi_walk_through_door4,
-                Properties.Resources.princess_indi_walk_through_door5
-            };
+            _keenDoorEnterSprites = SpriteSheet.SpriteSheet.PrincessIndiDoorEnterSprites;
 
-            _keenShootUpAerial = Properties.Resources.princess_indi_shoot_up_aerial;
-            _keenShootDownAerial = Properties.Resources.princess_indi_shoot_down_aerial;
-            _keenShootRightAerial = Properties.Resources.princess_indi_shoot_right_aerial;
-            _keenShootLeftAerial = Properties.Resources.princess_indi_shoot_left_aerial;
+            _keenShootUpAerial = SpriteSheet.SpriteSheet.PrincessIndiShootUpAerial;
+            _keenShootDownAerial = SpriteSheet.SpriteSheet.PrincessIndiShootDownAerial;
+            _keenShootRightAerial = SpriteSheet.SpriteSheet.PrincessIndiShootRightAerial;
+            _keenShootLeftAerial = SpriteSheet.SpriteSheet.PrincessIndiShootLeftAerial;
 
-            _keenShootUp = Properties.Resources.princess_indi_shoot_up_standing;
-            _keenShootLeft = Properties.Resources.princess_indi_shoot_left_standing;
-            _keenShootRight = Properties.Resources.princess_indi_shoot_right_standing;
+            _keenShootUp = SpriteSheet.SpriteSheet.PrincessIndiShootUp;
+            _keenShootLeft = SpriteSheet.SpriteSheet.PrincessIndiShootLeft;
+            _keenShootRight = SpriteSheet.SpriteSheet.PrincessIndiShootRight;
 
-            _keenShootDownRightPole = Properties.Resources.princess_indi_shoot_down_pole_right;
-            _keenShootUpRightPole = Properties.Resources.princess_indi_shoot_up_pole_right;
-            _keenShootDownLeftPole = Properties.Resources.princess_indi_shoot_down_pole_left;
-            _keenShootUpLeftPole = Properties.Resources.princess_indi_shoot_up_pole_left;
-            _keenShootPoleLeft = Properties.Resources.princess_indi_shoot_left_pole;
-            _keenShootPoleRight = Properties.Resources.princess_indi_shoot_right_pole;
+            _keenShootDownRightPole = SpriteSheet.SpriteSheet.PrincessIndiShootDownRightPole;
+            _keenShootUpRightPole = SpriteSheet.SpriteSheet.PrincessIndiShootUpRightPole;
+            _keenShootDownLeftPole = SpriteSheet.SpriteSheet.PrincessIndiShootDownLeftPole;
+            _keenShootUpLeftPole = SpriteSheet.SpriteSheet.PrincessIndiShootUpLeftPole;
+            _keenShootPoleLeft = SpriteSheet.SpriteSheet.PrincessIndiShootPoleLeft;
+            _keenShootPoleRight = SpriteSheet.SpriteSheet.PrincessIndiShootPoleRight;
 
-            _keenLookUp = Properties.Resources.princess_indi_look_up;
-            _keenEnterDoor1 = Properties.Resources.princess_indi_walk_through_door1;
-            _keenStunned = Properties.Resources.princess_indi_dead1;
-            _keenStandright = Properties.Resources.princess_indi_standing_right;
-            _keenStandLeft = Properties.Resources.princess_indi_standing_left;
-            _keenFallRight = Properties.Resources.princess_indi_fall_right;
-            _keenFallLeft = Properties.Resources.princess_indi_fall_left;
-            _keenJumpLeft1 = Properties.Resources.princess_indi_jump_left1;
-            _keenJumpRight1 = Properties.Resources.princess_indi_jump_right1;
-            _keenHangLeft = Properties.Resources.princess_indi_wall_hang_left;
-            _keenHangRight = Properties.Resources.princess_indi_wall_hang_right;
+            _keenLookUp = SpriteSheet.SpriteSheet.PrincessIndiLookUp;
+            _keenEnterDoor1 = SpriteSheet.SpriteSheet.PrincessIndiEnterDoor1;
+            _keenStunned = SpriteSheet.SpriteSheet.PrincessIndiStunned;
+            _keenStandright = SpriteSheet.SpriteSheet.PrincessIndiStandRight;
+            _keenStandLeft = SpriteSheet.SpriteSheet.PrincessIndiStandLeft;
+            _keenFallRight = SpriteSheet.SpriteSheet.PrincessIndiFallRight;
+            _keenFallLeft = SpriteSheet.SpriteSheet.PrincessIndiFallLeft;
+            _keenJumpLeft1 = SpriteSheet.SpriteSheet.PrincessIndiJumpLeft1;
+            _keenJumpRight1 = SpriteSheet.SpriteSheet.PrincessIndiJumpRight1;
+            _keenHangLeft = SpriteSheet.SpriteSheet.PrincessIndiHangLeft;
+            _keenHangRight = SpriteSheet.SpriteSheet.PrincessIndiHangRight;
 
-            _keenDead1 = Properties.Resources.princess_indi_dead1;
-            _keenDead2 = Properties.Resources.princess_indi_dead2;
+            _keenDead1 = SpriteSheet.SpriteSheet.PrincessIndiDead1;
+            _keenDead2 = SpriteSheet.SpriteSheet.PrincessIndiDead2;
 
             this.UpdateSprite();
         }

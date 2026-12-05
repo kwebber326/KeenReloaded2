@@ -24,123 +24,64 @@ namespace KeenReloaded2.Framework.GameEntities.AltCharacters
 
         private void Initialize()
         {
-            _keenPogoRightSprites = new Image[]
-            {
-                Properties.Resources.oracle_elder_pogo_right1,
-                Properties.Resources.oracle_elder_pogo_right2,
-            };
+            _keenPogoRightSprites = SpriteSheet.SpriteSheet.OracleElderPogoRightSprites;
 
             _keenPogoRight1 = _keenPogoRightSprites[0];
             _keenPogoRight2 = _keenPogoRightSprites[1];
 
-            _keenPogoLeftSprites = new Image[]
-            {
-                Properties.Resources.oracle_elder_pogo_left1,
-                Properties.Resources.oracle_elder_pogo_left2,
-            };
+            _keenPogoLeftSprites = SpriteSheet.SpriteSheet.OracleElderPogoLeftSprites;
 
             _keenPogoLeft1 = _keenPogoLeftSprites[0];
             _keenPogoLeft2 = _keenPogoLeftSprites[1];
 
-            _keenRunRightSprites = new Image[]
-            {
-                Properties.Resources.oracle_elder_run_right1,
-                Properties.Resources.oracle_elder_run_right2,
-                Properties.Resources.oracle_elder_run_right3,
-                Properties.Resources.oracle_elder_run_right4
-            };
+            _keenRunRightSprites = SpriteSheet.SpriteSheet.OracleElderRunRightSprites;
 
-            _keenRunLeftSprites = new Image[]
-            {
-                Properties.Resources.oracle_elder_run_left1,
-                Properties.Resources.oracle_elder_run_left2,
-                Properties.Resources.oracle_elder_run_left3,
-                Properties.Resources.oracle_elder_run_left4
-            };
+            _keenRunLeftSprites = SpriteSheet.SpriteSheet.OracleElderRunLeftSprites;
 
-            _keenClimbRightSprites = new Image[]
-            {
-                Properties.Resources.oracle_elder_wall_climb_right1,
-                Properties.Resources.oracle_elder_wall_climb_right2,
-                Properties.Resources.oracle_elder_wall_climb_right3,
-                Properties.Resources.oracle_elder_wall_climb_right4
-            };
+            _keenClimbRightSprites = SpriteSheet.SpriteSheet.OracleElderClimbRightSprites;
 
-            _keenClimbLeftSprites = new Image[]
-            {
-                Properties.Resources.oracle_elder_wall_climb_left1,
-                Properties.Resources.oracle_elder_wall_climb_left2,
-                Properties.Resources.oracle_elder_wall_climb_left3,
-                Properties.Resources.oracle_elder_wall_climb_left4
-            };
+            _keenClimbLeftSprites = SpriteSheet.SpriteSheet.OracleElderClimbLeftSprites;
 
-            _keenClimbUpPoleRightSprites = new Image[]
-            {
-                Properties.Resources.oracle_elder_pole_left1,
-                Properties.Resources.oracle_elder_pole_left2,
-                Properties.Resources.oracle_elder_pole_left3
-            };
+            _keenClimbUpPoleRightSprites = SpriteSheet.SpriteSheet.OracleElderClimbUpPoleRightSprites;
 
-            _keenClimbUpPoleLeftSprites = new Image[]
-            {
-                Properties.Resources.oracle_elder_pole_right1,
-                Properties.Resources.oracle_elder_pole_right2,
-                Properties.Resources.oracle_elder_pole_right3
-            };
+            _keenClimbUpPoleLeftSprites = SpriteSheet.SpriteSheet.OracleElderClimbUpPoleLeftSprites;
 
-            _keenClimbDownPoleSprites = new Image[]
-            {
-                Properties.Resources.oracle_elder_shimmy_down1,
-                Properties.Resources.oracle_elder_shimmy_down2,
-                Properties.Resources.oracle_elder_shimmy_down3,
-                Properties.Resources.oracle_elder_shimmy_down4,
-            };
+            _keenClimbDownPoleSprites = SpriteSheet.SpriteSheet.OracleElderClimbDownPoleSprites;
 
-            _keenLookDownSprites = new Image[]
-            {
-                Properties.Resources.oracle_elder_duck,
-                Properties.Resources.oracle_elder_duck
-            };
+            _keenLookDownSprites = SpriteSheet.SpriteSheet.OracleElderLookDownSprites;
 
-            _keenDoorEnterSprites = new Image[]
-            {
-                Properties.Resources.oracle_elder_walk_through_door1,
-                Properties.Resources.oracle_elder_walk_through_door2,
-                Properties.Resources.oracle_elder_walk_through_door3,
-                Properties.Resources.oracle_elder_walk_through_door4,
-                Properties.Resources.oracle_elder_walk_through_door5
-            };
+            _keenDoorEnterSprites = SpriteSheet.SpriteSheet.OracleElderDoorEnterSprites;
 
-            _keenShootUpAerial = Properties.Resources.oracle_elder_shoot_up_aerial;
-            _keenShootDownAerial = Properties.Resources.oracle_elder_shoot_down_aerial;
-            _keenShootRightAerial = Properties.Resources.oracle_elder_shoot_right_aerial;
-            _keenShootLeftAerial = Properties.Resources.oracle_elder_shoot_left_aerial;
+            _keenShootUpAerial = SpriteSheet.SpriteSheet.OracleElderShootUpAerial;
+            _keenShootDownAerial = SpriteSheet.SpriteSheet.OracleElderShootDownAerial;
+            _keenShootRightAerial = SpriteSheet.SpriteSheet.OracleElderShootRightAerial;
+            _keenShootLeftAerial = SpriteSheet.SpriteSheet.OracleElderShootLeftAerial;
 
-            _keenShootUp = Properties.Resources.oracle_elder_shoot_up_standing;
-            _keenShootLeft = Properties.Resources.oracle_elder_shoot_left_standing;
-            _keenShootRight = Properties.Resources.oracle_elder_shoot_right_standing;
+            _keenShootUp = SpriteSheet.SpriteSheet.OracleElderShootUp;
+            _keenShootLeft = SpriteSheet.SpriteSheet.OracleElderShootLeft;
+            _keenShootRight = SpriteSheet.SpriteSheet.OracleElderShootRight;
 
-            _keenShootDownRightPole = Properties.Resources.oracle_elder_shoot_down_pole_right;
-            _keenShootUpRightPole = Properties.Resources.oracle_elder_shoot_up_pole_right;
-            _keenShootDownLeftPole = Properties.Resources.oracle_elder_shoot_down_pole_left;
-            _keenShootUpLeftPole = Properties.Resources.oracle_elder_shoot_up_pole_left;
-            _keenShootPoleLeft = Properties.Resources.oracle_elder_shoot_left_pole;
-            _keenShootPoleRight = Properties.Resources.oracle_elder_shoot_right_pole;
+            _keenShootDownRightPole = SpriteSheet.SpriteSheet.OracleElderShootDownRightPole;
+            _keenShootUpRightPole = SpriteSheet.SpriteSheet.OracleElderShootUpRightPole;
+            _keenShootDownLeftPole = SpriteSheet.SpriteSheet.OracleElderShootDownLeftPole;
+            _keenShootUpLeftPole = SpriteSheet.SpriteSheet.OracleElderShootUpLeftPole;
+            _keenShootPoleLeft = SpriteSheet.SpriteSheet.OracleElderShootPoleLeft;
+            _keenShootPoleRight = SpriteSheet.SpriteSheet.OracleElderShootPoleRight;
 
-            _keenLookUp = Properties.Resources.oracle_elder_look_up;
-            _keenEnterDoor1 = Properties.Resources.oracle_elder_walk_through_door1;
-            _keenStunned = Properties.Resources.oracle_elder_dead1;
-            _keenStandright = Properties.Resources.oracle_elder_stand_right;
-            _keenStandLeft = Properties.Resources.oracle_elder_stand_left;
-            _keenFallRight = Properties.Resources.oracle_elder_fall_right;
-            _keenFallLeft = Properties.Resources.oracle_elder_fall_left;
-            _keenJumpLeft1 = Properties.Resources.oracle_elder_jump_left1;
-            _keenJumpRight1 = Properties.Resources.oracle_elder_jump_right1;
-            _keenHangLeft = Properties.Resources.oracle_elder_wall_hang_left;
-            _keenHangRight = Properties.Resources.oracle_elder_wall_hang_right;
+            _keenLookUp = SpriteSheet.SpriteSheet.OracleElderLookUp;
+            _keenEnterDoor1 = SpriteSheet.SpriteSheet.OracleElderEnterDoor1;
+            _keenStunned = SpriteSheet.SpriteSheet.OracleElderStunned;
+            _keenStandright = SpriteSheet.SpriteSheet.OracleElderStandRight;
+            _keenStandLeft = SpriteSheet.SpriteSheet.OracleElderStandLeft;
+            _keenFallRight = SpriteSheet.SpriteSheet.OracleElderFallRight;
+            _keenFallLeft = SpriteSheet.SpriteSheet.OracleElderFallLeft;
+            _keenJumpLeft1 = SpriteSheet.SpriteSheet.OracleElderJumpLeft1;
+            _keenJumpRight1 = SpriteSheet.SpriteSheet.OracleElderJumpRight1;
+            _keenHangLeft = SpriteSheet.SpriteSheet.OracleElderHangLeft;
+            _keenHangRight = SpriteSheet.SpriteSheet.OracleElderHangRight;
 
-            _keenDead1 = Properties.Resources.oracle_elder_dead1;
-            _keenDead2 = Properties.Resources.oracle_elder_dead2;
+            _keenDead1 = SpriteSheet.SpriteSheet.OracleElderDead1;
+            _keenDead2 = SpriteSheet.SpriteSheet.OracleElderDead2;
 
             this.UpdateSprite();
         }

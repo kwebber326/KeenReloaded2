@@ -3934,5 +3934,4607 @@ namespace KeenReloaded2.Framework.SpriteSheet
 
         #endregion
 
+        #region Characters
+
+        #region Commander Keen
+
+        private static Image[] _keenPogoRightSprites;
+
+        public static Image[] KeenPogoRightSprites
+        {
+            get
+            {
+                if (_keenPogoRightSprites == null)
+                {
+                    _keenPogoRightSprites = new Image[]
+                    {
+                        Properties.Resources.keen_pogo_right1,
+                        Properties.Resources.keen_pogo_right2
+                    };
+                }
+                return _keenPogoRightSprites;
+            }
+        }
+
+        private static Image[] _keenPogoLeftSprites;
+
+        public static Image[] KeenPogoLeftSprites
+        {
+            get
+            {
+                if (_keenPogoLeftSprites == null)
+                {
+                    _keenPogoLeftSprites = new Image[]
+                    {
+                        Properties.Resources.keen_pogo_left1,
+                        Properties.Resources.keen_pogo_left2
+                    };
+                }
+                return _keenPogoLeftSprites;
+            }
+        }
+
+        private static Image[] _keenRunRightSprites;
+
+        public static Image[] KeenRunRightSprites
+        {
+            get
+            {
+                if (_keenRunRightSprites == null)
+                {
+                    _keenRunRightSprites = new Image[]
+                    {
+                        Properties.Resources.keen_run_right1,
+                        Properties.Resources.keen_run_right2,
+                        Properties.Resources.keen_run_right3,
+                        Properties.Resources.keen_run_right4
+                    };
+                }
+                return _keenRunRightSprites;
+            }
+        }
+
+        private static Image[] _keenRunLeftSprites;
+
+        public static Image[] KeenRunLeftSprites
+        {
+            get
+            {
+                if (_keenRunLeftSprites == null)
+                {
+                    _keenRunLeftSprites = new Image[]
+                    {
+                        Properties.Resources.keen_run_left1,
+                        Properties.Resources.keen_run_left2,
+                        Properties.Resources.keen_run_left3,
+                        Properties.Resources.keen_run_left4
+                    };
+                }
+                return _keenRunLeftSprites;
+            }
+        }
+
+        private static Image[] _keenClimbRightSprites;
+
+        public static Image[] KeenClimbRightSprites
+        {
+            get
+            {
+                if (_keenClimbRightSprites == null)
+                {
+                    _keenClimbRightSprites = new Image[]
+                    {
+                        Properties.Resources.keen_climb_right1,
+                        Properties.Resources.keen_climb_right2,
+                        Properties.Resources.keen_climb_right3,
+                        Properties.Resources.keen_climb_right4
+                    };
+                }
+                return _keenClimbRightSprites;
+            }
+        }
+
+        private static Image[] _keenClimbLeftSprites;
+
+        public static Image[] KeenClimbLeftSprites
+        {
+            get
+            {
+                if (_keenClimbLeftSprites == null)
+                {
+                    _keenClimbLeftSprites = new Image[]
+                    {
+                        Properties.Resources.keen_climb_left1,
+                        Properties.Resources.keen_climb_left2,
+                        Properties.Resources.keen_climb_left3,
+                        Properties.Resources.keen_climb_left4
+                    };
+                }
+                return _keenClimbLeftSprites;
+            }
+        }
+
+        private static Image[] _keenClimbUpPoleLeftSprites;
+
+        public static Image[] KeenClimbUpPoleLeftSprites
+        {
+            get
+            {
+                if (_keenClimbUpPoleLeftSprites == null)
+                {
+                    _keenClimbUpPoleLeftSprites = new Image[]
+                    {
+                        Properties.Resources.keen_pole_left1,
+                        Properties.Resources.keen_pole_left2,
+                        Properties.Resources.keen_pole_left3
+                    };
+                }
+                return _keenClimbUpPoleLeftSprites;
+            }
+        }
+
+        private static Image[] _keenClimbUpPoleRightSprites;
+
+        public static Image[] KeenClimbUpPoleRightSprites
+        {
+            get
+            {
+                if (_keenClimbUpPoleRightSprites == null)
+                {
+                    _keenClimbUpPoleRightSprites = new Image[]
+                    {
+                        Properties.Resources.keen_pole_right1,
+                        Properties.Resources.keen_pole_right2,
+                        Properties.Resources.keen_pole_right3
+                    };
+                }
+                return _keenClimbUpPoleRightSprites;
+            }
+        }
+
+        private static Image[] _keenClimbDownPoleSprites;
+
+        public static Image[] KeenClimbDownPoleSprites
+        {
+            get
+            {
+                if (_keenClimbDownPoleSprites == null)
+                {
+                    _keenClimbDownPoleSprites = new Image[]
+                    {
+                        Properties.Resources.keen_shimmy_down1,
+                        Properties.Resources.keen_shimmy_down2,
+                        Properties.Resources.keen_shimmy_down3,
+                        Properties.Resources.keen_shimmy_down4
+                    };
+                }
+                return _keenClimbDownPoleSprites;
+            }
+        }
+
+        private static Image[] _keenLookDownSprites;
+
+        public static Image[] KeenLookDownSprites
+        {
+            get
+            {
+                if (_keenLookDownSprites == null)
+                {
+                    _keenLookDownSprites = new Image[]
+                    {
+                        Properties.Resources.keen_look_down1,
+                        Properties.Resources.keen_look_down2
+                    };
+                }
+                return _keenLookDownSprites;
+            }
+        }
+
+        private static Image[] _keenDoorEnterSprites;
+
+        public static Image[] KeenDoorEnterSprites
+        {
+            get
+            {
+                if (_keenDoorEnterSprites == null)
+                {
+                    _keenDoorEnterSprites = new Image[]
+                    {
+                        Properties.Resources.keen_enter_door1,
+                        Properties.Resources.keen_enter_door2,
+                        Properties.Resources.keen_enter_door3,
+                        Properties.Resources.keen_enter_door4,
+                        Properties.Resources.keen_enter_door5
+                    };
+                }
+                return _keenDoorEnterSprites;
+            }
+        }
+
+        private static Image _keenShootUpAerial;
+
+        public static Image KeenShootUpAerial
+        {
+            get
+            {
+                if (_keenShootUpAerial == null)
+                {
+                    _keenShootUpAerial = Properties.Resources.keen_shoot_up_aerial;
+                }
+                return _keenShootUpAerial;
+            }
+        }
+
+        private static Image _keenShootDownAerial;
+
+        public static Image KeenShootDownAerial
+        {
+            get
+            {
+                if (_keenShootDownAerial == null)
+                {
+                    _keenShootDownAerial = Properties.Resources.keen_shoot_down_aerial;
+                }
+                return _keenShootDownAerial;
+            }
+        }
+
+        private static Image _keenShootRightAerial;
+
+        public static Image KeenShootRightAerial
+        {
+            get
+            {
+                if (_keenShootRightAerial == null)
+                {
+                    _keenShootRightAerial = Properties.Resources.keen_shoot_right_aerial;
+                }
+                return _keenShootRightAerial;
+            }
+        }
+
+        private static Image _keenShootLeftAerial;
+
+        public static Image KeenShootLeftAerial
+        {
+            get
+            {
+                if (_keenShootLeftAerial == null)
+                {
+                    _keenShootLeftAerial = Properties.Resources.keen_shoot_left_aerial;
+                }
+                return _keenShootLeftAerial;
+            }
+        }
+
+        private static Image _keenShootUp;
+
+        public static Image KeenShootUp
+        {
+            get
+            {
+                if (_keenShootUp == null)
+                {
+                    _keenShootUp = Properties.Resources.keen_shoot_up;
+                }
+                return _keenShootUp;
+            }
+        }
+
+        private static Image _keenShootLeft;
+
+        public static Image KeenShootLeft
+        {
+            get
+            {
+                if (_keenShootLeft == null)
+                {
+                    _keenShootLeft = Properties.Resources.keen_shoot_left_standing;
+                }
+                return _keenShootLeft;
+            }
+        }
+
+        private static Image _keenShootRight;
+
+        public static Image KeenShootRight
+        {
+            get
+            {
+                if (_keenShootRight == null)
+                {
+                    _keenShootRight = Properties.Resources.keen_shoot_right_standing;
+                }
+                return _keenShootRight;
+            }
+        }
+
+        private static Image _keenShootDownRightPole;
+
+        public static Image KeenShootDownRightPole
+        {
+            get
+            {
+                if (_keenShootDownRightPole == null)
+                {
+                    _keenShootDownRightPole = Properties.Resources.keen_shoot_down_pole_right;
+                }
+                return _keenShootDownRightPole;
+            }
+        }
+
+        private static Image _keenShootUpRightPole;
+
+        public static Image KeenShootUpRightPole
+        {
+            get
+            {
+                if (_keenShootUpRightPole == null)
+                {
+                    _keenShootUpRightPole = Properties.Resources.keen_shoot_up_pole_right;
+                }
+                return _keenShootUpRightPole;
+            }
+        }
+
+        private static Image _keenShootDownLeftPole;
+
+        public static Image KeenShootDownLeftPole
+        {
+            get
+            {
+                if (_keenShootDownLeftPole == null)
+                {
+                    _keenShootDownLeftPole = Properties.Resources.keen_shoot_down_pole_left;
+                }
+                return _keenShootDownLeftPole;
+            }
+        }
+
+        private static Image _keenShootUpLeftPole;
+
+        public static Image KeenShootUpLeftPole
+        {
+            get
+            {
+                if (_keenShootUpLeftPole == null)
+                {
+                    _keenShootUpLeftPole = Properties.Resources.keen_shoot_up_pole_left;
+                }
+                return _keenShootUpLeftPole;
+            }
+        }
+
+        private static Image _keenShootPoleLeft;
+
+        public static Image KeenShootPoleLeft
+        {
+            get
+            {
+                if (_keenShootPoleLeft == null)
+                {
+                    _keenShootPoleLeft = Properties.Resources.keen_shoot_left_pole;
+                }
+                return _keenShootPoleLeft;
+            }
+        }
+
+        private static Image _keenShootPoleRight;
+
+        public static Image KeenShootPoleRight
+        {
+            get
+            {
+                if (_keenShootPoleRight == null)
+                {
+                    _keenShootPoleRight = Properties.Resources.keen_shoot_right_pole;
+                }
+                return _keenShootPoleRight;
+            }
+        }
+
+        private static Image _keenLookUp;
+
+        public static Image KeenLookUp
+        {
+            get
+            {
+                if (_keenLookUp == null)
+                {
+                    _keenLookUp = Properties.Resources.keen_look_up;
+                }
+                return _keenLookUp;
+            }
+        }
+
+        public static Image KeenEnterDoor1
+        {
+            get
+            {
+                return KeenDoorEnterSprites[0];
+            }
+        }
+
+        private static Image _keenStunned;
+
+        public static Image KeenStunned
+        {
+            get
+            {
+                if (_keenStunned == null)
+                {
+                    _keenStunned = Properties.Resources.keen_stunned;
+                }
+                return _keenStunned;
+            }
+        }
+
+        private static Image _keenStandRight;
+
+        public static Image KeenStandRight
+        {
+            get
+            {
+                if (_keenStandRight == null)
+                {
+                    _keenStandRight = Properties.Resources.keen_stand_right;
+                }
+                return _keenStandRight;
+            }
+        }
+
+        private static Image _keenStandLeft;
+
+        public static Image KeenStandLeft
+        {
+            get
+            {
+                if (_keenStandLeft == null)
+                {
+                    _keenStandLeft = Properties.Resources.keen_stand_left;
+                }
+                return _keenStandLeft;
+            }
+        }
+
+        private static Image _keenFallRight;
+
+        public static Image KeenFallRight
+        {
+            get
+            {
+                if (_keenFallRight == null)
+                {
+                    _keenFallRight = Properties.Resources.keen_fall_right;
+                }
+                return _keenFallRight;
+            }
+        }
+
+        private static Image _keenFallLeft;
+
+        public static Image KeenFallLeft
+        {
+            get
+            {
+                if (_keenFallLeft == null)
+                {
+                    _keenFallLeft = Properties.Resources.keen_fall_left;
+                }
+                return _keenFallLeft;
+            }
+        }
+
+        private static Image _keenJumpLeft1;
+
+        public static Image KeenJumpLeft1
+        {
+            get
+            {
+                if (_keenJumpLeft1 == null)
+                {
+                    _keenJumpLeft1 = Properties.Resources.keen_jump_left1;
+                }
+                return _keenJumpLeft1;
+            }
+        }
+
+        private static Image _keenJumpRight1;
+
+        public static Image KeenJumpRight1
+        {
+            get
+            {
+                if (_keenJumpRight1 == null)
+                {
+                    _keenJumpRight1 = Properties.Resources.keen_jump_right1;
+                }
+                return _keenJumpRight1;
+            }
+        }
+
+        private static Image _keenHangLeft;
+
+        public static Image KeenHangLeft
+        {
+            get
+            {
+                if (_keenHangLeft == null)
+                {
+                    _keenHangLeft = Properties.Resources.keen_hang_left;
+                }
+                return _keenHangLeft;
+            }
+        }
+
+        private static Image _keenHangRight;
+
+        public static Image KeenHangRight
+        {
+            get
+            {
+                if (_keenHangRight == null)
+                {
+                    _keenHangRight = Properties.Resources.keen_hang_right;
+                }
+                return _keenHangRight;
+            }
+        }
+
+        private static Image _keenDead1;
+
+        public static Image KeenDead1
+        {
+            get
+            {
+                if (_keenDead1 == null)
+                {
+                    _keenDead1 = Properties.Resources.keen_dead1;
+                }
+                return _keenDead1;
+            }
+        }
+
+        private static Image _keenDead2;
+
+        public static Image KeenDead2
+        {
+            get
+            {
+                if (_keenDead2 == null)
+                {
+                    _keenDead2 = Properties.Resources.keen_dead2;
+                }
+                return _keenDead2;
+            }
+        }
+
+        public static Image KeenPogoRight1
+        {
+            get
+            {
+                return KeenPogoRightSprites[0];
+            }
+        }
+
+        public static Image KeenPogoRight2
+        {
+            get
+            {
+                return KeenPogoRightSprites[1];
+            }
+        }
+
+        public static Image KeenPogoLeft1
+        {
+            get
+            {
+                return KeenPogoLeftSprites[0];
+            }
+        }
+
+        public static Image KeenPogoLeft2
+        {
+            get
+            {
+                return KeenPogoLeftSprites[1];
+            }
+        }
+
+        #endregion
+
+        #region Baby Louie
+
+        private static Image[] _babyLouiePogoRightSprites;
+
+        public static Image[] BabyLouiePogoRightSprites
+        {
+            get
+            {
+                if (_babyLouiePogoRightSprites == null)
+                {
+                    _babyLouiePogoRightSprites = new Image[]
+                    {
+                        Properties.Resources.baby_louie_pogo_right1,
+                        Properties.Resources.baby_louie_pogo_right2
+                    };
+                }
+                return _babyLouiePogoRightSprites;
+            }
+        }
+
+        private static Image[] _babyLouiePogoLeftSprites;
+
+        public static Image[] BabyLouiePogoLeftSprites
+        {
+            get
+            {
+                if (_babyLouiePogoLeftSprites == null)
+                {
+                    _babyLouiePogoLeftSprites = new Image[]
+                    {
+                        Properties.Resources.baby_louie_pogo_left1,
+                        Properties.Resources.baby_louie_pogo_left2
+                    };
+                }
+                return _babyLouiePogoLeftSprites;
+            }
+        }
+
+        private static Image[] _babyLouieRunRightSprites;
+
+        public static Image[] BabyLouieRunRightSprites
+        {
+            get
+            {
+                if (_babyLouieRunRightSprites == null)
+                {
+                    _babyLouieRunRightSprites = new Image[]
+                    {
+                        Properties.Resources.baby_louie_run_right1,
+                        Properties.Resources.baby_louie_run_right2,
+                        Properties.Resources.baby_louie_run_right3,
+                        Properties.Resources.baby_louie_run_right4
+                    };
+                }
+                return _babyLouieRunRightSprites;
+            }
+        }
+
+        private static Image[] _babyLouieRunLeftSprites;
+
+        public static Image[] BabyLouieRunLeftSprites
+        {
+            get
+            {
+                if (_babyLouieRunLeftSprites == null)
+                {
+                    _babyLouieRunLeftSprites = new Image[]
+                    {
+                        Properties.Resources.baby_louie_run_left1,
+                        Properties.Resources.baby_louie_run_left2,
+                        Properties.Resources.baby_louie_run_left3,
+                        Properties.Resources.baby_louie_run_left4
+                    };
+                }
+                return _babyLouieRunLeftSprites;
+            }
+        }
+
+        private static Image[] _babyLouieClimbRightSprites;
+
+        public static Image[] BabyLouieClimbRightSprites
+        {
+            get
+            {
+                if (_babyLouieClimbRightSprites == null)
+                {
+                    _babyLouieClimbRightSprites = new Image[]
+                    {
+                        Properties.Resources.baby_louie_wall_climb_right1,
+                        Properties.Resources.baby_louie_wall_climb_right2,
+                        Properties.Resources.baby_louie_wall_climb_right3,
+                        Properties.Resources.baby_louie_wall_climb_right4
+                    };
+                }
+                return _babyLouieClimbRightSprites;
+            }
+        }
+
+        private static Image[] _babyLouieClimbLeftSprites;
+
+        public static Image[] BabyLouieClimbLeftSprites
+        {
+            get
+            {
+                if (_babyLouieClimbLeftSprites == null)
+                {
+                    _babyLouieClimbLeftSprites = new Image[]
+                    {
+                        Properties.Resources.baby_louie_wall_climb_left1,
+                        Properties.Resources.baby_louie_wall_climb_left2,
+                        Properties.Resources.baby_louie_wall_climb_left3,
+                        Properties.Resources.baby_louie_wall_climb_left4
+                    };
+                }
+                return _babyLouieClimbLeftSprites;
+            }
+        }
+
+        private static Image[] _babyLouieClimbUpPoleRightSprites;
+
+        public static Image[] BabyLouieClimbUpPoleRightSprites
+        {
+            get
+            {
+                if (_babyLouieClimbUpPoleRightSprites == null)
+                {
+                    _babyLouieClimbUpPoleRightSprites = new Image[]
+                    {
+                        Properties.Resources.baby_louie_pole_left1,
+                        Properties.Resources.baby_louie_pole_left2,
+                        Properties.Resources.baby_louie_pole_left3
+                    };
+                }
+                return _babyLouieClimbUpPoleRightSprites;
+            }
+        }
+
+        private static Image[] _babyLouieClimbUpPoleLeftSprites;
+
+        public static Image[] BabyLouieClimbUpPoleLeftSprites
+        {
+            get
+            {
+                if (_babyLouieClimbUpPoleLeftSprites == null)
+                {
+                    _babyLouieClimbUpPoleLeftSprites = new Image[]
+                    {
+                        Properties.Resources.baby_louie_pole_right1,
+                        Properties.Resources.baby_louie_pole_right2,
+                        Properties.Resources.baby_louie_pole_right3
+                    };
+                }
+                return _babyLouieClimbUpPoleLeftSprites;
+            }
+        }
+
+        private static Image[] _babyLouieClimbDownPoleSprites;
+
+        public static Image[] BabyLouieClimbDownPoleSprites
+        {
+            get
+            {
+                if (_babyLouieClimbDownPoleSprites == null)
+                {
+                    _babyLouieClimbDownPoleSprites = new Image[]
+                    {
+                        Properties.Resources.baby_louie_shimmy_down1,
+                        Properties.Resources.baby_louie_shimmy_down2,
+                        Properties.Resources.baby_louie_shimmy_down3,
+                        Properties.Resources.baby_louie_shimmy_down4
+                    };
+                }
+                return _babyLouieClimbDownPoleSprites;
+            }
+        }
+
+        private static Image[] _babyLouieLookDownSprites;
+
+        public static Image[] BabyLouieLookDownSprites
+        {
+            get
+            {
+                if (_babyLouieLookDownSprites == null)
+                {
+                    var duckImage = Properties.Resources.baby_louie_duck;
+                    _babyLouieLookDownSprites = new Image[]
+                    {
+                        duckImage,
+                        duckImage
+                    };
+                }
+                return _babyLouieLookDownSprites;
+            }
+        }
+
+        private static Image[] _babyLouieDoorEnterSprites;
+
+        public static Image[] BabyLouieDoorEnterSprites
+        {
+            get
+            {
+                if (_babyLouieDoorEnterSprites == null)
+                {
+                    _babyLouieDoorEnterSprites = new Image[]
+                    {
+                        Properties.Resources.baby_louie_walk_through_door1,
+                        Properties.Resources.baby_louie_walk_through_door2,
+                        Properties.Resources.baby_louie_walk_through_door3,
+                        Properties.Resources.baby_louie_walk_through_door4,
+                        Properties.Resources.baby_louie_walk_through_door5
+                    };
+                }
+                return _babyLouieDoorEnterSprites;
+            }
+        }
+
+        private static Image _babyLouieShootUpAerial;
+
+        public static Image BabyLouieShootUpAerial
+        {
+            get
+            {
+                if (_babyLouieShootUpAerial == null)
+                {
+                    _babyLouieShootUpAerial = Properties.Resources.baby_louie_shoot_up_aerial;
+                }
+                return _babyLouieShootUpAerial;
+            }
+        }
+
+        private static Image _babyLouieShootDownAerial;
+
+        public static Image BabyLouieShootDownAerial
+        {
+            get
+            {
+                if (_babyLouieShootDownAerial == null)
+                {
+                    _babyLouieShootDownAerial = Properties.Resources.baby_louie_shoot_down_aerial;
+                }
+                return _babyLouieShootDownAerial;
+            }
+        }
+
+        private static Image _babyLouieShootRightAerial;
+
+        public static Image BabyLouieShootRightAerial
+        {
+            get
+            {
+                if (_babyLouieShootRightAerial == null)
+                {
+                    _babyLouieShootRightAerial = Properties.Resources.baby_louie_shoot_right_aerial;
+                }
+                return _babyLouieShootRightAerial;
+            }
+        }
+
+        private static Image _babyLouieShootLeftAerial;
+
+        public static Image BabyLouieShootLeftAerial
+        {
+            get
+            {
+                if (_babyLouieShootLeftAerial == null)
+                {
+                    _babyLouieShootLeftAerial = Properties.Resources.baby_louie_shoot_left_aerial;
+                }
+                return _babyLouieShootLeftAerial;
+            }
+        }
+
+        private static Image _babyLouieShootUp;
+
+        public static Image BabyLouieShootUp
+        {
+            get
+            {
+                if (_babyLouieShootUp == null)
+                {
+                    _babyLouieShootUp = Properties.Resources.baby_louie_shoot_up_standing;
+                }
+                return _babyLouieShootUp;
+            }
+        }
+
+        private static Image _babyLouieShootLeft;
+
+        public static Image BabyLouieShootLeft
+        {
+            get
+            {
+                if (_babyLouieShootLeft == null)
+                {
+                    _babyLouieShootLeft = Properties.Resources.baby_louie_shoot_left_standing;
+                }
+                return _babyLouieShootLeft;
+            }
+        }
+
+        private static Image _babyLouieShootRight;
+
+        public static Image BabyLouieShootRight
+        {
+            get
+            {
+                if (_babyLouieShootRight == null)
+                {
+                    _babyLouieShootRight = Properties.Resources.baby_louie_shoot_right_standing;
+                }
+                return _babyLouieShootRight;
+            }
+        }
+
+        private static Image _babyLouieShootDownRightPole;
+
+        public static Image BabyLouieShootDownRightPole
+        {
+            get
+            {
+                if (_babyLouieShootDownRightPole == null)
+                {
+                    _babyLouieShootDownRightPole = Properties.Resources.baby_louie_shoot_down_pole_right;
+                }
+                return _babyLouieShootDownRightPole;
+            }
+        }
+
+        private static Image _babyLouieShootUpRightPole;
+
+        public static Image BabyLouieShootUpRightPole
+        {
+            get
+            {
+                if (_babyLouieShootUpRightPole == null)
+                {
+                    _babyLouieShootUpRightPole = Properties.Resources.baby_louie_shoot_up_pole_right;
+                }
+                return _babyLouieShootUpRightPole;
+            }
+        }
+
+        private static Image _babyLouieShootDownLeftPole;
+
+        public static Image BabyLouieShootDownLeftPole
+        {
+            get
+            {
+                if (_babyLouieShootDownLeftPole == null)
+                {
+                    _babyLouieShootDownLeftPole = Properties.Resources.baby_louie_shoot_down_pole_left;
+                }
+                return _babyLouieShootDownLeftPole;
+            }
+        }
+
+        private static Image _babyLouieShootUpLeftPole;
+
+        public static Image BabyLouieShootUpLeftPole
+        {
+            get
+            {
+                if (_babyLouieShootUpLeftPole == null)
+                {
+                    _babyLouieShootUpLeftPole = Properties.Resources.baby_louie_shoot_up_pole_left;
+                }
+                return _babyLouieShootUpLeftPole;
+            }
+        }
+
+        private static Image _babyLouieShootPoleLeft;
+
+        public static Image BabyLouieShootPoleLeft
+        {
+            get
+            {
+                if (_babyLouieShootPoleLeft == null)
+                {
+                    _babyLouieShootPoleLeft = Properties.Resources.baby_louie_shoot_left_pole;
+                }
+                return _babyLouieShootPoleLeft;
+            }
+        }
+
+        private static Image _babyLouieShootPoleRight;
+
+        public static Image BabyLouieShootPoleRight
+        {
+            get
+            {
+                if (_babyLouieShootPoleRight == null)
+                {
+                    _babyLouieShootPoleRight = Properties.Resources.baby_louie_shoot_right_pole;
+                }
+                return _babyLouieShootPoleRight;
+            }
+        }
+
+        private static Image _babyLouieLookUp;
+
+        public static Image BabyLouieLookUp
+        {
+            get
+            {
+                if (_babyLouieLookUp == null)
+                {
+                    _babyLouieLookUp = Properties.Resources.baby_louie_look_up;
+                }
+                return _babyLouieLookUp;
+            }
+        }
+
+        public static Image BabyLouieEnterDoor1
+        {
+            get
+            {
+                return BabyLouieDoorEnterSprites[0];
+            }
+        }
+
+        public static Image BabyLouieStunned
+        {
+            get
+            {
+                return BabyLouieDead1;
+            }
+        }
+
+        private static Image _babyLouieStandRight;
+
+        public static Image BabyLouieStandRight
+        {
+            get
+            {
+                if (_babyLouieStandRight == null)
+                {
+                    _babyLouieStandRight = Properties.Resources.baby_louie_stand_right;
+                }
+                return _babyLouieStandRight;
+            }
+        }
+
+        private static Image _babyLouieStandLeft;
+
+        public static Image BabyLouieStandLeft
+        {
+            get
+            {
+                if (_babyLouieStandLeft == null)
+                {
+                    _babyLouieStandLeft = Properties.Resources.baby_louie_stand_left;
+                }
+                return _babyLouieStandLeft;
+            }
+        }
+
+        private static Image _babyLouieFallRight;
+
+        public static Image BabyLouieFallRight
+        {
+            get
+            {
+                if (_babyLouieFallRight == null)
+                {
+                    _babyLouieFallRight = Properties.Resources.baby_louie_fall_right;
+                }
+                return _babyLouieFallRight;
+            }
+        }
+
+        private static Image _babyLouieFallLeft;
+
+        public static Image BabyLouieFallLeft
+        {
+            get
+            {
+                if (_babyLouieFallLeft == null)
+                {
+                    _babyLouieFallLeft = Properties.Resources.baby_louie_fall_left;
+                }
+                return _babyLouieFallLeft;
+            }
+        }
+
+        private static Image _babyLouieJumpLeft1;
+
+        public static Image BabyLouieJumpLeft1
+        {
+            get
+            {
+                if (_babyLouieJumpLeft1 == null)
+                {
+                    _babyLouieJumpLeft1 = Properties.Resources.baby_louie_jump_left1;
+                }
+                return _babyLouieJumpLeft1;
+            }
+        }
+
+        private static Image _babyLouieJumpRight1;
+
+        public static Image BabyLouieJumpRight1
+        {
+            get
+            {
+                if (_babyLouieJumpRight1 == null)
+                {
+                    _babyLouieJumpRight1 = Properties.Resources.baby_louie_jump_right1;
+                }
+                return _babyLouieJumpRight1;
+            }
+        }
+
+        private static Image _babyLouieHangLeft;
+
+        public static Image BabyLouieHangLeft
+        {
+            get
+            {
+                if (_babyLouieHangLeft == null)
+                {
+                    _babyLouieHangLeft = Properties.Resources.baby_louie_wall_hang_left;
+                }
+                return _babyLouieHangLeft;
+            }
+        }
+
+        private static Image _babyLouieHangRight;
+
+        public static Image BabyLouieHangRight
+        {
+            get
+            {
+                if (_babyLouieHangRight == null)
+                {
+                    _babyLouieHangRight = Properties.Resources.baby_louie_wall_hang_right;
+                }
+                return _babyLouieHangRight;
+            }
+        }
+
+        private static Image _babyLouieDead1;
+
+        public static Image BabyLouieDead1
+        {
+            get
+            {
+                if (_babyLouieDead1 == null)
+                {
+                    _babyLouieDead1 = Properties.Resources.baby_louie_dead1;
+                }
+                return _babyLouieDead1;
+            }
+        }
+
+        private static Image _babyLouieDead2;
+
+        public static Image BabyLouieDead2
+        {
+            get
+            {
+                if (_babyLouieDead2 == null)
+                {
+                    _babyLouieDead2 = Properties.Resources.baby_louie_dead2;
+                }
+                return _babyLouieDead2;
+            }
+        }
+
+        #endregion
+
+        #region Council Page
+
+        private static Image[] _councilPagePogoRightSprites;
+
+        public static Image[] CouncilPagePogoRightSprites
+        {
+            get
+            {
+                if (_councilPagePogoRightSprites == null)
+                {
+                    _councilPagePogoRightSprites = new Image[]
+                    {
+                        Properties.Resources.council_page_pogo_right1,
+                        Properties.Resources.council_page_pogo_right2
+                    };
+                }
+                return _councilPagePogoRightSprites;
+            }
+        }
+
+        private static Image[] _councilPagePogoLeftSprites;
+
+        public static Image[] CouncilPagePogoLeftSprites
+        {
+            get
+            {
+                if (_councilPagePogoLeftSprites == null)
+                {
+                    _councilPagePogoLeftSprites = new Image[]
+                    {
+                        Properties.Resources.council_page_pogo_left1,
+                        Properties.Resources.council_page_pogo_left2
+                    };
+                }
+                return _councilPagePogoLeftSprites;
+            }
+        }
+
+        private static Image[] _councilPageRunRightSprites;
+
+        public static Image[] CouncilPageRunRightSprites
+        {
+            get
+            {
+                if (_councilPageRunRightSprites == null)
+                {
+                    _councilPageRunRightSprites = new Image[]
+                    {
+                        Properties.Resources.council_page_run_right1,
+                        Properties.Resources.council_page_run_right2,
+                        Properties.Resources.council_page_run_right3,
+                        Properties.Resources.council_page_run_right4
+                    };
+                }
+                return _councilPageRunRightSprites;
+            }
+        }
+
+        private static Image[] _councilPageRunLeftSprites;
+
+        public static Image[] CouncilPageRunLeftSprites
+        {
+            get
+            {
+                if (_councilPageRunLeftSprites == null)
+                {
+                    _councilPageRunLeftSprites = new Image[]
+                    {
+                        Properties.Resources.council_page_run_left1,
+                        Properties.Resources.council_page_run_left2,
+                        Properties.Resources.council_page_run_left3,
+                        Properties.Resources.council_page_run_left4
+                    };
+                }
+                return _councilPageRunLeftSprites;
+            }
+        }
+
+        private static Image[] _councilPageClimbRightSprites;
+
+        public static Image[] CouncilPageClimbRightSprites
+        {
+            get
+            {
+                if (_councilPageClimbRightSprites == null)
+                {
+                    _councilPageClimbRightSprites = new Image[]
+                    {
+                        Properties.Resources.council_page_wall_climb_right1,
+                        Properties.Resources.council_page_wall_climb_right2,
+                        Properties.Resources.council_page_wall_climb_right3,
+                        Properties.Resources.council_page_wall_climb_right4
+                    };
+                }
+                return _councilPageClimbRightSprites;
+            }
+        }
+
+        private static Image[] _councilPageClimbLeftSprites;
+
+        public static Image[] CouncilPageClimbLeftSprites
+        {
+            get
+            {
+                if (_councilPageClimbLeftSprites == null)
+                {
+                    _councilPageClimbLeftSprites = new Image[]
+                    {
+                        Properties.Resources.council_page_wall_climb_left1,
+                        Properties.Resources.council_page_wall_climb_left2,
+                        Properties.Resources.council_page_wall_climb_left3,
+                        Properties.Resources.council_page_wall_climb_left4
+                    };
+                }
+                return _councilPageClimbLeftSprites;
+            }
+        }
+
+        private static Image[] _councilPageClimbUpPoleRightSprites;
+
+        public static Image[] CouncilPageClimbUpPoleRightSprites
+        {
+            get
+            {
+                if (_councilPageClimbUpPoleRightSprites == null)
+                {
+                    _councilPageClimbUpPoleRightSprites = new Image[]
+                    {
+                        Properties.Resources.council_page_pole_left1,
+                        Properties.Resources.council_page_pole_left2,
+                        Properties.Resources.council_page_pole_left3
+                    };
+                }
+                return _councilPageClimbUpPoleRightSprites;
+            }
+        }
+
+        private static Image[] _councilPageClimbUpPoleLeftSprites;
+
+        public static Image[] CouncilPageClimbUpPoleLeftSprites
+        {
+            get
+            {
+                if (_councilPageClimbUpPoleLeftSprites == null)
+                {
+                    _councilPageClimbUpPoleLeftSprites = new Image[]
+                    {
+                        Properties.Resources.council_page_pole_right1,
+                        Properties.Resources.council_page_pole_right2,
+                        Properties.Resources.council_page_pole_right3
+                    };
+                }
+                return _councilPageClimbUpPoleLeftSprites;
+            }
+        }
+
+        private static Image[] _councilPageClimbDownPoleSprites;
+
+        public static Image[] CouncilPageClimbDownPoleSprites
+        {
+            get
+            {
+                if (_councilPageClimbDownPoleSprites == null)
+                {
+                    _councilPageClimbDownPoleSprites = new Image[]
+                    {
+                        Properties.Resources.council_page_shimmy_down1,
+                        Properties.Resources.council_page_shimmy_down2,
+                        Properties.Resources.council_page_shimmy_down3,
+                        Properties.Resources.council_page_shimmy_down4
+                    };
+                }
+                return _councilPageClimbDownPoleSprites;
+            }
+        }
+
+        private static Image[] _councilPageLookDownSprites;
+
+        public static Image[] CouncilPageLookDownSprites
+        {
+            get
+            {
+                if (_councilPageLookDownSprites == null)
+                {
+                    var duckImage = Properties.Resources.council_page_duck;
+                    _councilPageLookDownSprites = new Image[]
+                    {
+                        duckImage,
+                        duckImage
+                    };
+                }
+                return _councilPageLookDownSprites;
+            }
+        }
+
+        private static Image[] _councilPageDoorEnterSprites;
+
+        public static Image[] CouncilPageDoorEnterSprites
+        {
+            get
+            {
+                if (_councilPageDoorEnterSprites == null)
+                {
+                    _councilPageDoorEnterSprites = new Image[]
+                    {
+                        Properties.Resources.council_page_walk_through_door1,
+                        Properties.Resources.council_page_walk_through_door2,
+                        Properties.Resources.council_page_walk_through_door3,
+                        Properties.Resources.council_page_walk_through_door4,
+                        Properties.Resources.council_page_walk_through_door5
+                    };
+                }
+                return _councilPageDoorEnterSprites;
+            }
+        }
+
+        private static Image _councilPageShootUpAerial;
+
+        public static Image CouncilPageShootUpAerial
+        {
+            get
+            {
+                if (_councilPageShootUpAerial == null)
+                {
+                    _councilPageShootUpAerial = Properties.Resources.council_page_shoot_up_aerial;
+                }
+                return _councilPageShootUpAerial;
+            }
+        }
+
+        private static Image _councilPageShootDownAerial;
+
+        public static Image CouncilPageShootDownAerial
+        {
+            get
+            {
+                if (_councilPageShootDownAerial == null)
+                {
+                    _councilPageShootDownAerial = Properties.Resources.council_page_shoot_down_aerial;
+                }
+                return _councilPageShootDownAerial;
+            }
+        }
+
+        private static Image _councilPageShootRightAerial;
+
+        public static Image CouncilPageShootRightAerial
+        {
+            get
+            {
+                if (_councilPageShootRightAerial == null)
+                {
+                    _councilPageShootRightAerial = Properties.Resources.council_page_shoot_right_aerial;
+                }
+                return _councilPageShootRightAerial;
+            }
+        }
+
+        private static Image _councilPageShootLeftAerial;
+
+        public static Image CouncilPageShootLeftAerial
+        {
+            get
+            {
+                if (_councilPageShootLeftAerial == null)
+                {
+                    _councilPageShootLeftAerial = Properties.Resources.council_page_shoot_left_aerial;
+                }
+                return _councilPageShootLeftAerial;
+            }
+        }
+
+        private static Image _councilPageShootUp;
+
+        public static Image CouncilPageShootUp
+        {
+            get
+            {
+                if (_councilPageShootUp == null)
+                {
+                    _councilPageShootUp = Properties.Resources.council_page_shoot_up_standing;
+                }
+                return _councilPageShootUp;
+            }
+        }
+
+        private static Image _councilPageShootLeft;
+
+        public static Image CouncilPageShootLeft
+        {
+            get
+            {
+                if (_councilPageShootLeft == null)
+                {
+                    _councilPageShootLeft = Properties.Resources.council_page_shoot_left_standing;
+                }
+                return _councilPageShootLeft;
+            }
+        }
+
+        private static Image _councilPageShootRight;
+
+        public static Image CouncilPageShootRight
+        {
+            get
+            {
+                if (_councilPageShootRight == null)
+                {
+                    _councilPageShootRight = Properties.Resources.council_page_shoot_right_standing;
+                }
+                return _councilPageShootRight;
+            }
+        }
+
+        private static Image _councilPageShootDownRightPole;
+
+        public static Image CouncilPageShootDownRightPole
+        {
+            get
+            {
+                if (_councilPageShootDownRightPole == null)
+                {
+                    _councilPageShootDownRightPole = Properties.Resources.council_page_shoot_down_pole_right;
+                }
+                return _councilPageShootDownRightPole;
+            }
+        }
+
+        private static Image _councilPageShootUpRightPole;
+
+        public static Image CouncilPageShootUpRightPole
+        {
+            get
+            {
+                if (_councilPageShootUpRightPole == null)
+                {
+                    _councilPageShootUpRightPole = Properties.Resources.council_page_shoot_up_pole_right;
+                }
+                return _councilPageShootUpRightPole;
+            }
+        }
+
+        private static Image _councilPageShootDownLeftPole;
+
+        public static Image CouncilPageShootDownLeftPole
+        {
+            get
+            {
+                if (_councilPageShootDownLeftPole == null)
+                {
+                    _councilPageShootDownLeftPole = Properties.Resources.council_page_shoot_down_pole_left;
+                }
+                return _councilPageShootDownLeftPole;
+            }
+        }
+
+        private static Image _councilPageShootUpLeftPole;
+
+        public static Image CouncilPageShootUpLeftPole
+        {
+            get
+            {
+                if (_councilPageShootUpLeftPole == null)
+                {
+                    _councilPageShootUpLeftPole = Properties.Resources.council_page_shoot_up_pole_left;
+                }
+                return _councilPageShootUpLeftPole;
+            }
+        }
+
+        private static Image _councilPageShootPoleLeft;
+
+        public static Image CouncilPageShootPoleLeft
+        {
+            get
+            {
+                if (_councilPageShootPoleLeft == null)
+                {
+                    _councilPageShootPoleLeft = Properties.Resources.council_page_shoot_left_pole;
+                }
+                return _councilPageShootPoleLeft;
+            }
+        }
+
+        private static Image _councilPageShootPoleRight;
+
+        public static Image CouncilPageShootPoleRight
+        {
+            get
+            {
+                if (_councilPageShootPoleRight == null)
+                {
+                    _councilPageShootPoleRight = Properties.Resources.council_page_shoot_right_pole;
+                }
+                return _councilPageShootPoleRight;
+            }
+        }
+
+        private static Image _councilPageLookUp;
+
+        public static Image CouncilPageLookUp
+        {
+            get
+            {
+                if (_councilPageLookUp == null)
+                {
+                    _councilPageLookUp = Properties.Resources.council_page_look_up;
+                }
+                return _councilPageLookUp;
+            }
+        }
+
+        public static Image CouncilPageEnterDoor1
+        {
+            get
+            {
+                return CouncilPageDoorEnterSprites[0];
+            }
+        }
+
+        public static Image CouncilPageStunned
+        {
+            get
+            {
+                return CouncilPageDead1;
+            }
+        }
+
+        private static Image _councilPageStandRight;
+
+        public static Image CouncilPageStandRight
+        {
+            get
+            {
+                if (_councilPageStandRight == null)
+                {
+                    _councilPageStandRight = Properties.Resources.council_page_stand_right;
+                }
+                return _councilPageStandRight;
+            }
+        }
+
+        private static Image _councilPageStandLeft;
+
+        public static Image CouncilPageStandLeft
+        {
+            get
+            {
+                if (_councilPageStandLeft == null)
+                {
+                    _councilPageStandLeft = Properties.Resources.council_page_stand_left;
+                }
+                return _councilPageStandLeft;
+            }
+        }
+
+        private static Image _councilPageFallRight;
+
+        public static Image CouncilPageFallRight
+        {
+            get
+            {
+                if (_councilPageFallRight == null)
+                {
+                    _councilPageFallRight = Properties.Resources.council_page_fall_right;
+                }
+                return _councilPageFallRight;
+            }
+        }
+
+        private static Image _councilPageFallLeft;
+
+        public static Image CouncilPageFallLeft
+        {
+            get
+            {
+                if (_councilPageFallLeft == null)
+                {
+                    _councilPageFallLeft = Properties.Resources.council_page_fall_left;
+                }
+                return _councilPageFallLeft;
+            }
+        }
+
+        private static Image _councilPageJumpLeft1;
+
+        public static Image CouncilPageJumpLeft1
+        {
+            get
+            {
+                if (_councilPageJumpLeft1 == null)
+                {
+                    _councilPageJumpLeft1 = Properties.Resources.council_page_jump_left1;
+                }
+                return _councilPageJumpLeft1;
+            }
+        }
+
+        private static Image _councilPageJumpRight1;
+
+        public static Image CouncilPageJumpRight1
+        {
+            get
+            {
+                if (_councilPageJumpRight1 == null)
+                {
+                    _councilPageJumpRight1 = Properties.Resources.council_page_jump_right1;
+                }
+                return _councilPageJumpRight1;
+            }
+        }
+
+        private static Image _councilPageHangLeft;
+
+        public static Image CouncilPageHangLeft
+        {
+            get
+            {
+                if (_councilPageHangLeft == null)
+                {
+                    _councilPageHangLeft = Properties.Resources.council_page_wall_hang_left;
+                }
+                return _councilPageHangLeft;
+            }
+        }
+
+        private static Image _councilPageHangRight;
+
+        public static Image CouncilPageHangRight
+        {
+            get
+            {
+                if (_councilPageHangRight == null)
+                {
+                    _councilPageHangRight = Properties.Resources.council_page_wall_hang_right;
+                }
+                return _councilPageHangRight;
+            }
+        }
+
+        private static Image _councilPageDead1;
+
+        public static Image CouncilPageDead1
+        {
+            get
+            {
+                if (_councilPageDead1 == null)
+                {
+                    _councilPageDead1 = Properties.Resources.council_page_dead1;
+                }
+                return _councilPageDead1;
+            }
+        }
+
+        private static Image _councilPageDead2;
+
+        public static Image CouncilPageDead2
+        {
+            get
+            {
+                if (_councilPageDead2 == null)
+                {
+                    _councilPageDead2 = Properties.Resources.council_page_dead2;
+                }
+                return _councilPageDead2;
+            }
+        }
+
+        #endregion
+
+        #region K Chirps
+
+        private static Image[] _kChirpsPogoRightSprites;
+
+        public static Image[] KChirpsPogoRightSprites
+        {
+            get
+            {
+                if (_kChirpsPogoRightSprites == null)
+                {
+                    _kChirpsPogoRightSprites = new Image[]
+                    {
+                        Properties.Resources.keen_dreams_pogo_right1,
+                        Properties.Resources.keen_dreams_pogo_right2
+                    };
+                }
+                return _kChirpsPogoRightSprites;
+            }
+        }
+
+        private static Image[] _kChirpsPogoLeftSprites;
+
+        public static Image[] KChirpsPogoLeftSprites
+        {
+            get
+            {
+                if (_kChirpsPogoLeftSprites == null)
+                {
+                    _kChirpsPogoLeftSprites = new Image[]
+                    {
+                        Properties.Resources.keen_dreams_pogo_left1,
+                        Properties.Resources.keen_dreams_pogo_left2
+                    };
+                }
+                return _kChirpsPogoLeftSprites;
+            }
+        }
+
+        private static Image[] _kChirpsRunRightSprites;
+
+        public static Image[] KChirpsRunRightSprites
+        {
+            get
+            {
+                if (_kChirpsRunRightSprites == null)
+                {
+                    _kChirpsRunRightSprites = new Image[]
+                    {
+                        Properties.Resources.keen_dreams_run_right1,
+                        Properties.Resources.keen_dreams_run_right2,
+                        Properties.Resources.keen_dreams_run_right3,
+                        Properties.Resources.keen_dreams_run_right4
+                    };
+                }
+                return _kChirpsRunRightSprites;
+            }
+        }
+
+        private static Image[] _kChirpsRunLeftSprites;
+
+        public static Image[] KChirpsRunLeftSprites
+        {
+            get
+            {
+                if (_kChirpsRunLeftSprites == null)
+                {
+                    _kChirpsRunLeftSprites = new Image[]
+                    {
+                        Properties.Resources.keen_dreams_run_left1,
+                        Properties.Resources.keen_dreams_run_left2,
+                        Properties.Resources.keen_dreams_run_left3,
+                        Properties.Resources.keen_dreams_run_left4
+                    };
+                }
+                return _kChirpsRunLeftSprites;
+            }
+        }
+
+        private static Image[] _kChirpsClimbRightSprites;
+
+        public static Image[] KChirpsClimbRightSprites
+        {
+            get
+            {
+                if (_kChirpsClimbRightSprites == null)
+                {
+                    _kChirpsClimbRightSprites = new Image[]
+                    {
+                        Properties.Resources.keen_dreams_wall_climb_right1,
+                        Properties.Resources.keen_dreams_wall_climb_right2,
+                        Properties.Resources.keen_dreams_wall_climb_right3,
+                        Properties.Resources.keen_dreams_wall_climb_right4
+                    };
+                }
+                return _kChirpsClimbRightSprites;
+            }
+        }
+
+        private static Image[] _kChirpsClimbLeftSprites;
+
+        public static Image[] KChirpsClimbLeftSprites
+        {
+            get
+            {
+                if (_kChirpsClimbLeftSprites == null)
+                {
+                    _kChirpsClimbLeftSprites = new Image[]
+                    {
+                        Properties.Resources.keen_dreams_wall_climb_left1,
+                        Properties.Resources.keen_dreams_wall_climb_left2,
+                        Properties.Resources.keen_dreams_wall_climb_left3,
+                        Properties.Resources.keen_dreams_wall_climb_left4
+                    };
+                }
+                return _kChirpsClimbLeftSprites;
+            }
+        }
+
+        private static Image[] _kChirpsClimbUpPoleRightSprites;
+
+        public static Image[] KChirpsClimbUpPoleRightSprites
+        {
+            get
+            {
+                if (_kChirpsClimbUpPoleRightSprites == null)
+                {
+                    _kChirpsClimbUpPoleRightSprites = new Image[]
+                    {
+                        Properties.Resources.keen_dreams_pole_left1,
+                        Properties.Resources.keen_dreams_pole_left2,
+                        Properties.Resources.keen_dreams_pole_left3
+                    };
+                }
+                return _kChirpsClimbUpPoleRightSprites;
+            }
+        }
+
+        private static Image[] _kChirpsClimbUpPoleLeftSprites;
+
+        public static Image[] KChirpsClimbUpPoleLeftSprites
+        {
+            get
+            {
+                if (_kChirpsClimbUpPoleLeftSprites == null)
+                {
+                    _kChirpsClimbUpPoleLeftSprites = new Image[]
+                    {
+                        Properties.Resources.keen_dreams_pole_right1,
+                        Properties.Resources.keen_dreams_pole_right2,
+                        Properties.Resources.keen_dreams_pole_right3
+                    };
+                }
+                return _kChirpsClimbUpPoleLeftSprites;
+            }
+        }
+
+        private static Image[] _kChirpsClimbDownPoleSprites;
+
+        public static Image[] KChirpsClimbDownPoleSprites
+        {
+            get
+            {
+                if (_kChirpsClimbDownPoleSprites == null)
+                {
+                    _kChirpsClimbDownPoleSprites = new Image[]
+                    {
+                        Properties.Resources.keen_dreams_shimmy_down1,
+                        Properties.Resources.keen_dreams_shimmy_down2,
+                        Properties.Resources.keen_dreams_shimmy_down3,
+                        Properties.Resources.keen_dreams_shimmy_down4
+                    };
+                }
+                return _kChirpsClimbDownPoleSprites;
+            }
+        }
+
+        private static Image[] _kChirpsLookDownSprites;
+
+        public static Image[] KChirpsLookDownSprites
+        {
+            get
+            {
+                if (_kChirpsLookDownSprites == null)
+                {
+                    var duckImage = Properties.Resources.keen_dreams_duck;
+                    _kChirpsLookDownSprites = new Image[]
+                    {
+                        duckImage,
+                        duckImage
+                    };
+                }
+                return _kChirpsLookDownSprites;
+            }
+        }
+
+        private static Image[] _kChirpsDoorEnterSprites;
+
+        public static Image[] KChirpsDoorEnterSprites
+        {
+            get
+            {
+                if (_kChirpsDoorEnterSprites == null)
+                {
+                    _kChirpsDoorEnterSprites = new Image[]
+                    {
+                        Properties.Resources.keen_dreams_walk_through_door1,
+                        Properties.Resources.keen_dreams_walk_through_door2,
+                        Properties.Resources.keen_dreams_walk_through_door3,
+                        Properties.Resources.keen_dreams_walk_through_door4,
+                        Properties.Resources.keen_dreams_walk_through_door5
+                    };
+                }
+                return _kChirpsDoorEnterSprites;
+            }
+        }
+
+        private static Image _kChirpsShootUpAerial;
+
+        public static Image KChirpsShootUpAerial
+        {
+            get
+            {
+                if (_kChirpsShootUpAerial == null)
+                {
+                    _kChirpsShootUpAerial = Properties.Resources.keen_dreams_shoot_up_aerial;
+                }
+                return _kChirpsShootUpAerial;
+            }
+        }
+
+        private static Image _kChirpsShootDownAerial;
+
+        public static Image KChirpsShootDownAerial
+        {
+            get
+            {
+                if (_kChirpsShootDownAerial == null)
+                {
+                    _kChirpsShootDownAerial = Properties.Resources.keen_dreams_shoot_down_aerial;
+                }
+                return _kChirpsShootDownAerial;
+            }
+        }
+
+        private static Image _kChirpsShootRightAerial;
+
+        public static Image KChirpsShootRightAerial
+        {
+            get
+            {
+                if (_kChirpsShootRightAerial == null)
+                {
+                    _kChirpsShootRightAerial = Properties.Resources.keen_dreams_shoot_right_aerial;
+                }
+                return _kChirpsShootRightAerial;
+            }
+        }
+
+        private static Image _kChirpsShootLeftAerial;
+
+        public static Image KChirpsShootLeftAerial
+        {
+            get
+            {
+                if (_kChirpsShootLeftAerial == null)
+                {
+                    _kChirpsShootLeftAerial = Properties.Resources.keen_dreams_shoot_left_aerial;
+                }
+                return _kChirpsShootLeftAerial;
+            }
+        }
+
+        private static Image _kChirpsShootUp;
+
+        public static Image KChirpsShootUp
+        {
+            get
+            {
+                if (_kChirpsShootUp == null)
+                {
+                    _kChirpsShootUp = Properties.Resources.keen_dreams_shoot_up_standing;
+                }
+                return _kChirpsShootUp;
+            }
+        }
+
+        private static Image _kChirpsShootLeft;
+
+        public static Image KChirpsShootLeft
+        {
+            get
+            {
+                if (_kChirpsShootLeft == null)
+                {
+                    _kChirpsShootLeft = Properties.Resources.keen_dreams_shoot_left_standing;
+                }
+                return _kChirpsShootLeft;
+            }
+        }
+
+        private static Image _kChirpsShootRight;
+
+        public static Image KChirpsShootRight
+        {
+            get
+            {
+                if (_kChirpsShootRight == null)
+                {
+                    _kChirpsShootRight = Properties.Resources.keen_dreams_shoot_right_standing;
+                }
+                return _kChirpsShootRight;
+            }
+        }
+
+        private static Image _kChirpsShootDownRightPole;
+
+        public static Image KChirpsShootDownRightPole
+        {
+            get
+            {
+                if (_kChirpsShootDownRightPole == null)
+                {
+                    _kChirpsShootDownRightPole = Properties.Resources.keen_dreams_shoot_down_pole_right;
+                }
+                return _kChirpsShootDownRightPole;
+            }
+        }
+
+        private static Image _kChirpsShootUpRightPole;
+
+        public static Image KChirpsShootUpRightPole
+        {
+            get
+            {
+                if (_kChirpsShootUpRightPole == null)
+                {
+                    _kChirpsShootUpRightPole = Properties.Resources.keen_dreams_shoot_up_pole_right;
+                }
+                return _kChirpsShootUpRightPole;
+            }
+        }
+
+        private static Image _kChirpsShootDownLeftPole;
+
+        public static Image KChirpsShootDownLeftPole
+        {
+            get
+            {
+                if (_kChirpsShootDownLeftPole == null)
+                {
+                    _kChirpsShootDownLeftPole = Properties.Resources.keen_dreams_shoot_down_pole_left;
+                }
+                return _kChirpsShootDownLeftPole;
+            }
+        }
+
+        private static Image _kChirpsShootUpLeftPole;
+
+        public static Image KChirpsShootUpLeftPole
+        {
+            get
+            {
+                if (_kChirpsShootUpLeftPole == null)
+                {
+                    _kChirpsShootUpLeftPole = Properties.Resources.keen_dreams_shoot_up_pole_left;
+                }
+                return _kChirpsShootUpLeftPole;
+            }
+        }
+
+        private static Image _kChirpsShootPoleLeft;
+
+        public static Image KChirpsShootPoleLeft
+        {
+            get
+            {
+                if (_kChirpsShootPoleLeft == null)
+                {
+                    _kChirpsShootPoleLeft = Properties.Resources.keen_dreams_shoot_left_pole;
+                }
+                return _kChirpsShootPoleLeft;
+            }
+        }
+
+        private static Image _kChirpsShootPoleRight;
+
+        public static Image KChirpsShootPoleRight
+        {
+            get
+            {
+                if (_kChirpsShootPoleRight == null)
+                {
+                    _kChirpsShootPoleRight = Properties.Resources.keen_dreams_shoot_right_pole;
+                }
+                return _kChirpsShootPoleRight;
+            }
+        }
+
+        private static Image _kChirpsLookUp;
+
+        public static Image KChirpsLookUp
+        {
+            get
+            {
+                if (_kChirpsLookUp == null)
+                {
+                    _kChirpsLookUp = Properties.Resources.keen_dreams_look_up;
+                }
+                return _kChirpsLookUp;
+            }
+        }
+
+        public static Image KChirpsEnterDoor1
+        {
+            get
+            {
+                return KChirpsDoorEnterSprites[0];
+            }
+        }
+
+        public static Image KChirpsStunned
+        {
+            get
+            {
+                return KChirpsDead1;
+            }
+        }
+
+        private static Image _kChirpsStandRight;
+
+        public static Image KChirpsStandRight
+        {
+            get
+            {
+                if (_kChirpsStandRight == null)
+                {
+                    _kChirpsStandRight = Properties.Resources.keen_dreams_stand_right;
+                }
+                return _kChirpsStandRight;
+            }
+        }
+
+        private static Image _kChirpsStandLeft;
+
+        public static Image KChirpsStandLeft
+        {
+            get
+            {
+                if (_kChirpsStandLeft == null)
+                {
+                    _kChirpsStandLeft = Properties.Resources.keen_dreams_stand_left;
+                }
+                return _kChirpsStandLeft;
+            }
+        }
+
+        private static Image _kChirpsFallRight;
+
+        public static Image KChirpsFallRight
+        {
+            get
+            {
+                if (_kChirpsFallRight == null)
+                {
+                    _kChirpsFallRight = Properties.Resources.keen_dreams_fall_right;
+                }
+                return _kChirpsFallRight;
+            }
+        }
+
+        private static Image _kChirpsFallLeft;
+
+        public static Image KChirpsFallLeft
+        {
+            get
+            {
+                if (_kChirpsFallLeft == null)
+                {
+                    _kChirpsFallLeft = Properties.Resources.keen_dreams_fall_left;
+                }
+                return _kChirpsFallLeft;
+            }
+        }
+
+        private static Image _kChirpsJumpLeft1;
+
+        public static Image KChirpsJumpLeft1
+        {
+            get
+            {
+                if (_kChirpsJumpLeft1 == null)
+                {
+                    _kChirpsJumpLeft1 = Properties.Resources.keen_dreams_jump_left1;
+                }
+                return _kChirpsJumpLeft1;
+            }
+        }
+
+        private static Image _kChirpsJumpRight1;
+
+        public static Image KChirpsJumpRight1
+        {
+            get
+            {
+                if (_kChirpsJumpRight1 == null)
+                {
+                    _kChirpsJumpRight1 = Properties.Resources.keen_dreams_jump_right1;
+                }
+                return _kChirpsJumpRight1;
+            }
+        }
+
+        private static Image _kChirpsHangLeft;
+
+        public static Image KChirpsHangLeft
+        {
+            get
+            {
+                if (_kChirpsHangLeft == null)
+                {
+                    _kChirpsHangLeft = Properties.Resources.keen_dreams_wall_hang_left;
+                }
+                return _kChirpsHangLeft;
+            }
+        }
+
+        private static Image _kChirpsHangRight;
+
+        public static Image KChirpsHangRight
+        {
+            get
+            {
+                if (_kChirpsHangRight == null)
+                {
+                    _kChirpsHangRight = Properties.Resources.keen_dreams_wall_hang_right;
+                }
+                return _kChirpsHangRight;
+            }
+        }
+
+        private static Image _kChirpsDead1;
+
+        public static Image KChirpsDead1
+        {
+            get
+            {
+                if (_kChirpsDead1 == null)
+                {
+                    _kChirpsDead1 = Properties.Resources.keen_dreams_dead1;
+                }
+                return _kChirpsDead1;
+            }
+        }
+
+        private static Image _kChirpsDead2;
+
+        public static Image KChirpsDead2
+        {
+            get
+            {
+                if (_kChirpsDead2 == null)
+                {
+                    _kChirpsDead2 = Properties.Resources.keen_dreams_dead2;
+                }
+                return _kChirpsDead2;
+            }
+        }
+
+        #endregion
+
+        #region Loco Yorp
+
+        private static Image[] _locoYorpPogoRightSprites;
+
+        public static Image[] LocoYorpPogoRightSprites
+        {
+            get
+            {
+                if (_locoYorpPogoRightSprites == null)
+                {
+                    _locoYorpPogoRightSprites = new Image[]
+                    {
+                        Properties.Resources.yorp_pogo_right1,
+                        Properties.Resources.yorp_pogo_right2
+                    };
+                }
+                return _locoYorpPogoRightSprites;
+            }
+        }
+
+        private static Image[] _locoYorpPogoLeftSprites;
+
+        public static Image[] LocoYorpPogoLeftSprites
+        {
+            get
+            {
+                if (_locoYorpPogoLeftSprites == null)
+                {
+                    _locoYorpPogoLeftSprites = new Image[]
+                    {
+                        Properties.Resources.yorp_pogo_left1,
+                        Properties.Resources.yorp_pogo_left2
+                    };
+                }
+                return _locoYorpPogoLeftSprites;
+            }
+        }
+
+        private static Image[] _locoYorpRunRightSprites;
+
+        public static Image[] LocoYorpRunRightSprites
+        {
+            get
+            {
+                if (_locoYorpRunRightSprites == null)
+                {
+                    _locoYorpRunRightSprites = new Image[]
+                    {
+                        Properties.Resources.yorp_run_right1,
+                        Properties.Resources.yorp_run_right2,
+                        Properties.Resources.yorp_run_right3,
+                        Properties.Resources.yorp_run_right4
+                    };
+                }
+                return _locoYorpRunRightSprites;
+            }
+        }
+
+        private static Image[] _locoYorpRunLeftSprites;
+
+        public static Image[] LocoYorpRunLeftSprites
+        {
+            get
+            {
+                if (_locoYorpRunLeftSprites == null)
+                {
+                    _locoYorpRunLeftSprites = new Image[]
+                    {
+                        Properties.Resources.yorp_run_left1,
+                        Properties.Resources.yorp_run_left2,
+                        Properties.Resources.yorp_run_left3,
+                        Properties.Resources.yorp_run_left4
+                    };
+                }
+                return _locoYorpRunLeftSprites;
+            }
+        }
+
+        private static Image[] _locoYorpClimbRightSprites;
+
+        public static Image[] LocoYorpClimbRightSprites
+        {
+            get
+            {
+                if (_locoYorpClimbRightSprites == null)
+                {
+                    _locoYorpClimbRightSprites = new Image[]
+                    {
+                        Properties.Resources.yorp_wall_climb_right1,
+                        Properties.Resources.yorp_wall_climb_right2,
+                        Properties.Resources.yorp_wall_climb_right3,
+                        Properties.Resources.yorp_wall_climb_right4
+                    };
+                }
+                return _locoYorpClimbRightSprites;
+            }
+        }
+
+        private static Image[] _locoYorpClimbLeftSprites;
+
+        public static Image[] LocoYorpClimbLeftSprites
+        {
+            get
+            {
+                if (_locoYorpClimbLeftSprites == null)
+                {
+                    _locoYorpClimbLeftSprites = new Image[]
+                    {
+                        Properties.Resources.yorp_wall_climb_left1,
+                        Properties.Resources.yorp_wall_climb_left2,
+                        Properties.Resources.yorp_wall_climb_left3,
+                        Properties.Resources.yorp_wall_climb_left4
+                    };
+                }
+                return _locoYorpClimbLeftSprites;
+            }
+        }
+
+        private static Image[] _locoYorpClimbUpPoleRightSprites;
+
+        public static Image[] LocoYorpClimbUpPoleRightSprites
+        {
+            get
+            {
+                if (_locoYorpClimbUpPoleRightSprites == null)
+                {
+                    _locoYorpClimbUpPoleRightSprites = new Image[]
+                    {
+                        Properties.Resources.yorp_pole_climb_left1,
+                        Properties.Resources.yorp_pole_climb_left2,
+                        Properties.Resources.yorp_pole_climb_left3
+                    };
+                }
+                return _locoYorpClimbUpPoleRightSprites;
+            }
+        }
+
+        private static Image[] _locoYorpClimbUpPoleLeftSprites;
+
+        public static Image[] LocoYorpClimbUpPoleLeftSprites
+        {
+            get
+            {
+                if (_locoYorpClimbUpPoleLeftSprites == null)
+                {
+                    _locoYorpClimbUpPoleLeftSprites = new Image[]
+                    {
+                        Properties.Resources.yorp_pole_climb_right1,
+                        Properties.Resources.yorp_pole_climb_right2,
+                        Properties.Resources.yorp_pole_climb_right3
+                    };
+                }
+                return _locoYorpClimbUpPoleLeftSprites;
+            }
+        }
+
+        private static Image[] _locoYorpClimbDownPoleSprites;
+
+        public static Image[] LocoYorpClimbDownPoleSprites
+        {
+            get
+            {
+                if (_locoYorpClimbDownPoleSprites == null)
+                {
+                    _locoYorpClimbDownPoleSprites = new Image[]
+                    {
+                        Properties.Resources.yorp_shimmy_down1,
+                        Properties.Resources.yorp_shimmy_down2,
+                        Properties.Resources.yorp_shimmy_down3,
+                        Properties.Resources.yorp_shimmy_down4
+                    };
+                }
+                return _locoYorpClimbDownPoleSprites;
+            }
+        }
+
+        private static Image[] _locoYorpLookDownSprites;
+
+        public static Image[] LocoYorpLookDownSprites
+        {
+            get
+            {
+                if (_locoYorpLookDownSprites == null)
+                {
+                    var duckImage = Properties.Resources.yorp_duck;
+                    _locoYorpLookDownSprites = new Image[]
+                    {
+                        duckImage,
+                        duckImage
+                    };
+                }
+                return _locoYorpLookDownSprites;
+            }
+        }
+
+        private static Image[] _locoYorpDoorEnterSprites;
+
+        public static Image[] LocoYorpDoorEnterSprites
+        {
+            get
+            {
+                if (_locoYorpDoorEnterSprites == null)
+                {
+                    _locoYorpDoorEnterSprites = new Image[]
+                    {
+                        Properties.Resources.yorp_walk_through_door1,
+                        Properties.Resources.yorp_walk_through_door2,
+                        Properties.Resources.yorp_walk_through_door3,
+                        Properties.Resources.yorp_walk_through_door4,
+                        Properties.Resources.yorp_walk_through_door5
+                    };
+                }
+                return _locoYorpDoorEnterSprites;
+            }
+        }
+
+        private static Image _locoYorpShootUpAerial;
+
+        public static Image LocoYorpShootUpAerial
+        {
+            get
+            {
+                if (_locoYorpShootUpAerial == null)
+                {
+                    _locoYorpShootUpAerial = Properties.Resources.yorp_shoot_up_aerial;
+                }
+                return _locoYorpShootUpAerial;
+            }
+        }
+
+        private static Image _locoYorpShootDownAerial;
+
+        public static Image LocoYorpShootDownAerial
+        {
+            get
+            {
+                if (_locoYorpShootDownAerial == null)
+                {
+                    _locoYorpShootDownAerial = Properties.Resources.yorp_shoot_down_aerial;
+                }
+                return _locoYorpShootDownAerial;
+            }
+        }
+
+        private static Image _locoYorpShootRightAerial;
+
+        public static Image LocoYorpShootRightAerial
+        {
+            get
+            {
+                if (_locoYorpShootRightAerial == null)
+                {
+                    _locoYorpShootRightAerial = Properties.Resources.yorp_shoot_right_aerial;
+                }
+                return _locoYorpShootRightAerial;
+            }
+        }
+
+        private static Image _locoYorpShootLeftAerial;
+
+        public static Image LocoYorpShootLeftAerial
+        {
+            get
+            {
+                if (_locoYorpShootLeftAerial == null)
+                {
+                    _locoYorpShootLeftAerial = Properties.Resources.yorp_shoot_left_aerial;
+                }
+                return _locoYorpShootLeftAerial;
+            }
+        }
+
+        private static Image _locoYorpShootUp;
+
+        public static Image LocoYorpShootUp
+        {
+            get
+            {
+                if (_locoYorpShootUp == null)
+                {
+                    _locoYorpShootUp = Properties.Resources.yorp_shoot_up_standing;
+                }
+                return _locoYorpShootUp;
+            }
+        }
+
+        private static Image _locoYorpShootLeft;
+
+        public static Image LocoYorpShootLeft
+        {
+            get
+            {
+                if (_locoYorpShootLeft == null)
+                {
+                    _locoYorpShootLeft = Properties.Resources.yorp_shoot_left_standing;
+                }
+                return _locoYorpShootLeft;
+            }
+        }
+
+        private static Image _locoYorpShootRight;
+
+        public static Image LocoYorpShootRight
+        {
+            get
+            {
+                if (_locoYorpShootRight == null)
+                {
+                    _locoYorpShootRight = Properties.Resources.yorp_shoot_right_standing;
+                }
+                return _locoYorpShootRight;
+            }
+        }
+
+        private static Image _locoYorpShootDownRightPole;
+
+        public static Image LocoYorpShootDownRightPole
+        {
+            get
+            {
+                if (_locoYorpShootDownRightPole == null)
+                {
+                    _locoYorpShootDownRightPole = Properties.Resources.yorp_shoot_down_pole_right;
+                }
+                return _locoYorpShootDownRightPole;
+            }
+        }
+
+        private static Image _locoYorpShootUpRightPole;
+
+        public static Image LocoYorpShootUpRightPole
+        {
+            get
+            {
+                if (_locoYorpShootUpRightPole == null)
+                {
+                    _locoYorpShootUpRightPole = Properties.Resources.yorp_shoot_up_pole_right;
+                }
+                return _locoYorpShootUpRightPole;
+            }
+        }
+
+        private static Image _locoYorpShootDownLeftPole;
+
+        public static Image LocoYorpShootDownLeftPole
+        {
+            get
+            {
+                if (_locoYorpShootDownLeftPole == null)
+                {
+                    _locoYorpShootDownLeftPole = Properties.Resources.yorp_shoot_down_pole_left;
+                }
+                return _locoYorpShootDownLeftPole;
+            }
+        }
+
+        private static Image _locoYorpShootUpLeftPole;
+
+        public static Image LocoYorpShootUpLeftPole
+        {
+            get
+            {
+                if (_locoYorpShootUpLeftPole == null)
+                {
+                    _locoYorpShootUpLeftPole = Properties.Resources.yorp_shoot_up_pole_left;
+                }
+                return _locoYorpShootUpLeftPole;
+            }
+        }
+
+        private static Image _locoYorpShootPoleLeft;
+
+        public static Image LocoYorpShootPoleLeft
+        {
+            get
+            {
+                if (_locoYorpShootPoleLeft == null)
+                {
+                    _locoYorpShootPoleLeft = Properties.Resources.yorp_shoot_left_pole;
+                }
+                return _locoYorpShootPoleLeft;
+            }
+        }
+
+        private static Image _locoYorpShootPoleRight;
+
+        public static Image LocoYorpShootPoleRight
+        {
+            get
+            {
+                if (_locoYorpShootPoleRight == null)
+                {
+                    _locoYorpShootPoleRight = Properties.Resources.yorp_shoot_right_pole;
+                }
+                return _locoYorpShootPoleRight;
+            }
+        }
+
+        private static Image _locoYorpLookUp;
+
+        public static Image LocoYorpLookUp
+        {
+            get
+            {
+                if (_locoYorpLookUp == null)
+                {
+                    _locoYorpLookUp = Properties.Resources.yorp_look_up;
+                }
+                return _locoYorpLookUp;
+            }
+        }
+
+        public static Image LocoYorpEnterDoor1
+        {
+            get
+            {
+                return LocoYorpDoorEnterSprites[0];
+            }
+        }
+
+        public static Image LocoYorpStunned
+        {
+            get
+            {
+                return LocoYorpDead1;
+            }
+        }
+
+        private static Image _locoYorpStandRight;
+
+        public static Image LocoYorpStandRight
+        {
+            get
+            {
+                if (_locoYorpStandRight == null)
+                {
+                    _locoYorpStandRight = Properties.Resources.yorp_right_standing;
+                }
+                return _locoYorpStandRight;
+            }
+        }
+
+        private static Image _locoYorpStandLeft;
+
+        public static Image LocoYorpStandLeft
+        {
+            get
+            {
+                if (_locoYorpStandLeft == null)
+                {
+                    _locoYorpStandLeft = Properties.Resources.yorp_left_standing;
+                }
+                return _locoYorpStandLeft;
+            }
+        }
+
+        private static Image _locoYorpFallRight;
+
+        public static Image LocoYorpFallRight
+        {
+            get
+            {
+                if (_locoYorpFallRight == null)
+                {
+                    _locoYorpFallRight = Properties.Resources.yorp_fall_right;
+                }
+                return _locoYorpFallRight;
+            }
+        }
+
+        private static Image _locoYorpFallLeft;
+
+        public static Image LocoYorpFallLeft
+        {
+            get
+            {
+                if (_locoYorpFallLeft == null)
+                {
+                    _locoYorpFallLeft = Properties.Resources.yorp_fall_left;
+                }
+                return _locoYorpFallLeft;
+            }
+        }
+
+        private static Image _locoYorpJumpLeft1;
+
+        public static Image LocoYorpJumpLeft1
+        {
+            get
+            {
+                if (_locoYorpJumpLeft1 == null)
+                {
+                    _locoYorpJumpLeft1 = Properties.Resources.yorp_jump_left1;
+                }
+                return _locoYorpJumpLeft1;
+            }
+        }
+
+        private static Image _locoYorpJumpRight1;
+
+        public static Image LocoYorpJumpRight1
+        {
+            get
+            {
+                if (_locoYorpJumpRight1 == null)
+                {
+                    _locoYorpJumpRight1 = Properties.Resources.yorp_jump_right1;
+                }
+                return _locoYorpJumpRight1;
+            }
+        }
+
+        private static Image _locoYorpHangLeft;
+
+        public static Image LocoYorpHangLeft
+        {
+            get
+            {
+                if (_locoYorpHangLeft == null)
+                {
+                    _locoYorpHangLeft = Properties.Resources.yorp_wall_hang_left;
+                }
+                return _locoYorpHangLeft;
+            }
+        }
+
+        private static Image _locoYorpHangRight;
+
+        public static Image LocoYorpHangRight
+        {
+            get
+            {
+                if (_locoYorpHangRight == null)
+                {
+                    _locoYorpHangRight = Properties.Resources.yorp_wall_hang_right;
+                }
+                return _locoYorpHangRight;
+            }
+        }
+
+        private static Image _locoYorpDead1;
+
+        public static Image LocoYorpDead1
+        {
+            get
+            {
+                if (_locoYorpDead1 == null)
+                {
+                    _locoYorpDead1 = Properties.Resources.yorp_dead1;
+                }
+                return _locoYorpDead1;
+            }
+        }
+
+        private static Image _locoYorpDead2;
+
+        public static Image LocoYorpDead2
+        {
+            get
+            {
+                if (_locoYorpDead2 == null)
+                {
+                    _locoYorpDead2 = Properties.Resources.yorp_dead2;
+                }
+                return _locoYorpDead2;
+            }
+        }
+
+        #endregion
+
+        #region Mortimer Mcmire
+
+        private static Image[] _mortimerMcmirePogoRightSprites;
+
+        public static Image[] MortimerMcmirePogoRightSprites
+        {
+            get
+            {
+                if (_mortimerMcmirePogoRightSprites == null)
+                {
+                    _mortimerMcmirePogoRightSprites = new Image[]
+                    {
+                        Properties.Resources.mm_pogo_right1,
+                        Properties.Resources.mm_pogo_right2
+                    };
+                }
+                return _mortimerMcmirePogoRightSprites;
+            }
+        }
+
+        private static Image[] _mortimerMcmirePogoLeftSprites;
+
+        public static Image[] MortimerMcmirePogoLeftSprites
+        {
+            get
+            {
+                if (_mortimerMcmirePogoLeftSprites == null)
+                {
+                    _mortimerMcmirePogoLeftSprites = new Image[]
+                    {
+                        Properties.Resources.mm_pogo_left1,
+                        Properties.Resources.mm_pogo_left2
+                    };
+                }
+                return _mortimerMcmirePogoLeftSprites;
+            }
+        }
+
+        private static Image[] _mortimerMcmireRunRightSprites;
+
+        public static Image[] MortimerMcmireRunRightSprites
+        {
+            get
+            {
+                if (_mortimerMcmireRunRightSprites == null)
+                {
+                    _mortimerMcmireRunRightSprites = new Image[]
+                    {
+                        Properties.Resources.mm_run_right1,
+                        Properties.Resources.mm_run_right2,
+                        Properties.Resources.mm_run_right3,
+                        Properties.Resources.mm_run_right4
+                    };
+                }
+                return _mortimerMcmireRunRightSprites;
+            }
+        }
+
+        private static Image[] _mortimerMcmireRunLeftSprites;
+
+        public static Image[] MortimerMcmireRunLeftSprites
+        {
+            get
+            {
+                if (_mortimerMcmireRunLeftSprites == null)
+                {
+                    _mortimerMcmireRunLeftSprites = new Image[]
+                    {
+                        Properties.Resources.mm_run_left1,
+                        Properties.Resources.mm_run_left2,
+                        Properties.Resources.mm_run_left3,
+                        Properties.Resources.mm_run_left4
+                    };
+                }
+                return _mortimerMcmireRunLeftSprites;
+            }
+        }
+
+        private static Image[] _mortimerMcmireClimbRightSprites;
+
+        public static Image[] MortimerMcmireClimbRightSprites
+        {
+            get
+            {
+                if (_mortimerMcmireClimbRightSprites == null)
+                {
+                    _mortimerMcmireClimbRightSprites = new Image[]
+                    {
+                        Properties.Resources.mm_wall_climb_right1,
+                        Properties.Resources.mm_wall_climb_right2,
+                        Properties.Resources.mm_wall_climb_right3,
+                        Properties.Resources.mm_wall_climb_right4
+                    };
+                }
+                return _mortimerMcmireClimbRightSprites;
+            }
+        }
+
+        private static Image[] _mortimerMcmireClimbLeftSprites;
+
+        public static Image[] MortimerMcmireClimbLeftSprites
+        {
+            get
+            {
+                if (_mortimerMcmireClimbLeftSprites == null)
+                {
+                    _mortimerMcmireClimbLeftSprites = new Image[]
+                    {
+                        Properties.Resources.mm_wall_climb_left1,
+                        Properties.Resources.mm_wall_climb_left2,
+                        Properties.Resources.mm_wall_climb_left3,
+                        Properties.Resources.mm_wall_climb_left4
+                    };
+                }
+                return _mortimerMcmireClimbLeftSprites;
+            }
+        }
+
+        private static Image[] _mortimerMcmireClimbUpPoleRightSprites;
+
+        public static Image[] MortimerMcmireClimbUpPoleRightSprites
+        {
+            get
+            {
+                if (_mortimerMcmireClimbUpPoleRightSprites == null)
+                {
+                    _mortimerMcmireClimbUpPoleRightSprites = new Image[]
+                    {
+                        Properties.Resources.mm_pole_left1,
+                        Properties.Resources.mm_pole_left2,
+                        Properties.Resources.mm_pole_left3
+                    };
+                }
+                return _mortimerMcmireClimbUpPoleRightSprites;
+            }
+        }
+
+        private static Image[] _mortimerMcmireClimbUpPoleLeftSprites;
+
+        public static Image[] MortimerMcmireClimbUpPoleLeftSprites
+        {
+            get
+            {
+                if (_mortimerMcmireClimbUpPoleLeftSprites == null)
+                {
+                    _mortimerMcmireClimbUpPoleLeftSprites = new Image[]
+                    {
+                        Properties.Resources.mm_pole_right1,
+                        Properties.Resources.mm_pole_right2,
+                        Properties.Resources.mm_pole_right3
+                    };
+                }
+                return _mortimerMcmireClimbUpPoleLeftSprites;
+            }
+        }
+
+        private static Image[] _mortimerMcmireClimbDownPoleSprites;
+
+        public static Image[] MortimerMcmireClimbDownPoleSprites
+        {
+            get
+            {
+                if (_mortimerMcmireClimbDownPoleSprites == null)
+                {
+                    _mortimerMcmireClimbDownPoleSprites = new Image[]
+                    {
+                        Properties.Resources.mm_shimmy_down1,
+                        Properties.Resources.mm_shimmy_down2,
+                        Properties.Resources.mm_shimmy_down3,
+                        Properties.Resources.mm_shimmy_down4
+                    };
+                }
+                return _mortimerMcmireClimbDownPoleSprites;
+            }
+        }
+
+        private static Image[] _mortimerMcmireLookDownSprites;
+
+        public static Image[] MortimerMcmireLookDownSprites
+        {
+            get
+            {
+                if (_mortimerMcmireLookDownSprites == null)
+                {
+                    var duckImage = Properties.Resources.mm_duck;
+                    _mortimerMcmireLookDownSprites = new Image[]
+                    {
+                        duckImage,
+                        duckImage
+                    };
+                }
+                return _mortimerMcmireLookDownSprites;
+            }
+        }
+
+        private static Image[] _mortimerMcmireDoorEnterSprites;
+
+        public static Image[] MortimerMcmireDoorEnterSprites
+        {
+            get
+            {
+                if (_mortimerMcmireDoorEnterSprites == null)
+                {
+                    _mortimerMcmireDoorEnterSprites = new Image[]
+                    {
+                        Properties.Resources.mm_walk_through_door1,
+                        Properties.Resources.mm_walk_through_door2,
+                        Properties.Resources.mm_walk_through_door3,
+                        Properties.Resources.mm_walk_through_door4,
+                        Properties.Resources.mm_walk_through_door5
+                    };
+                }
+                return _mortimerMcmireDoorEnterSprites;
+            }
+        }
+
+        private static Image _mortimerMcmireShootUpAerial;
+
+        public static Image MortimerMcmireShootUpAerial
+        {
+            get
+            {
+                if (_mortimerMcmireShootUpAerial == null)
+                {
+                    _mortimerMcmireShootUpAerial = Properties.Resources.mm_shoot_up_aerial;
+                }
+                return _mortimerMcmireShootUpAerial;
+            }
+        }
+
+        private static Image _mortimerMcmireShootDownAerial;
+
+        public static Image MortimerMcmireShootDownAerial
+        {
+            get
+            {
+                if (_mortimerMcmireShootDownAerial == null)
+                {
+                    _mortimerMcmireShootDownAerial = Properties.Resources.mm_shoot_down_aerial;
+                }
+                return _mortimerMcmireShootDownAerial;
+            }
+        }
+
+        private static Image _mortimerMcmireShootRightAerial;
+
+        public static Image MortimerMcmireShootRightAerial
+        {
+            get
+            {
+                if (_mortimerMcmireShootRightAerial == null)
+                {
+                    _mortimerMcmireShootRightAerial = Properties.Resources.mm_shoot_right_aerial;
+                }
+                return _mortimerMcmireShootRightAerial;
+            }
+        }
+
+        private static Image _mortimerMcmireShootLeftAerial;
+
+        public static Image MortimerMcmireShootLeftAerial
+        {
+            get
+            {
+                if (_mortimerMcmireShootLeftAerial == null)
+                {
+                    _mortimerMcmireShootLeftAerial = Properties.Resources.mm_shoot_left_aerial;
+                }
+                return _mortimerMcmireShootLeftAerial;
+            }
+        }
+
+        private static Image _mortimerMcmireShootUp;
+
+        public static Image MortimerMcmireShootUp
+        {
+            get
+            {
+                if (_mortimerMcmireShootUp == null)
+                {
+                    _mortimerMcmireShootUp = Properties.Resources.mm_shoot_up_standing;
+                }
+                return _mortimerMcmireShootUp;
+            }
+        }
+
+        private static Image _mortimerMcmireShootLeft;
+
+        public static Image MortimerMcmireShootLeft
+        {
+            get
+            {
+                if (_mortimerMcmireShootLeft == null)
+                {
+                    _mortimerMcmireShootLeft = Properties.Resources.mm_shoot_left_standing;
+                }
+                return _mortimerMcmireShootLeft;
+            }
+        }
+
+        private static Image _mortimerMcmireShootRight;
+
+        public static Image MortimerMcmireShootRight
+        {
+            get
+            {
+                if (_mortimerMcmireShootRight == null)
+                {
+                    _mortimerMcmireShootRight = Properties.Resources.mm_shoot_right_standing;
+                }
+                return _mortimerMcmireShootRight;
+            }
+        }
+
+        private static Image _mortimerMcmireShootDownRightPole;
+
+        public static Image MortimerMcmireShootDownRightPole
+        {
+            get
+            {
+                if (_mortimerMcmireShootDownRightPole == null)
+                {
+                    _mortimerMcmireShootDownRightPole = Properties.Resources.mm_shoot_down_pole_right;
+                }
+                return _mortimerMcmireShootDownRightPole;
+            }
+        }
+
+        private static Image _mortimerMcmireShootUpRightPole;
+
+        public static Image MortimerMcmireShootUpRightPole
+        {
+            get
+            {
+                if (_mortimerMcmireShootUpRightPole == null)
+                {
+                    _mortimerMcmireShootUpRightPole = Properties.Resources.mm_shoot_up_pole_right;
+                }
+                return _mortimerMcmireShootUpRightPole;
+            }
+        }
+
+        private static Image _mortimerMcmireShootDownLeftPole;
+
+        public static Image MortimerMcmireShootDownLeftPole
+        {
+            get
+            {
+                if (_mortimerMcmireShootDownLeftPole == null)
+                {
+                    _mortimerMcmireShootDownLeftPole = Properties.Resources.mm_shoot_down_pole_left;
+                }
+                return _mortimerMcmireShootDownLeftPole;
+            }
+        }
+
+        private static Image _mortimerMcmireShootUpLeftPole;
+
+        public static Image MortimerMcmireShootUpLeftPole
+        {
+            get
+            {
+                if (_mortimerMcmireShootUpLeftPole == null)
+                {
+                    _mortimerMcmireShootUpLeftPole = Properties.Resources.mm_shoot_up_pole_left;
+                }
+                return _mortimerMcmireShootUpLeftPole;
+            }
+        }
+
+        private static Image _mortimerMcmireShootPoleLeft;
+
+        public static Image MortimerMcmireShootPoleLeft
+        {
+            get
+            {
+                if (_mortimerMcmireShootPoleLeft == null)
+                {
+                    _mortimerMcmireShootPoleLeft = Properties.Resources.mm_shoot_left_pole;
+                }
+                return _mortimerMcmireShootPoleLeft;
+            }
+        }
+
+        private static Image _mortimerMcmireShootPoleRight;
+
+        public static Image MortimerMcmireShootPoleRight
+        {
+            get
+            {
+                if (_mortimerMcmireShootPoleRight == null)
+                {
+                    _mortimerMcmireShootPoleRight = Properties.Resources.mm_shoot_right_pole;
+                }
+                return _mortimerMcmireShootPoleRight;
+            }
+        }
+
+        private static Image _mortimerMcmireLookUp;
+
+        public static Image MortimerMcmireLookUp
+        {
+            get
+            {
+                if (_mortimerMcmireLookUp == null)
+                {
+                    _mortimerMcmireLookUp = Properties.Resources.mm_look_up;
+                }
+                return _mortimerMcmireLookUp;
+            }
+        }
+
+        public static Image MortimerMcmireEnterDoor1
+        {
+            get
+            {
+                return MortimerMcmireDoorEnterSprites[0];
+            }
+        }
+
+        public static Image MortimerMcmireStunned
+        {
+            get
+            {
+                return MortimerMcmireDead1;
+            }
+        }
+
+        private static Image _mortimerMcmireStandRight;
+
+        public static Image MortimerMcmireStandRight
+        {
+            get
+            {
+                if (_mortimerMcmireStandRight == null)
+                {
+                    _mortimerMcmireStandRight = Properties.Resources.mm_stand_right;
+                }
+                return _mortimerMcmireStandRight;
+            }
+        }
+
+        private static Image _mortimerMcmireStandLeft;
+
+        public static Image MortimerMcmireStandLeft
+        {
+            get
+            {
+                if (_mortimerMcmireStandLeft == null)
+                {
+                    _mortimerMcmireStandLeft = Properties.Resources.mm_stand_left;
+                }
+                return _mortimerMcmireStandLeft;
+            }
+        }
+
+        private static Image _mortimerMcmireFallRight;
+
+        public static Image MortimerMcmireFallRight
+        {
+            get
+            {
+                if (_mortimerMcmireFallRight == null)
+                {
+                    _mortimerMcmireFallRight = Properties.Resources.mm_fall_right;
+                }
+                return _mortimerMcmireFallRight;
+            }
+        }
+
+        private static Image _mortimerMcmireFallLeft;
+
+        public static Image MortimerMcmireFallLeft
+        {
+            get
+            {
+                if (_mortimerMcmireFallLeft == null)
+                {
+                    _mortimerMcmireFallLeft = Properties.Resources.mm_fall_left;
+                }
+                return _mortimerMcmireFallLeft;
+            }
+        }
+
+        private static Image _mortimerMcmireJumpLeft1;
+
+        public static Image MortimerMcmireJumpLeft1
+        {
+            get
+            {
+                if (_mortimerMcmireJumpLeft1 == null)
+                {
+                    _mortimerMcmireJumpLeft1 = Properties.Resources.mm_jump_left1;
+                }
+                return _mortimerMcmireJumpLeft1;
+            }
+        }
+
+        private static Image _mortimerMcmireJumpRight1;
+
+        public static Image MortimerMcmireJumpRight1
+        {
+            get
+            {
+                if (_mortimerMcmireJumpRight1 == null)
+                {
+                    _mortimerMcmireJumpRight1 = Properties.Resources.mm_jump_right1;
+                }
+                return _mortimerMcmireJumpRight1;
+            }
+        }
+
+        private static Image _mortimerMcmireHangLeft;
+
+        public static Image MortimerMcmireHangLeft
+        {
+            get
+            {
+                if (_mortimerMcmireHangLeft == null)
+                {
+                    _mortimerMcmireHangLeft = Properties.Resources.mm_wall_hang_left;
+                }
+                return _mortimerMcmireHangLeft;
+            }
+        }
+
+        private static Image _mortimerMcmireHangRight;
+
+        public static Image MortimerMcmireHangRight
+        {
+            get
+            {
+                if (_mortimerMcmireHangRight == null)
+                {
+                    _mortimerMcmireHangRight = Properties.Resources.mm_wall_hang_right;
+                }
+                return _mortimerMcmireHangRight;
+            }
+        }
+
+        private static Image _mortimerMcmireDead1;
+
+        public static Image MortimerMcmireDead1
+        {
+            get
+            {
+                if (_mortimerMcmireDead1 == null)
+                {
+                    _mortimerMcmireDead1 = Properties.Resources.mm_dead1;
+                }
+                return _mortimerMcmireDead1;
+            }
+        }
+
+        private static Image _mortimerMcmireDead2;
+
+        public static Image MortimerMcmireDead2
+        {
+            get
+            {
+                if (_mortimerMcmireDead2 == null)
+                {
+                    _mortimerMcmireDead2 = Properties.Resources.mm_dead2;
+                }
+                return _mortimerMcmireDead2;
+            }
+        }
+
+        #endregion
+
+        #region Oracle Elder
+
+        private static Image[] _oracleElderPogoRightSprites;
+
+        public static Image[] OracleElderPogoRightSprites
+        {
+            get
+            {
+                if (_oracleElderPogoRightSprites == null)
+                {
+                    _oracleElderPogoRightSprites = new Image[]
+                    {
+                        Properties.Resources.oracle_elder_pogo_right1,
+                        Properties.Resources.oracle_elder_pogo_right2
+                    };
+                }
+                return _oracleElderPogoRightSprites;
+            }
+        }
+
+        private static Image[] _oracleElderPogoLeftSprites;
+
+        public static Image[] OracleElderPogoLeftSprites
+        {
+            get
+            {
+                if (_oracleElderPogoLeftSprites == null)
+                {
+                    _oracleElderPogoLeftSprites = new Image[]
+                    {
+                        Properties.Resources.oracle_elder_pogo_left1,
+                        Properties.Resources.oracle_elder_pogo_left2
+                    };
+                }
+                return _oracleElderPogoLeftSprites;
+            }
+        }
+
+        private static Image[] _oracleElderRunRightSprites;
+
+        public static Image[] OracleElderRunRightSprites
+        {
+            get
+            {
+                if (_oracleElderRunRightSprites == null)
+                {
+                    _oracleElderRunRightSprites = new Image[]
+                    {
+                        Properties.Resources.oracle_elder_run_right1,
+                        Properties.Resources.oracle_elder_run_right2,
+                        Properties.Resources.oracle_elder_run_right3,
+                        Properties.Resources.oracle_elder_run_right4
+                    };
+                }
+                return _oracleElderRunRightSprites;
+            }
+        }
+
+        private static Image[] _oracleElderRunLeftSprites;
+
+        public static Image[] OracleElderRunLeftSprites
+        {
+            get
+            {
+                if (_oracleElderRunLeftSprites == null)
+                {
+                    _oracleElderRunLeftSprites = new Image[]
+                    {
+                        Properties.Resources.oracle_elder_run_left1,
+                        Properties.Resources.oracle_elder_run_left2,
+                        Properties.Resources.oracle_elder_run_left3,
+                        Properties.Resources.oracle_elder_run_left4
+                    };
+                }
+                return _oracleElderRunLeftSprites;
+            }
+        }
+
+        private static Image[] _oracleElderClimbRightSprites;
+
+        public static Image[] OracleElderClimbRightSprites
+        {
+            get
+            {
+                if (_oracleElderClimbRightSprites == null)
+                {
+                    _oracleElderClimbRightSprites = new Image[]
+                    {
+                        Properties.Resources.oracle_elder_wall_climb_right1,
+                        Properties.Resources.oracle_elder_wall_climb_right2,
+                        Properties.Resources.oracle_elder_wall_climb_right3,
+                        Properties.Resources.oracle_elder_wall_climb_right4
+                    };
+                }
+                return _oracleElderClimbRightSprites;
+            }
+        }
+
+        private static Image[] _oracleElderClimbLeftSprites;
+
+        public static Image[] OracleElderClimbLeftSprites
+        {
+            get
+            {
+                if (_oracleElderClimbLeftSprites == null)
+                {
+                    _oracleElderClimbLeftSprites = new Image[]
+                    {
+                        Properties.Resources.oracle_elder_wall_climb_left1,
+                        Properties.Resources.oracle_elder_wall_climb_left2,
+                        Properties.Resources.oracle_elder_wall_climb_left3,
+                        Properties.Resources.oracle_elder_wall_climb_left4
+                    };
+                }
+                return _oracleElderClimbLeftSprites;
+            }
+        }
+
+        private static Image[] _oracleElderClimbUpPoleRightSprites;
+
+        public static Image[] OracleElderClimbUpPoleRightSprites
+        {
+            get
+            {
+                if (_oracleElderClimbUpPoleRightSprites == null)
+                {
+                    _oracleElderClimbUpPoleRightSprites = new Image[]
+                    {
+                        Properties.Resources.oracle_elder_pole_left1,
+                        Properties.Resources.oracle_elder_pole_left2,
+                        Properties.Resources.oracle_elder_pole_left3
+                    };
+                }
+                return _oracleElderClimbUpPoleRightSprites;
+            }
+        }
+
+        private static Image[] _oracleElderClimbUpPoleLeftSprites;
+
+        public static Image[] OracleElderClimbUpPoleLeftSprites
+        {
+            get
+            {
+                if (_oracleElderClimbUpPoleLeftSprites == null)
+                {
+                    _oracleElderClimbUpPoleLeftSprites = new Image[]
+                    {
+                        Properties.Resources.oracle_elder_pole_right1,
+                        Properties.Resources.oracle_elder_pole_right2,
+                        Properties.Resources.oracle_elder_pole_right3
+                    };
+                }
+                return _oracleElderClimbUpPoleLeftSprites;
+            }
+        }
+
+        private static Image[] _oracleElderClimbDownPoleSprites;
+
+        public static Image[] OracleElderClimbDownPoleSprites
+        {
+            get
+            {
+                if (_oracleElderClimbDownPoleSprites == null)
+                {
+                    _oracleElderClimbDownPoleSprites = new Image[]
+                    {
+                        Properties.Resources.oracle_elder_shimmy_down1,
+                        Properties.Resources.oracle_elder_shimmy_down2,
+                        Properties.Resources.oracle_elder_shimmy_down3,
+                        Properties.Resources.oracle_elder_shimmy_down4
+                    };
+                }
+                return _oracleElderClimbDownPoleSprites;
+            }
+        }
+
+        private static Image[] _oracleElderLookDownSprites;
+
+        public static Image[] OracleElderLookDownSprites
+        {
+            get
+            {
+                if (_oracleElderLookDownSprites == null)
+                {
+                    var duckImage = Properties.Resources.oracle_elder_duck;
+                    _oracleElderLookDownSprites = new Image[]
+                    {
+                        duckImage,
+                        duckImage
+                    };
+                }
+                return _oracleElderLookDownSprites;
+            }
+        }
+
+        private static Image[] _oracleElderDoorEnterSprites;
+
+        public static Image[] OracleElderDoorEnterSprites
+        {
+            get
+            {
+                if (_oracleElderDoorEnterSprites == null)
+                {
+                    _oracleElderDoorEnterSprites = new Image[]
+                    {
+                        Properties.Resources.oracle_elder_walk_through_door1,
+                        Properties.Resources.oracle_elder_walk_through_door2,
+                        Properties.Resources.oracle_elder_walk_through_door3,
+                        Properties.Resources.oracle_elder_walk_through_door4,
+                        Properties.Resources.oracle_elder_walk_through_door5
+                    };
+                }
+                return _oracleElderDoorEnterSprites;
+            }
+        }
+
+        private static Image _oracleElderShootUpAerial;
+
+        public static Image OracleElderShootUpAerial
+        {
+            get
+            {
+                if (_oracleElderShootUpAerial == null)
+                {
+                    _oracleElderShootUpAerial = Properties.Resources.oracle_elder_shoot_up_aerial;
+                }
+                return _oracleElderShootUpAerial;
+            }
+        }
+
+        private static Image _oracleElderShootDownAerial;
+
+        public static Image OracleElderShootDownAerial
+        {
+            get
+            {
+                if (_oracleElderShootDownAerial == null)
+                {
+                    _oracleElderShootDownAerial = Properties.Resources.oracle_elder_shoot_down_aerial;
+                }
+                return _oracleElderShootDownAerial;
+            }
+        }
+
+        private static Image _oracleElderShootRightAerial;
+
+        public static Image OracleElderShootRightAerial
+        {
+            get
+            {
+                if (_oracleElderShootRightAerial == null)
+                {
+                    _oracleElderShootRightAerial = Properties.Resources.oracle_elder_shoot_right_aerial;
+                }
+                return _oracleElderShootRightAerial;
+            }
+        }
+
+        private static Image _oracleElderShootLeftAerial;
+
+        public static Image OracleElderShootLeftAerial
+        {
+            get
+            {
+                if (_oracleElderShootLeftAerial == null)
+                {
+                    _oracleElderShootLeftAerial = Properties.Resources.oracle_elder_shoot_left_aerial;
+                }
+                return _oracleElderShootLeftAerial;
+            }
+        }
+
+        private static Image _oracleElderShootUp;
+
+        public static Image OracleElderShootUp
+        {
+            get
+            {
+                if (_oracleElderShootUp == null)
+                {
+                    _oracleElderShootUp = Properties.Resources.oracle_elder_shoot_up_standing;
+                }
+                return _oracleElderShootUp;
+            }
+        }
+
+        private static Image _oracleElderShootLeft;
+
+        public static Image OracleElderShootLeft
+        {
+            get
+            {
+                if (_oracleElderShootLeft == null)
+                {
+                    _oracleElderShootLeft = Properties.Resources.oracle_elder_shoot_left_standing;
+                }
+                return _oracleElderShootLeft;
+            }
+        }
+
+        private static Image _oracleElderShootRight;
+
+        public static Image OracleElderShootRight
+        {
+            get
+            {
+                if (_oracleElderShootRight == null)
+                {
+                    _oracleElderShootRight = Properties.Resources.oracle_elder_shoot_right_standing;
+                }
+                return _oracleElderShootRight;
+            }
+        }
+
+        private static Image _oracleElderShootDownRightPole;
+
+        public static Image OracleElderShootDownRightPole
+        {
+            get
+            {
+                if (_oracleElderShootDownRightPole == null)
+                {
+                    _oracleElderShootDownRightPole = Properties.Resources.oracle_elder_shoot_down_pole_right;
+                }
+                return _oracleElderShootDownRightPole;
+            }
+        }
+
+        private static Image _oracleElderShootUpRightPole;
+
+        public static Image OracleElderShootUpRightPole
+        {
+            get
+            {
+                if (_oracleElderShootUpRightPole == null)
+                {
+                    _oracleElderShootUpRightPole = Properties.Resources.oracle_elder_shoot_up_pole_right;
+                }
+                return _oracleElderShootUpRightPole;
+            }
+        }
+
+        private static Image _oracleElderShootDownLeftPole;
+
+        public static Image OracleElderShootDownLeftPole
+        {
+            get
+            {
+                if (_oracleElderShootDownLeftPole == null)
+                {
+                    _oracleElderShootDownLeftPole = Properties.Resources.oracle_elder_shoot_down_pole_left;
+                }
+                return _oracleElderShootDownLeftPole;
+            }
+        }
+
+        private static Image _oracleElderShootUpLeftPole;
+
+        public static Image OracleElderShootUpLeftPole
+        {
+            get
+            {
+                if (_oracleElderShootUpLeftPole == null)
+                {
+                    _oracleElderShootUpLeftPole = Properties.Resources.oracle_elder_shoot_up_pole_left;
+                }
+                return _oracleElderShootUpLeftPole;
+            }
+        }
+
+        private static Image _oracleElderShootPoleLeft;
+
+        public static Image OracleElderShootPoleLeft
+        {
+            get
+            {
+                if (_oracleElderShootPoleLeft == null)
+                {
+                    _oracleElderShootPoleLeft = Properties.Resources.oracle_elder_shoot_left_pole;
+                }
+                return _oracleElderShootPoleLeft;
+            }
+        }
+
+        private static Image _oracleElderShootPoleRight;
+
+        public static Image OracleElderShootPoleRight
+        {
+            get
+            {
+                if (_oracleElderShootPoleRight == null)
+                {
+                    _oracleElderShootPoleRight = Properties.Resources.oracle_elder_shoot_right_pole;
+                }
+                return _oracleElderShootPoleRight;
+            }
+        }
+
+        private static Image _oracleElderLookUp;
+
+        public static Image OracleElderLookUp
+        {
+            get
+            {
+                if (_oracleElderLookUp == null)
+                {
+                    _oracleElderLookUp = Properties.Resources.oracle_elder_look_up;
+                }
+                return _oracleElderLookUp;
+            }
+        }
+
+        public static Image OracleElderEnterDoor1
+        {
+            get
+            {
+                return OracleElderDoorEnterSprites[0];
+            }
+        }
+
+        public static Image OracleElderStunned
+        {
+            get
+            {
+                return OracleElderDead1;
+            }
+        }
+
+        private static Image _oracleElderStandRight;
+
+        public static Image OracleElderStandRight
+        {
+            get
+            {
+                if (_oracleElderStandRight == null)
+                {
+                    _oracleElderStandRight = Properties.Resources.oracle_elder_stand_right;
+                }
+                return _oracleElderStandRight;
+            }
+        }
+
+        private static Image _oracleElderStandLeft;
+
+        public static Image OracleElderStandLeft
+        {
+            get
+            {
+                if (_oracleElderStandLeft == null)
+                {
+                    _oracleElderStandLeft = Properties.Resources.oracle_elder_stand_left;
+                }
+                return _oracleElderStandLeft;
+            }
+        }
+
+        private static Image _oracleElderFallRight;
+
+        public static Image OracleElderFallRight
+        {
+            get
+            {
+                if (_oracleElderFallRight == null)
+                {
+                    _oracleElderFallRight = Properties.Resources.oracle_elder_fall_right;
+                }
+                return _oracleElderFallRight;
+            }
+        }
+
+        private static Image _oracleElderFallLeft;
+
+        public static Image OracleElderFallLeft
+        {
+            get
+            {
+                if (_oracleElderFallLeft == null)
+                {
+                    _oracleElderFallLeft = Properties.Resources.oracle_elder_fall_left;
+                }
+                return _oracleElderFallLeft;
+            }
+        }
+
+        private static Image _oracleElderJumpLeft1;
+
+        public static Image OracleElderJumpLeft1
+        {
+            get
+            {
+                if (_oracleElderJumpLeft1 == null)
+                {
+                    _oracleElderJumpLeft1 = Properties.Resources.oracle_elder_jump_left1;
+                }
+                return _oracleElderJumpLeft1;
+            }
+        }
+
+        private static Image _oracleElderJumpRight1;
+
+        public static Image OracleElderJumpRight1
+        {
+            get
+            {
+                if (_oracleElderJumpRight1 == null)
+                {
+                    _oracleElderJumpRight1 = Properties.Resources.oracle_elder_jump_right1;
+                }
+                return _oracleElderJumpRight1;
+            }
+        }
+
+        private static Image _oracleElderHangLeft;
+
+        public static Image OracleElderHangLeft
+        {
+            get
+            {
+                if (_oracleElderHangLeft == null)
+                {
+                    _oracleElderHangLeft = Properties.Resources.oracle_elder_wall_hang_left;
+                }
+                return _oracleElderHangLeft;
+            }
+        }
+
+        private static Image _oracleElderHangRight;
+
+        public static Image OracleElderHangRight
+        {
+            get
+            {
+                if (_oracleElderHangRight == null)
+                {
+                    _oracleElderHangRight = Properties.Resources.oracle_elder_wall_hang_right;
+                }
+                return _oracleElderHangRight;
+            }
+        }
+
+        private static Image _oracleElderDead1;
+
+        public static Image OracleElderDead1
+        {
+            get
+            {
+                if (_oracleElderDead1 == null)
+                {
+                    _oracleElderDead1 = Properties.Resources.oracle_elder_dead1;
+                }
+                return _oracleElderDead1;
+            }
+        }
+
+        private static Image _oracleElderDead2;
+
+        public static Image OracleElderDead2
+        {
+            get
+            {
+                if (_oracleElderDead2 == null)
+                {
+                    _oracleElderDead2 = Properties.Resources.oracle_elder_dead2;
+                }
+                return _oracleElderDead2;
+            }
+        }
+
+        #endregion
+
+        #region Princess Indi
+
+        private static Image[] _princessIndiPogoRightSprites;
+
+        public static Image[] PrincessIndiPogoRightSprites
+        {
+            get
+            {
+                if (_princessIndiPogoRightSprites == null)
+                {
+                    _princessIndiPogoRightSprites = new Image[]
+                    {
+                        Properties.Resources.princess_indi_pogo_right1,
+                        Properties.Resources.princess_indi_pogo_right2
+                    };
+                }
+                return _princessIndiPogoRightSprites;
+            }
+        }
+
+        private static Image[] _princessIndiPogoLeftSprites;
+
+        public static Image[] PrincessIndiPogoLeftSprites
+        {
+            get
+            {
+                if (_princessIndiPogoLeftSprites == null)
+                {
+                    _princessIndiPogoLeftSprites = new Image[]
+                    {
+                        Properties.Resources.princess_indi_pogo_left1,
+                        Properties.Resources.princess_indi_pogo_left2
+                    };
+                }
+                return _princessIndiPogoLeftSprites;
+            }
+        }
+
+        private static Image[] _princessIndiRunRightSprites;
+
+        public static Image[] PrincessIndiRunRightSprites
+        {
+            get
+            {
+                if (_princessIndiRunRightSprites == null)
+                {
+                    _princessIndiRunRightSprites = new Image[]
+                    {
+                        Properties.Resources.princess_indi_run_right1,
+                        Properties.Resources.princess_indi_run_right2,
+                        Properties.Resources.princess_indi_run_right3,
+                        Properties.Resources.princess_indi_run_right4
+                    };
+                }
+                return _princessIndiRunRightSprites;
+            }
+        }
+
+        private static Image[] _princessIndiRunLeftSprites;
+
+        public static Image[] PrincessIndiRunLeftSprites
+        {
+            get
+            {
+                if (_princessIndiRunLeftSprites == null)
+                {
+                    _princessIndiRunLeftSprites = new Image[]
+                    {
+                        Properties.Resources.princess_indi_run_left1,
+                        Properties.Resources.princess_indi_run_left2,
+                        Properties.Resources.princess_indi_run_left3,
+                        Properties.Resources.princess_indi_run_left4
+                    };
+                }
+                return _princessIndiRunLeftSprites;
+            }
+        }
+
+        private static Image[] _princessIndiClimbRightSprites;
+
+        public static Image[] PrincessIndiClimbRightSprites
+        {
+            get
+            {
+                if (_princessIndiClimbRightSprites == null)
+                {
+                    _princessIndiClimbRightSprites = new Image[]
+                    {
+                        Properties.Resources.princess_indi_wall_climb_right1,
+                        Properties.Resources.princess_indi_wall_climb_right2,
+                        Properties.Resources.princess_indi_wall_climb_right3,
+                        Properties.Resources.princess_indi_wall_climb_right4
+                    };
+                }
+                return _princessIndiClimbRightSprites;
+            }
+        }
+
+        private static Image[] _princessIndiClimbLeftSprites;
+
+        public static Image[] PrincessIndiClimbLeftSprites
+        {
+            get
+            {
+                if (_princessIndiClimbLeftSprites == null)
+                {
+                    _princessIndiClimbLeftSprites = new Image[]
+                    {
+                        Properties.Resources.princess_indi_wall_climb_left1,
+                        Properties.Resources.princess_indi_wall_climb_left2,
+                        Properties.Resources.princess_indi_wall_climb_left3,
+                        Properties.Resources.princess_indi_wall_climb_left4
+                    };
+                }
+                return _princessIndiClimbLeftSprites;
+            }
+        }
+
+        private static Image[] _princessIndiClimbUpPoleRightSprites;
+
+        public static Image[] PrincessIndiClimbUpPoleRightSprites
+        {
+            get
+            {
+                if (_princessIndiClimbUpPoleRightSprites == null)
+                {
+                    _princessIndiClimbUpPoleRightSprites = new Image[]
+                    {
+                        Properties.Resources.princess_indi_pole_left1,
+                        Properties.Resources.princess_indi_pole_left2,
+                        Properties.Resources.princess_indi_pole_left3
+                    };
+                }
+                return _princessIndiClimbUpPoleRightSprites;
+            }
+        }
+
+        private static Image[] _princessIndiClimbUpPoleLeftSprites;
+
+        public static Image[] PrincessIndiClimbUpPoleLeftSprites
+        {
+            get
+            {
+                if (_princessIndiClimbUpPoleLeftSprites == null)
+                {
+                    _princessIndiClimbUpPoleLeftSprites = new Image[]
+                    {
+                        Properties.Resources.princess_indi_pole_right1,
+                        Properties.Resources.princess_indi_pole_right2,
+                        Properties.Resources.princess_indi_pole_right3
+                    };
+                }
+                return _princessIndiClimbUpPoleLeftSprites;
+            }
+        }
+
+        private static Image[] _princessIndiClimbDownPoleSprites;
+
+        public static Image[] PrincessIndiClimbDownPoleSprites
+        {
+            get
+            {
+                if (_princessIndiClimbDownPoleSprites == null)
+                {
+                    _princessIndiClimbDownPoleSprites = new Image[]
+                    {
+                        Properties.Resources.princess_indi_shimmy_down1,
+                        Properties.Resources.princess_indi_shimmy_down2,
+                        Properties.Resources.princess_indi_shimmy_down3,
+                        Properties.Resources.princess_indi_shimmy_down4
+                    };
+                }
+                return _princessIndiClimbDownPoleSprites;
+            }
+        }
+
+        private static Image[] _princessIndiLookDownSprites;
+
+        public static Image[] PrincessIndiLookDownSprites
+        {
+            get
+            {
+                if (_princessIndiLookDownSprites == null)
+                {
+                    var duckImage = Properties.Resources.princess_indi_duck;
+                    _princessIndiLookDownSprites = new Image[]
+                    {
+                        duckImage,
+                        duckImage
+                    };
+                }
+                return _princessIndiLookDownSprites;
+            }
+        }
+
+        private static Image[] _princessIndiDoorEnterSprites;
+
+        public static Image[] PrincessIndiDoorEnterSprites
+        {
+            get
+            {
+                if (_princessIndiDoorEnterSprites == null)
+                {
+                    _princessIndiDoorEnterSprites = new Image[]
+                    {
+                        Properties.Resources.princess_indi_walk_through_door1,
+                        Properties.Resources.princess_indi_walk_through_door2,
+                        Properties.Resources.princess_indi_walk_through_door3,
+                        Properties.Resources.princess_indi_walk_through_door4,
+                        Properties.Resources.princess_indi_walk_through_door5
+                    };
+                }
+                return _princessIndiDoorEnterSprites;
+            }
+        }
+
+        private static Image _princessIndiShootUpAerial;
+
+        public static Image PrincessIndiShootUpAerial
+        {
+            get
+            {
+                if (_princessIndiShootUpAerial == null)
+                {
+                    _princessIndiShootUpAerial = Properties.Resources.princess_indi_shoot_up_aerial;
+                }
+                return _princessIndiShootUpAerial;
+            }
+        }
+
+        private static Image _princessIndiShootDownAerial;
+
+        public static Image PrincessIndiShootDownAerial
+        {
+            get
+            {
+                if (_princessIndiShootDownAerial == null)
+                {
+                    _princessIndiShootDownAerial = Properties.Resources.princess_indi_shoot_down_aerial;
+                }
+                return _princessIndiShootDownAerial;
+            }
+        }
+
+        private static Image _princessIndiShootRightAerial;
+
+        public static Image PrincessIndiShootRightAerial
+        {
+            get
+            {
+                if (_princessIndiShootRightAerial == null)
+                {
+                    _princessIndiShootRightAerial = Properties.Resources.princess_indi_shoot_right_aerial;
+                }
+                return _princessIndiShootRightAerial;
+            }
+        }
+
+        private static Image _princessIndiShootLeftAerial;
+
+        public static Image PrincessIndiShootLeftAerial
+        {
+            get
+            {
+                if (_princessIndiShootLeftAerial == null)
+                {
+                    _princessIndiShootLeftAerial = Properties.Resources.princess_indi_shoot_left_aerial;
+                }
+                return _princessIndiShootLeftAerial;
+            }
+        }
+
+        private static Image _princessIndiShootUp;
+
+        public static Image PrincessIndiShootUp
+        {
+            get
+            {
+                if (_princessIndiShootUp == null)
+                {
+                    _princessIndiShootUp = Properties.Resources.princess_indi_shoot_up_standing;
+                }
+                return _princessIndiShootUp;
+            }
+        }
+
+        private static Image _princessIndiShootLeft;
+
+        public static Image PrincessIndiShootLeft
+        {
+            get
+            {
+                if (_princessIndiShootLeft == null)
+                {
+                    _princessIndiShootLeft = Properties.Resources.princess_indi_shoot_left_standing;
+                }
+                return _princessIndiShootLeft;
+            }
+        }
+
+        private static Image _princessIndiShootRight;
+
+        public static Image PrincessIndiShootRight
+        {
+            get
+            {
+                if (_princessIndiShootRight == null)
+                {
+                    _princessIndiShootRight = Properties.Resources.princess_indi_shoot_right_standing;
+                }
+                return _princessIndiShootRight;
+            }
+        }
+
+        private static Image _princessIndiShootDownRightPole;
+
+        public static Image PrincessIndiShootDownRightPole
+        {
+            get
+            {
+                if (_princessIndiShootDownRightPole == null)
+                {
+                    _princessIndiShootDownRightPole = Properties.Resources.princess_indi_shoot_down_pole_right;
+                }
+                return _princessIndiShootDownRightPole;
+            }
+        }
+
+        private static Image _princessIndiShootUpRightPole;
+
+        public static Image PrincessIndiShootUpRightPole
+        {
+            get
+            {
+                if (_princessIndiShootUpRightPole == null)
+                {
+                    _princessIndiShootUpRightPole = Properties.Resources.princess_indi_shoot_up_pole_right;
+                }
+                return _princessIndiShootUpRightPole;
+            }
+        }
+
+        private static Image _princessIndiShootDownLeftPole;
+
+        public static Image PrincessIndiShootDownLeftPole
+        {
+            get
+            {
+                if (_princessIndiShootDownLeftPole == null)
+                {
+                    _princessIndiShootDownLeftPole = Properties.Resources.princess_indi_shoot_down_pole_left;
+                }
+                return _princessIndiShootDownLeftPole;
+            }
+        }
+
+        private static Image _princessIndiShootUpLeftPole;
+
+        public static Image PrincessIndiShootUpLeftPole
+        {
+            get
+            {
+                if (_princessIndiShootUpLeftPole == null)
+                {
+                    _princessIndiShootUpLeftPole = Properties.Resources.princess_indi_shoot_up_pole_left;
+                }
+                return _princessIndiShootUpLeftPole;
+            }
+        }
+
+        private static Image _princessIndiShootPoleLeft;
+
+        public static Image PrincessIndiShootPoleLeft
+        {
+            get
+            {
+                if (_princessIndiShootPoleLeft == null)
+                {
+                    _princessIndiShootPoleLeft = Properties.Resources.princess_indi_shoot_left_pole;
+                }
+                return _princessIndiShootPoleLeft;
+            }
+        }
+
+        private static Image _princessIndiShootPoleRight;
+
+        public static Image PrincessIndiShootPoleRight
+        {
+            get
+            {
+                if (_princessIndiShootPoleRight == null)
+                {
+                    _princessIndiShootPoleRight = Properties.Resources.princess_indi_shoot_right_pole;
+                }
+                return _princessIndiShootPoleRight;
+            }
+        }
+
+        private static Image _princessIndiLookUp;
+
+        public static Image PrincessIndiLookUp
+        {
+            get
+            {
+                if (_princessIndiLookUp == null)
+                {
+                    _princessIndiLookUp = Properties.Resources.princess_indi_look_up;
+                }
+                return _princessIndiLookUp;
+            }
+        }
+
+        public static Image PrincessIndiEnterDoor1
+        {
+            get
+            {
+                return PrincessIndiDoorEnterSprites[0];
+            }
+        }
+
+        public static Image PrincessIndiStunned
+        {
+            get
+            {
+                return PrincessIndiDead1;
+            }
+        }
+
+        private static Image _princessIndiStandRight;
+
+        public static Image PrincessIndiStandRight
+        {
+            get
+            {
+                if (_princessIndiStandRight == null)
+                {
+                    _princessIndiStandRight = Properties.Resources.princess_indi_standing_right;
+                }
+                return _princessIndiStandRight;
+            }
+        }
+
+        private static Image _princessIndiStandLeft;
+
+        public static Image PrincessIndiStandLeft
+        {
+            get
+            {
+                if (_princessIndiStandLeft == null)
+                {
+                    _princessIndiStandLeft = Properties.Resources.princess_indi_standing_left;
+                }
+                return _princessIndiStandLeft;
+            }
+        }
+
+        private static Image _princessIndiFallRight;
+
+        public static Image PrincessIndiFallRight
+        {
+            get
+            {
+                if (_princessIndiFallRight == null)
+                {
+                    _princessIndiFallRight = Properties.Resources.princess_indi_fall_right;
+                }
+                return _princessIndiFallRight;
+            }
+        }
+
+        private static Image _princessIndiFallLeft;
+
+        public static Image PrincessIndiFallLeft
+        {
+            get
+            {
+                if (_princessIndiFallLeft == null)
+                {
+                    _princessIndiFallLeft = Properties.Resources.princess_indi_fall_left;
+                }
+                return _princessIndiFallLeft;
+            }
+        }
+
+        private static Image _princessIndiJumpLeft1;
+
+        public static Image PrincessIndiJumpLeft1
+        {
+            get
+            {
+                if (_princessIndiJumpLeft1 == null)
+                {
+                    _princessIndiJumpLeft1 = Properties.Resources.princess_indi_jump_left1;
+                }
+                return _princessIndiJumpLeft1;
+            }
+        }
+
+        private static Image _princessIndiJumpRight1;
+
+        public static Image PrincessIndiJumpRight1
+        {
+            get
+            {
+                if (_princessIndiJumpRight1 == null)
+                {
+                    _princessIndiJumpRight1 = Properties.Resources.princess_indi_jump_right1;
+                }
+                return _princessIndiJumpRight1;
+            }
+        }
+
+        private static Image _princessIndiHangLeft;
+
+        public static Image PrincessIndiHangLeft
+        {
+            get
+            {
+                if (_princessIndiHangLeft == null)
+                {
+                    _princessIndiHangLeft = Properties.Resources.princess_indi_wall_hang_left;
+                }
+                return _princessIndiHangLeft;
+            }
+        }
+
+        private static Image _princessIndiHangRight;
+
+        public static Image PrincessIndiHangRight
+        {
+            get
+            {
+                if (_princessIndiHangRight == null)
+                {
+                    _princessIndiHangRight = Properties.Resources.princess_indi_wall_hang_right;
+                }
+                return _princessIndiHangRight;
+            }
+        }
+
+        private static Image _princessIndiDead1;
+
+        public static Image PrincessIndiDead1
+        {
+            get
+            {
+                if (_princessIndiDead1 == null)
+                {
+                    _princessIndiDead1 = Properties.Resources.princess_indi_dead1;
+                }
+                return _princessIndiDead1;
+            }
+        }
+
+        private static Image _princessIndiDead2;
+
+        public static Image PrincessIndiDead2
+        {
+            get
+            {
+                if (_princessIndiDead2 == null)
+                {
+                    _princessIndiDead2 = Properties.Resources.princess_indi_dead2;
+                }
+                return _princessIndiDead2;
+            }
+        }
+
+        #endregion
+
+
+        #endregion
+
     }
 }

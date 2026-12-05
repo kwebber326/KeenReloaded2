@@ -24,123 +24,64 @@ namespace KeenReloaded2.Framework.GameEntities.AltCharacters
 
         private void Initialize()
         {
-            _keenPogoRightSprites = new Image[]
-            {
-                Properties.Resources.keen_dreams_pogo_right1,
-                Properties.Resources.keen_dreams_pogo_right2,
-            };
+            _keenPogoRightSprites = SpriteSheet.SpriteSheet.KChirpsPogoRightSprites;
 
             _keenPogoRight1 = _keenPogoRightSprites[0];
             _keenPogoRight2 = _keenPogoRightSprites[1];
 
-            _keenPogoLeftSprites = new Image[]
-            {
-                Properties.Resources.keen_dreams_pogo_left1,
-                Properties.Resources.keen_dreams_pogo_left2,
-            };
+            _keenPogoLeftSprites = SpriteSheet.SpriteSheet.KChirpsPogoLeftSprites;
 
             _keenPogoLeft1 = _keenPogoLeftSprites[0];
             _keenPogoLeft2 = _keenPogoLeftSprites[1];
 
-            _keenRunRightSprites = new Image[]
-            {
-                Properties.Resources.keen_dreams_run_right1,
-                Properties.Resources.keen_dreams_run_right2,
-                Properties.Resources.keen_dreams_run_right3,
-                Properties.Resources.keen_dreams_run_right4
-            };
+            _keenRunRightSprites = SpriteSheet.SpriteSheet.KChirpsRunRightSprites;
 
-            _keenRunLeftSprites = new Image[]
-            {
-                Properties.Resources.keen_dreams_run_left1,
-                Properties.Resources.keen_dreams_run_left2,
-                Properties.Resources.keen_dreams_run_left3,
-                Properties.Resources.keen_dreams_run_left4
-            };
+            _keenRunLeftSprites = SpriteSheet.SpriteSheet.KChirpsRunLeftSprites;
 
-            _keenClimbRightSprites = new Image[]
-            {
-                Properties.Resources.keen_dreams_wall_climb_right1,
-                Properties.Resources.keen_dreams_wall_climb_right2,
-                Properties.Resources.keen_dreams_wall_climb_right3,
-                Properties.Resources.keen_dreams_wall_climb_right4
-            };
+            _keenClimbRightSprites = SpriteSheet.SpriteSheet.KChirpsClimbRightSprites;
 
-            _keenClimbLeftSprites = new Image[]
-            {
-                Properties.Resources.keen_dreams_wall_climb_left1,
-                Properties.Resources.keen_dreams_wall_climb_left2,
-                Properties.Resources.keen_dreams_wall_climb_left3,
-                Properties.Resources.keen_dreams_wall_climb_left4
-            };
+            _keenClimbLeftSprites = SpriteSheet.SpriteSheet.KChirpsClimbLeftSprites;
 
-            _keenClimbUpPoleRightSprites = new Image[]
-            {
-                Properties.Resources.keen_dreams_pole_left1,
-                Properties.Resources.keen_dreams_pole_left2,
-                Properties.Resources.keen_dreams_pole_left3
-            };
+            _keenClimbUpPoleRightSprites = SpriteSheet.SpriteSheet.KChirpsClimbUpPoleRightSprites;
 
-            _keenClimbUpPoleLeftSprites = new Image[]
-            {
-                Properties.Resources.keen_dreams_pole_right1,
-                Properties.Resources.keen_dreams_pole_right2,
-                Properties.Resources.keen_dreams_pole_right3
-            };
+            _keenClimbUpPoleLeftSprites = SpriteSheet.SpriteSheet.KChirpsClimbUpPoleLeftSprites;
 
-            _keenClimbDownPoleSprites = new Image[]
-            {
-                Properties.Resources.keen_dreams_shimmy_down1,
-                Properties.Resources.keen_dreams_shimmy_down2,
-                Properties.Resources.keen_dreams_shimmy_down3,
-                Properties.Resources.keen_dreams_shimmy_down4,
-            };
+            _keenClimbDownPoleSprites = SpriteSheet.SpriteSheet.KChirpsClimbDownPoleSprites;
 
-            _keenLookDownSprites = new Image[]
-            {
-                Properties.Resources.keen_dreams_duck,
-                Properties.Resources.keen_dreams_duck
-            };
+            _keenLookDownSprites = SpriteSheet.SpriteSheet.KChirpsLookDownSprites;
 
-            _keenDoorEnterSprites = new Image[]
-            {
-                Properties.Resources.keen_dreams_walk_through_door1,
-                Properties.Resources.keen_dreams_walk_through_door2,
-                Properties.Resources.keen_dreams_walk_through_door3,
-                Properties.Resources.keen_dreams_walk_through_door4,
-                Properties.Resources.keen_dreams_walk_through_door5
-            };
+            _keenDoorEnterSprites = SpriteSheet.SpriteSheet.KChirpsDoorEnterSprites;
 
-            _keenShootUpAerial = Properties.Resources.keen_dreams_shoot_up_aerial;
-            _keenShootDownAerial = Properties.Resources.keen_dreams_shoot_down_aerial;
-            _keenShootRightAerial = Properties.Resources.keen_dreams_shoot_right_aerial;
-            _keenShootLeftAerial = Properties.Resources.keen_dreams_shoot_left_aerial;
+            _keenShootUpAerial = SpriteSheet.SpriteSheet.KChirpsShootUpAerial;
+            _keenShootDownAerial = SpriteSheet.SpriteSheet.KChirpsShootDownAerial;
+            _keenShootRightAerial = SpriteSheet.SpriteSheet.KChirpsShootRightAerial;
+            _keenShootLeftAerial = SpriteSheet.SpriteSheet.KChirpsShootLeftAerial;
 
-            _keenShootUp = Properties.Resources.keen_dreams_shoot_up_standing;
-            _keenShootLeft = Properties.Resources.keen_dreams_shoot_left_standing;
-            _keenShootRight = Properties.Resources.keen_dreams_shoot_right_standing;
+            _keenShootUp = SpriteSheet.SpriteSheet.KChirpsShootUp;
+            _keenShootLeft = SpriteSheet.SpriteSheet.KChirpsShootLeft;
+            _keenShootRight = SpriteSheet.SpriteSheet.KChirpsShootRight;
 
-            _keenShootDownRightPole = Properties.Resources.keen_dreams_shoot_down_pole_right;
-            _keenShootUpRightPole = Properties.Resources.keen_dreams_shoot_up_pole_right;
-            _keenShootDownLeftPole = Properties.Resources.keen_dreams_shoot_down_pole_left;
-            _keenShootUpLeftPole = Properties.Resources.keen_dreams_shoot_up_pole_left;
-            _keenShootPoleLeft = Properties.Resources.keen_dreams_shoot_left_pole;
-            _keenShootPoleRight = Properties.Resources.keen_dreams_shoot_right_pole;
+            _keenShootDownRightPole = SpriteSheet.SpriteSheet.KChirpsShootDownRightPole;
+            _keenShootUpRightPole = SpriteSheet.SpriteSheet.KChirpsShootUpRightPole;
+            _keenShootDownLeftPole = SpriteSheet.SpriteSheet.KChirpsShootDownLeftPole;
+            _keenShootUpLeftPole = SpriteSheet.SpriteSheet.KChirpsShootUpLeftPole;
+            _keenShootPoleLeft = SpriteSheet.SpriteSheet.KChirpsShootPoleLeft;
+            _keenShootPoleRight = SpriteSheet.SpriteSheet.KChirpsShootPoleRight;
 
-            _keenLookUp = Properties.Resources.keen_dreams_look_up;
-            _keenEnterDoor1 = Properties.Resources.keen_dreams_walk_through_door1;
-            _keenStunned = Properties.Resources.keen_dreams_dead1;
-            _keenStandright = Properties.Resources.keen_dreams_stand_right;
-            _keenStandLeft = Properties.Resources.keen_dreams_stand_left;
-            _keenFallRight = Properties.Resources.keen_dreams_fall_right;
-            _keenFallLeft = Properties.Resources.keen_dreams_fall_left;
-            _keenJumpLeft1 = Properties.Resources.keen_dreams_jump_left1;
-            _keenJumpRight1 = Properties.Resources.keen_dreams_jump_right1;
-            _keenHangLeft = Properties.Resources.keen_dreams_wall_hang_left;
-            _keenHangRight = Properties.Resources.keen_dreams_wall_hang_right;
+            _keenLookUp = SpriteSheet.SpriteSheet.KChirpsLookUp;
+            _keenEnterDoor1 = SpriteSheet.SpriteSheet.KChirpsEnterDoor1;
+            _keenStunned = SpriteSheet.SpriteSheet.KChirpsStunned;
+            _keenStandright = SpriteSheet.SpriteSheet.KChirpsStandRight;
+            _keenStandLeft = SpriteSheet.SpriteSheet.KChirpsStandLeft;
+            _keenFallRight = SpriteSheet.SpriteSheet.KChirpsFallRight;
+            _keenFallLeft = SpriteSheet.SpriteSheet.KChirpsFallLeft;
+            _keenJumpLeft1 = SpriteSheet.SpriteSheet.KChirpsJumpLeft1;
+            _keenJumpRight1 = SpriteSheet.SpriteSheet.KChirpsJumpRight1;
+            _keenHangLeft = SpriteSheet.SpriteSheet.KChirpsHangLeft;
+            _keenHangRight = SpriteSheet.SpriteSheet.KChirpsHangRight;
 
-            _keenDead1 = Properties.Resources.keen_dreams_dead1;
-            _keenDead2 = Properties.Resources.keen_dreams_dead2;
+            _keenDead1 = SpriteSheet.SpriteSheet.KChirpsDead1;
+            _keenDead2 = SpriteSheet.SpriteSheet.KChirpsDead2;
 
             this.UpdateSprite();
         }
