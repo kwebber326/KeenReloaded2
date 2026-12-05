@@ -46,33 +46,13 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
         public event EventHandler<ObjectEventArgs> Create;
         public event EventHandler<ObjectEventArgs> Remove;
 
-        private Image[] _moveLeftImages = new Image[]
-        {
-            Properties.Resources.keen4_berkeloid_move_left1,
-            Properties.Resources.keen4_berkeloid_move_left2,
-            Properties.Resources.keen4_berkeloid_move_left3,
-            Properties.Resources.keen4_berkeloid_move_left4
-        };
+        private Image[] _moveLeftImages = SpriteSheet.SpriteSheet.BerkeloidMoveLeftImages;
 
-        private Image[] _moveRightImages = new Image[]
-        {
-            Properties.Resources.keen4_berkeloid_move_right1,
-            Properties.Resources.keen4_berkeloid_move_right2,
-            Properties.Resources.keen4_berkeloid_move_right3,
-            Properties.Resources.keen4_berkeloid_move_right4
-        };
+        private Image[] _moveRightImages = SpriteSheet.SpriteSheet.BerkeloidMoveRightImages;
 
-        private Image[] _throwLeftImages = new Image[]
-        {
-            Properties.Resources.keen4_berkeloid_throw_left1,
-            Properties.Resources.keen4_berkeloid_throw_left2
-        };
+        private Image[] _throwLeftImages = SpriteSheet.SpriteSheet.BerkeloidThrowLeftImages;
 
-        private Image[] _throwRightImages = new Image[]
-        {
-            Properties.Resources.keen4_berkeloid_throw_right1,
-            Properties.Resources.keen4_berkeloid_throw_right2
-        };
+        private Image[] _throwRightImages = SpriteSheet.SpriteSheet.BerkeloidThrowRightImages;
 
         public Berkeloid(Rectangle area, SpaceHashGrid grid, int zIndex)
             : base(grid, area)

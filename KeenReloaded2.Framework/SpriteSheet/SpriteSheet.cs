@@ -1582,6 +1582,86 @@ namespace KeenReloaded2.Framework.SpriteSheet
 
         #endregion
 
+        #region Berkeloid
+
+        private static Image[] _berkeloidMoveLeftImages;
+
+        public static Image[] BerkeloidMoveLeftImages
+        {
+            get
+            {
+                if (_berkeloidMoveLeftImages == null)
+                {
+                    _berkeloidMoveLeftImages = new Image[]
+                    {
+                        Properties.Resources.keen4_berkeloid_move_left1,
+                        Properties.Resources.keen4_berkeloid_move_left2,
+                        Properties.Resources.keen4_berkeloid_move_left3,
+                        Properties.Resources.keen4_berkeloid_move_left4
+                    };
+                }
+                return _berkeloidMoveLeftImages;
+            }
+        }
+
+        private static Image[] _berkeloidMoveRightImages;
+
+        public static Image[] BerkeloidMoveRightImages
+        {
+            get
+            {
+                if (_berkeloidMoveRightImages == null)
+                {
+                    _berkeloidMoveRightImages = new Image[]
+                    {
+                        Properties.Resources.keen4_berkeloid_move_right1,
+                        Properties.Resources.keen4_berkeloid_move_right2,
+                        Properties.Resources.keen4_berkeloid_move_right3,
+                        Properties.Resources.keen4_berkeloid_move_right4
+                    };
+                }
+                return _berkeloidMoveRightImages;
+            }
+        }
+
+        private static Image[] _berkeloidThrowLeftImages;
+
+        public static Image[] BerkeloidThrowLeftImages
+        {
+            get
+            {
+                if (_berkeloidThrowLeftImages == null)
+                {
+                    _berkeloidThrowLeftImages = new Image[]
+                    {
+                        Properties.Resources.keen4_berkeloid_throw_left1,
+                        Properties.Resources.keen4_berkeloid_throw_left2
+                    };
+                }
+                return _berkeloidThrowLeftImages;
+            }
+        }
+
+        private static Image[] _berkeloidThrowRightImages;
+
+        public static Image[] BerkeloidThrowRightImages
+        {
+            get
+            {
+                if (_berkeloidThrowRightImages == null)
+                {
+                    _berkeloidThrowRightImages = new Image[]
+                    {
+                        Properties.Resources.keen4_berkeloid_throw_right1,
+                        Properties.Resources.keen4_berkeloid_throw_right2
+                    };
+                }
+                return _berkeloidThrowRightImages;
+            }
+        }
+
+        #endregion
+
         #region Inchworm
 
         private static Image[] _inchwormLeftImages = new Image[]
