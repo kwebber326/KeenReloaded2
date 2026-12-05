@@ -1854,6 +1854,249 @@ namespace KeenReloaded2.Framework.SpriteSheet
 
         #endregion
 
+        #region Dopefish
+
+        private static Image[] _dopefishMoveLeftImages;
+
+        public static Image[] DopefishMoveLeftImages
+        {
+            get
+            {
+                if (_dopefishMoveLeftImages == null)
+                {
+                    _dopefishMoveLeftImages = new Image[]
+                    {
+                        Properties.Resources.keen4_dopefish_move_left1,
+                        Properties.Resources.keen4_dopefish_move_left2
+                    };
+                }
+                return _dopefishMoveLeftImages;
+            }
+        }
+
+        private static Image[] _dopefishMoveRightImages;
+
+        public static Image[] DopefishMoveRightImages
+        {
+            get
+            {
+                if (_dopefishMoveRightImages == null)
+                {
+                    _dopefishMoveRightImages = new Image[]
+                    {
+                        Properties.Resources.keen4_dopefish_move_right1,
+                        Properties.Resources.keen4_dopefish_move_right2
+                    };
+                }
+                return _dopefishMoveRightImages;
+            }
+        }
+
+        private static Image _dopefishAttackLeft;
+
+        public static Image DopefishAttackLeft
+        {
+            get
+            {
+                if (_dopefishAttackLeft == null)
+                {
+                    _dopefishAttackLeft = Properties.Resources.keen4_dopefish_attack_left;
+                }
+                return _dopefishAttackLeft;
+            }
+        }
+
+        private static Image _dopefishAttackRight;
+
+        public static Image DopefishAttackRight
+        {
+            get
+            {
+                if (_dopefishAttackRight == null)
+                {
+                    _dopefishAttackRight = Properties.Resources.keen4_dopefish_attack_right;
+                }
+                return _dopefishAttackRight;
+            }
+        }
+
+        private static Image _dopefishLook;
+
+        public static Image DopefishLook
+        {
+            get
+            {
+                if (_dopefishLook == null)
+                {
+                    _dopefishLook = Properties.Resources.keen4_dopefish_look;
+                }
+                return _dopefishLook;
+            }
+        }
+
+        private static Image _dopefishFart;
+
+        public static Image DopefishFart
+        {
+            get
+            {
+                if (_dopefishFart == null)
+                {
+                    _dopefishFart = Properties.Resources.keen4_dopefish_fart;
+                }
+                return _dopefishFart;
+            }
+        }
+
+        #endregion
+
+        #region Gnosticene Ancient
+
+        private static Image[] _gnosticeneAncientJumpLeftImages;
+
+        public static Image[] GnosticeneAncientJumpLeftImages
+        {
+            get
+            {
+                if (_gnosticeneAncientJumpLeftImages == null)
+                {
+                    _gnosticeneAncientJumpLeftImages = new Image[]
+                    {
+                        Properties.Resources.keen4_gnosticene_ancient_jump_left1,
+                        Properties.Resources.keen4_gnosticene_ancient_jump_left2,
+                        Properties.Resources.keen4_gnosticene_ancient_jump_left3
+                    };
+                }
+                return _gnosticeneAncientJumpLeftImages;
+            }
+        }
+
+        private static Image[] _gnosticeneAncientJumpRightImages;
+
+        public static Image[] GnosticeneAncientJumpRightImages
+        {
+            get
+            {
+                if (_gnosticeneAncientJumpRightImages == null)
+                {
+                    _gnosticeneAncientJumpRightImages = new Image[]
+                    {
+                        Properties.Resources.keen4_gnosticene_ancient_jump_right1,
+                        Properties.Resources.keen4_gnosticene_ancient_jump_right2,
+                        Properties.Resources.keen4_gnosticene_ancient_jump_right3
+                    };
+                }
+                return _gnosticeneAncientJumpRightImages;
+            }
+        }
+
+        private static Image[] _gnosticeneAncientVanishImages;
+
+        public static Image[] GnosticeneAncientVanishImages
+        {
+            get
+            {
+                if (_gnosticeneAncientVanishImages == null)
+                {
+                    _gnosticeneAncientVanishImages = new Image[]
+                    {
+                        Properties.Resources.keen4_gnosticene_ancient_vanish1,
+                        Properties.Resources.keen4_gnosticene_ancient_vanish2,
+                        Properties.Resources.keen4_gnosticene_ancient_vanish3,
+                        Properties.Resources.keen4_gnosticene_ancient_vanish4
+                    };
+                }
+                return _gnosticeneAncientVanishImages;
+            }
+        }
+
+        private static Image[] _gnosticeneAncientStunImages;
+
+        public static Image[] GnosticeneAncientStunImages
+        {
+            get
+            {
+                if (_gnosticeneAncientStunImages == null)
+                {
+                    _gnosticeneAncientStunImages = new Image[]
+                    {
+                        Properties.Resources.keen4_gnosticene_ancient_stun2,
+                        Properties.Resources.keen4_gnosticene_ancient_stun3,
+                        Properties.Resources.keen4_gnosticene_ancient_stun4
+                    };
+                }
+                return _gnosticeneAncientStunImages;
+            }
+        }
+
+        private static Image _gnosticeneAncientStunned;
+
+        public static Image GnosticeneAncientStunned
+        {
+            get
+            {
+                if (_gnosticeneAncientStunned == null)
+                {
+                    _gnosticeneAncientStunned = Properties.Resources.keen4_gnosticene_ancient_stun1;
+                }
+                return _gnosticeneAncientStunned;
+            }
+        }
+
+        private static Image _gnosticeneAncientLookLeft;
+
+        public static Image GnosticeneAncientLookLeft
+        {
+            get
+            {
+                if (_gnosticeneAncientLookLeft == null)
+                {
+                    _gnosticeneAncientLookLeft = Properties.Resources.keen4_gnosticene_ancient_look_left;
+                }
+                return _gnosticeneAncientLookLeft;
+            }
+        }
+
+        private static Image _gnosticeneAncientLookRight;
+
+        public static Image GnosticeneAncientLookRight
+        {
+            get
+            {
+                if (_gnosticeneAncientLookRight == null)
+                {
+                    _gnosticeneAncientLookRight = Properties.Resources.keen4_gnosticene_ancient_look_right;
+                }
+                return _gnosticeneAncientLookRight;
+            }
+        }
+
+        #endregion
+
+        #region Gnosticene Ancient Item Destroyer
+
+        private static Image[] _gnosticeneAncientItemDestroyerDustImages;
+
+        public static Image[] GnosticeneAncientItemDestroyerDustImages
+        {
+            get
+            {
+                if (_gnosticeneAncientItemDestroyerDustImages == null)
+                {
+                    _gnosticeneAncientItemDestroyerDustImages = new Image[]
+                    {
+                        Properties.Resources.keen4_gnosticene_ancient_dust1,
+                        Properties.Resources.keen4_gnosticene_ancient_dust2,
+                        Properties.Resources.keen4_gnosticene_ancient_dust3,
+                        Properties.Resources.keen4_gnosticene_ancient_dust4
+                    };
+                }
+                return _gnosticeneAncientItemDestroyerDustImages;
+            }
+        }
+
+        #endregion
+
         #region Inchworm
 
         private static Image[] _inchwormLeftImages = new Image[]
@@ -1881,6 +2124,247 @@ namespace KeenReloaded2.Framework.SpriteSheet
             get
             {
                 return _inchwormRightImages;
+            }
+        }
+
+        #endregion
+
+        #region Keen 4 Sprite
+
+        private static Image _keen4SpriteWaiting;
+
+        public static Image Keen4SpriteWaiting
+        {
+            get
+            {
+                if (_keen4SpriteWaiting == null)
+                {
+                    _keen4SpriteWaiting = Properties.Resources.keen4_sprite_waiting;
+                }
+                return _keen4SpriteWaiting;
+            }
+        }
+
+        private static Image _keen4SpriteLookLeft;
+
+        public static Image Keen4SpriteLookLeft
+        {
+            get
+            {
+                if (_keen4SpriteLookLeft == null)
+                {
+                    _keen4SpriteLookLeft = Properties.Resources.keen4_sprite_look_left;
+                }
+                return _keen4SpriteLookLeft;
+            }
+        }
+
+        private static Image _keen4SpriteLookRight;
+
+        public static Image Keen4SpriteLookRight
+        {
+            get
+            {
+                if (_keen4SpriteLookRight == null)
+                {
+                    _keen4SpriteLookRight = Properties.Resources.keen4_sprite_look_right;
+                }
+                return _keen4SpriteLookRight;
+            }
+        }
+
+        private static Image _keen4SpriteShootLeft;
+
+        public static Image Keen4SpriteShootLeft
+        {
+            get
+            {
+                if (_keen4SpriteShootLeft == null)
+                {
+                    _keen4SpriteShootLeft = Properties.Resources.keen4_sprite_shoot_left;
+                }
+                return _keen4SpriteShootLeft;
+            }
+        }
+
+        private static Image _keen4SpriteShootRight;
+
+        public static Image Keen4SpriteShootRight
+        {
+            get
+            {
+                if (_keen4SpriteShootRight == null)
+                {
+                    _keen4SpriteShootRight = Properties.Resources.keen4_sprite_shoot_right;
+                }
+                return _keen4SpriteShootRight;
+            }
+        }
+
+        #endregion
+
+        #region Lick
+
+        private static Image[] _lickFireLeftImages;
+
+        public static Image[] LickFireLeftImages
+        {
+            get
+            {
+                if (_lickFireLeftImages == null)
+                {
+                    _lickFireLeftImages = new Image[]
+                    {
+                        Properties.Resources.keen4_lick_left_fire1,
+                        Properties.Resources.keen4_lick_left_fire2,
+                        Properties.Resources.keen4_lick_left_fire3
+                    };
+                }
+                return _lickFireLeftImages;
+            }
+        }
+
+        private static Image[] _lickFireRightImages;
+
+        public static Image[] LickFireRightImages
+        {
+            get
+            {
+                if (_lickFireRightImages == null)
+                {
+                    _lickFireRightImages = new Image[]
+                    {
+                        Properties.Resources.keen4_lick_right_fire1,
+                        Properties.Resources.keen4_lick_right_fire2,
+                        Properties.Resources.keen4_lick_right_fire3
+                    };
+                }
+                return _lickFireRightImages;
+            }
+        }
+
+        private static Image[] _lickJumpLeftImages;
+
+        public static Image[] LickJumpLeftImages
+        {
+            get
+            {
+                if (_lickJumpLeftImages == null)
+                {
+                    _lickJumpLeftImages = new Image[]
+                    {
+                        Properties.Resources.keen4_lick_left_jump1,
+                        Properties.Resources.keen4_lick_left_jump2
+                    };
+                }
+                return _lickJumpLeftImages;
+            }
+        }
+
+        private static Image[] _lickJumpRightImages;
+
+        public static Image[] LickJumpRightImages
+        {
+            get
+            {
+                if (_lickJumpRightImages == null)
+                {
+                    _lickJumpRightImages = new Image[]
+                    {
+                        Properties.Resources.keen4_lick_right_jump1,
+                        Properties.Resources.keen4_lick_right_jump2
+                    };
+                }
+                return _lickJumpRightImages;
+            }
+        }
+
+        private static Image[] _lickStunImages;
+
+        public static Image[] LickStunImages
+        {
+            get
+            {
+                if (_lickStunImages == null)
+                {
+                    _lickStunImages = new Image[]
+                    {
+                        Properties.Resources.keen4_lick_stun2,
+                        Properties.Resources.keen4_lick_stun3,
+                        Properties.Resources.keen4_lick_stun4
+                    };
+                }
+                return _lickStunImages;
+            }
+        }
+
+        private static Image _lickStunned;
+
+        public static Image LickStunned
+        {
+            get
+            {
+                if (_lickStunned == null)
+                {
+                    _lickStunned = Properties.Resources.keen4_lick_stun1;
+                }
+                return _lickStunned;
+            }
+        }
+
+        private static Image _lickFallLeft;
+
+        public static Image LickFallLeft
+        {
+            get
+            {
+                if (_lickFallLeft == null)
+                {
+                    _lickFallLeft = Properties.Resources.keen4_lick_left_fall;
+                }
+                return _lickFallLeft;
+            }
+        }
+
+        private static Image _lickFallRight;
+
+        public static Image LickFallRight
+        {
+            get
+            {
+                if (_lickFallRight == null)
+                {
+                    _lickFallRight = Properties.Resources.keen4_lick_right_fall;
+                }
+                return _lickFallRight;
+            }
+        }
+
+        private static Image _lickLandLeft;
+
+        public static Image LickLandLeft
+        {
+            get
+            {
+                if (_lickLandLeft == null)
+                {
+                    _lickLandLeft = Properties.Resources.keen4_lick_left_land;
+                }
+                return _lickLandLeft;
+            }
+        }
+
+        private static Image _lickLandRight;
+
+        public static Image LickLandRight
+        {
+            get
+            {
+                if (_lickLandRight == null)
+                {
+                    _lickLandRight = Properties.Resources.keen4_lick_right_land;
+                }
+                return _lickLandRight;
             }
         }
 
@@ -2103,6 +2587,20 @@ namespace KeenReloaded2.Framework.SpriteSheet
                     };
                 }
                 return _korathIStunnedImages;
+            }
+        }
+
+        private static Image _korathILook;
+
+        public static Image KorathILook
+        {
+            get
+            {
+                if (_korathILook == null)
+                {
+                    _korathILook = Properties.Resources.keen5_korath_inhabitant_look;
+                }
+                return _korathILook;
             }
         }
 
@@ -2400,6 +2898,66 @@ namespace KeenReloaded2.Framework.SpriteSheet
                     };
                 }
                 return _shockShundStunnedSprites;
+            }
+        }
+
+        #endregion
+
+        #region Slicestar
+
+        private static Image _slicestarDefault;
+
+        public static Image SlicestarDefault
+        {
+            get
+            {
+                if (_slicestarDefault == null)
+                {
+                    _slicestarDefault = Properties.Resources.keen5_slicestar;
+                }
+                return _slicestarDefault;
+            }
+        }
+
+        private static Image _slicestarDestroyed;
+
+        public static Image SlicestarDestroyed
+        {
+            get
+            {
+                if (_slicestarDestroyed == null)
+                {
+                    _slicestarDestroyed = Properties.Resources.keen5_slicestar_destroyed;
+                }
+                return _slicestarDestroyed;
+            }
+        }
+
+        private static Image _slicestarHorizontal;
+
+        public static Image SlicestarHorizontal
+        {
+            get
+            {
+                if (_slicestarHorizontal == null)
+                {
+                    _slicestarHorizontal = Properties.Resources.keen5_horizontal_slicestar;
+                }
+                return _slicestarHorizontal;
+            }
+        }
+
+        private static Image _slicestarVertical;
+
+        public static Image SlicestarVertical
+        {
+            get
+            {
+                if (_slicestarVertical == null)
+                {
+                    _slicestarVertical = Properties.Resources.keen5_vertical_slicestar;
+                }
+                return _slicestarVertical;
             }
         }
 
@@ -3543,6 +4101,34 @@ namespace KeenReloaded2.Framework.SpriteSheet
             }
         }
 
+        private static Image _gixJumpLeft;
+
+        public static Image GixJumpLeft
+        {
+            get
+            {
+                if (_gixJumpLeft == null)
+                {
+                    _gixJumpLeft = Properties.Resources.keen6_gix_jump_left;
+                }
+                return _gixJumpLeft;
+            }
+        }
+
+        private static Image _gixJumpRight;
+
+        public static Image GixJumpRight
+        {
+            get
+            {
+                if (_gixJumpRight == null)
+                {
+                    _gixJumpRight = Properties.Resources.keen6_gix_jump_right;
+                }
+                return _gixJumpRight;
+            }
+        }
+
         #endregion
 
         #region Keen 6 Flect
@@ -3607,6 +4193,20 @@ namespace KeenReloaded2.Framework.SpriteSheet
                     };
                 }
                 return _flectStunnedImages;
+            }
+        }
+
+        private static Image _flectLook;
+
+        public static Image FlectLook
+        {
+            get
+            {
+                if (_flectLook == null)
+                {
+                    _flectLook = Properties.Resources.keen6_flect_look;
+                }
+                return _flectLook;
             }
         }
 
@@ -3776,6 +4376,20 @@ namespace KeenReloaded2.Framework.SpriteSheet
                     };
                 }
                 return _ceilickStunnedImages;
+            }
+        }
+
+        private static Image _ceilickTongueWaiting;
+
+        public static Image CeilickTongueWaiting
+        {
+            get
+            {
+                if (_ceilickTongueWaiting == null)
+                {
+                    _ceilickTongueWaiting = Properties.Resources.keen6_ceilick_tongue_waiting;
+                }
+                return _ceilickTongueWaiting;
             }
         }
 

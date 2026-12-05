@@ -36,7 +36,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
         protected virtual void Initialize()
         {
             this.Health = 20;
-            _sprite = Properties.Resources.keen5_slicestar;
+            _sprite = SpriteSheet.SpriteSheet.SlicestarDefault;
         }
 
         public override Rectangle HitBox
@@ -68,7 +68,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
 
         public override void Die()
         {
-            _sprite = Properties.Resources.keen5_slicestar_destroyed;
+            _sprite = SpriteSheet.SpriteSheet.SlicestarDestroyed;
             UpdateDeathSprite();
         }
 

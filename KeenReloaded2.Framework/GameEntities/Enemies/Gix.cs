@@ -502,8 +502,8 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
                     break;
                 case GixState.JUMPING:
                     _sprite = _direction == Enums.Direction.LEFT
-                        ? Properties.Resources.keen6_gix_jump_left
-                        : Properties.Resources.keen6_gix_jump_right;
+                        ? SpriteSheet.SpriteSheet.GixJumpLeft
+                        : SpriteSheet.SpriteSheet.GixJumpRight;
                     break;
                 case GixState.SLIDING:
                 case GixState.SLIDE_HIT:

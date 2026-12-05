@@ -374,7 +374,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
                     _sprite = spriteSet[_currentWalkSprite];
                     break;
                 case FlectState.TURNING:
-                    _sprite = Properties.Resources.keen6_flect_look;
+                    _sprite = SpriteSheet.SpriteSheet.FlectLook;
                     break;
                 case FlectState.STUNNED:
                     spriteSet = _stunnedSprites;

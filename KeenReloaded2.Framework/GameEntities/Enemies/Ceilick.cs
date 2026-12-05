@@ -254,7 +254,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
                         this.HitBox = new Rectangle(this.HitBox.X, this.HitBox.Y, this.HitBox.Width, _attackSprites[_currentAttackSprite].Height);
                         break;
                     case 9:
-                        _sprite = Properties.Resources.keen6_ceilick_tongue_waiting;//retracting further
+                        _sprite = SpriteSheet.SpriteSheet.CeilickTongueWaiting;//retracting further
                         this.HitBox = new Rectangle(this.HitBox.X, this.HitBox.Y, this.HitBox.Width, _attackSprites[_currentAttackSprite].Height);
                         break;
                     case 10://ready to taunt
@@ -346,7 +346,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
                     _sprite = null;
                     break;
                 case CeilickState.WAITING:
-                    _sprite = Properties.Resources.keen6_ceilick_tongue_waiting;
+                    _sprite = SpriteSheet.SpriteSheet.CeilickTongueWaiting;
                     break;
                 case CeilickState.ATTACKING:
                     if (_currentAttackSprite >= _attackSprites.Length)

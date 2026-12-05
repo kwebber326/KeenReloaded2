@@ -17,7 +17,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
         {
             _startPointY = startPointY;
             _endPointY = endPointY;
-            _sprite = Properties.Resources.keen5_vertical_slicestar;
+            _sprite = SpriteSheet.SpriteSheet.SlicestarVertical;
             
             ValidateStartAndEndPoints();
         }
@@ -40,7 +40,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
         {
             if (_firstMove)
             {
-                _sprite = Properties.Resources.keen5_slicestar;
+                _sprite = SpriteSheet.SpriteSheet.SlicestarDefault;
                 _firstMove = false;
             }
             int yOffset = this.Direction == Enums.Direction.UP ? VELOCITY * -1 : VELOCITY;

@@ -345,7 +345,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
                     _sprite = spriteSet[_currentStunnedSprite];
                     break;
                 case KorathInhabitantState.LOOKING:
-                    _sprite = Properties.Resources.keen5_korath_inhabitant_look;
+                    _sprite = SpriteSheet.SpriteSheet.KorathILook;
                     break;
             }
         }

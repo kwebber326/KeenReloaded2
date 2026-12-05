@@ -206,15 +206,15 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
             switch (MoveState)
             {
                 case SpriteMoveState.WAITING:
-                    _sprite = Properties.Resources.keen4_sprite_waiting;
+                    _sprite = SpriteSheet.SpriteSheet.Keen4SpriteWaiting;
                     break;
                 case SpriteMoveState.LOOKING:
-                    _sprite = this.Direction == Enums.Direction.LEFT ? Properties.Resources.keen4_sprite_look_left
-                        : Properties.Resources.keen4_sprite_look_right;
+                    _sprite = this.Direction == Enums.Direction.LEFT ? SpriteSheet.SpriteSheet.Keen4SpriteLookLeft
+                        : SpriteSheet.SpriteSheet.Keen4SpriteLookRight;
                     break;
                 case SpriteMoveState.SHOOTING:
-                    _sprite = this.Direction == Enums.Direction.LEFT ? Properties.Resources.keen4_sprite_shoot_left
-                        : Properties.Resources.keen4_sprite_shoot_right;
+                    _sprite = this.Direction == Enums.Direction.LEFT ? SpriteSheet.SpriteSheet.Keen4SpriteShootLeft
+                        : SpriteSheet.SpriteSheet.Keen4SpriteShootRight;
                     break;
             }
         }

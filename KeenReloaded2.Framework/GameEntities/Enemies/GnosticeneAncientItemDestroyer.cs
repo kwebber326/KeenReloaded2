@@ -25,13 +25,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
         private int _currentSpriteChangeDelayTick;
         private int _currentSprite;
 
-        private Image[] _images = new Image[]
-        {
-            Properties.Resources.keen4_gnosticene_ancient_dust1,
-            Properties.Resources.keen4_gnosticene_ancient_dust2,
-            Properties.Resources.keen4_gnosticene_ancient_dust3,
-            Properties.Resources.keen4_gnosticene_ancient_dust4
-        };
+        private Image[] _images = SpriteSheet.SpriteSheet.GnosticeneAncientItemDestroyerDustImages;
 
         public GnosticeneItemDestroyer(SpaceHashGrid grid, Rectangle hitbox, int zIndex, Item itemToDestroy)
             : base(grid, hitbox)

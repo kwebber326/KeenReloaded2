@@ -43,26 +43,11 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
         private CollisionObject _previousLandingTile;
         private int _currentStunSprite = 0;
 
-        private Image[] _fireBreathImagesLeft = new Image[]
-        {
-            Properties.Resources.keen4_lick_left_fire1,
-            Properties.Resources.keen4_lick_left_fire2,
-            Properties.Resources.keen4_lick_left_fire3,
-        };
+        private Image[] _fireBreathImagesLeft = SpriteSheet.SpriteSheet.LickFireLeftImages;
 
-        private Image[] _fireBreathImagesRight = new Image[]
-        {
-            Properties.Resources.keen4_lick_right_fire1,
-            Properties.Resources.keen4_lick_right_fire2,
-            Properties.Resources.keen4_lick_right_fire3,
-        };
+        private Image[] _fireBreathImagesRight = SpriteSheet.SpriteSheet.LickFireRightImages;
 
-        private Image[] _stunImages = new Image[]
-        {
-            Properties.Resources.keen4_lick_stun2,
-            Properties.Resources.keen4_lick_stun3,
-            Properties.Resources.keen4_lick_stun4,
-        };
+        private Image[] _stunImages = SpriteSheet.SpriteSheet.LickStunImages;
         private bool _isFiring;
 
         public Lick(Rectangle area, SpaceHashGrid grid, int zIndex)
@@ -303,27 +288,27 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
         {
             if (_state != LickMoveState.STUNNED && IsDead())
             {
-                _sprite = Properties.Resources.keen4_lick_stun1;
+                _sprite = SpriteSheet.SpriteSheet.LickStunned;
                 return;
             }
             switch (_state)
             {
                 case LickMoveState.FALLING:
-                    _sprite = this.Direction == Enums.Direction.LEFT ? Properties.Resources.keen4_lick_left_fall
-                        : Properties.Resources.keen4_lick_right_fall;
+                    _sprite = this.Direction == Enums.Direction.LEFT ? SpriteSheet.SpriteSheet.LickFallLeft
+                        : SpriteSheet.SpriteSheet.LickFallRight;
                     break;
                 case LickMoveState.PREPARING_JUMP:
-                    _sprite = this.Direction == Enums.Direction.LEFT ? Properties.Resources.keen4_lick_left_jump1
-                     : Properties.Resources.keen4_lick_right_jump1;
+                    _sprite = this.Direction == Enums.Direction.LEFT ? SpriteSheet.SpriteSheet.LickJumpLeftImages[0]
+                     : SpriteSheet.SpriteSheet.LickJumpRightImages[0];
                     this.HitBox = new Rectangle(this.HitBox.X, this.HitBox.Y - (this.HitBox.Height / 6), _sprite.Size.Width, _sprite.Size.Height);
                     break;
                 case LickMoveState.JUMPING:
-                    _sprite = this.Direction == Enums.Direction.LEFT ? Properties.Resources.keen4_lick_left_jump2
-                        : Properties.Resources.keen4_lick_right_jump2;
+                    _sprite = this.Direction == Enums.Direction.LEFT ? SpriteSheet.SpriteSheet.LickJumpLeftImages[1]
+                        : SpriteSheet.SpriteSheet.LickJumpRightImages[1];
                     break;
                 case LickMoveState.LANDING:
-                    _sprite = this.Direction == Enums.Direction.LEFT ? Properties.Resources.keen4_lick_left_land :
-                        Properties.Resources.keen4_lick_right_land;
+                    _sprite = this.Direction == Enums.Direction.LEFT ? SpriteSheet.SpriteSheet.LickLandLeft :
+                        SpriteSheet.SpriteSheet.LickLandRight;
                     this.HitBox = new Rectangle(this.HitBox.X, this.HitBox.Y + (this.HitBox.Height / 6), _sprite.Size.Width, _sprite.Size.Height);
                     break;
                 case LickMoveState.BREATHING_FIRE:

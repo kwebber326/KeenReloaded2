@@ -47,16 +47,8 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
         Rectangle _forwardVision;
         Size _visionSize;
 
-        private Image[] _moveRightImages = new Image[]
-        {
-            Properties.Resources.keen4_dopefish_move_right1,
-            Properties.Resources.keen4_dopefish_move_right2
-        };
-        private Image[] _moveLeftImages = new Image[]
-        {
-            Properties.Resources.keen4_dopefish_move_left1,
-            Properties.Resources.keen4_dopefish_move_left2
-        };
+        private Image[] _moveRightImages = SpriteSheet.SpriteSheet.DopefishMoveRightImages;
+        private Image[] _moveLeftImages = SpriteSheet.SpriteSheet.DopefishMoveLeftImages;
         private DopefishMoveState _dopefishState;
         private bool _ateKeen;
 
@@ -550,14 +542,14 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
                     break;
                 case DopefishMoveState.ATTACKING:
                     _sprite = IsLeftDirection()
-                        ? Properties.Resources.keen4_dopefish_attack_left
-                        : Properties.Resources.keen4_dopefish_attack_right;
+                        ? SpriteSheet.SpriteSheet.DopefishAttackLeft
+                        : SpriteSheet.SpriteSheet.DopefishAttackRight;
                     break;
                 case DopefishMoveState.LOOKING:
-                    _sprite = Properties.Resources.keen4_dopefish_look;
+                    _sprite = SpriteSheet.SpriteSheet.DopefishLook;
                     break;
                 case DopefishMoveState.FARTING:
-                    _sprite = Properties.Resources.keen4_dopefish_fart;
+                    _sprite = SpriteSheet.SpriteSheet.DopefishFart;
                     break;
             }
         }

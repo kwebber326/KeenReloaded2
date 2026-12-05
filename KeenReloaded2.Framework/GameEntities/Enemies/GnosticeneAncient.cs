@@ -51,43 +51,22 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
         private bool _justStoleItems;
         private bool _disposed;
 
-        private Image[] _jumpLeftImages = new Image[]
-        {
-            Properties.Resources.keen4_gnosticene_ancient_jump_left1,
-            Properties.Resources.keen4_gnosticene_ancient_jump_left2,
-            Properties.Resources.keen4_gnosticene_ancient_jump_left3
-        };
+        private Image[] _jumpLeftImages = SpriteSheet.SpriteSheet.GnosticeneAncientJumpLeftImages;
 
-        private Image[] _jumpRightImages = new Image[]
-        {
-            Properties.Resources.keen4_gnosticene_ancient_jump_right1,
-            Properties.Resources.keen4_gnosticene_ancient_jump_right2,
-            Properties.Resources.keen4_gnosticene_ancient_jump_right3
-        };
+        private Image[] _jumpRightImages = SpriteSheet.SpriteSheet.GnosticeneAncientJumpRightImages;
 
         private int _currentVanishImage;
         private const int VANISH_SPRITE_CHANGE_DELAY = 2;
         private const int VANISH_CHANCE = 5;
         private int _currentVanishSpriteChangeDelayTick;
-        private Image[] _vanishingImages = new Image[]
-        {
-            Properties.Resources.keen4_gnosticene_ancient_vanish1,
-            Properties.Resources.keen4_gnosticene_ancient_vanish2,
-            Properties.Resources.keen4_gnosticene_ancient_vanish3,
-            Properties.Resources.keen4_gnosticene_ancient_vanish4
-        };
+        private Image[] _vanishingImages = SpriteSheet.SpriteSheet.GnosticeneAncientVanishImages;
         private bool _reAppeared;
 
         private const int STUN_SPRITE_CHANGE_DELAY = 1;
         private readonly int _zIndex;
         private int _currentStunSpriteChangeDelayTick;
         private int _currentStunImage;
-        private Image[] _stunImages = new Image[]
-        {
-            Properties.Resources.keen4_gnosticene_ancient_stun2,
-            Properties.Resources.keen4_gnosticene_ancient_stun3,
-            Properties.Resources.keen4_gnosticene_ancient_stun4
-        };
+        private Image[] _stunImages = SpriteSheet.SpriteSheet.GnosticeneAncientStunImages;
 
         public GnosticeneAncient(Rectangle area, SpaceHashGrid grid, int zIndex)
             : base(grid, area)
@@ -671,8 +650,8 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
             switch (_moveState)
             {
                 case GnosticeneAncientState.LOOKING:
-                    _sprite = _direction == Enums.Direction.LEFT ? Properties.Resources.keen4_gnosticene_ancient_look_left
-                        : Properties.Resources.keen4_gnosticene_ancient_look_right;
+                    _sprite = _direction == Enums.Direction.LEFT ? SpriteSheet.SpriteSheet.GnosticeneAncientLookLeft
+                        : SpriteSheet.SpriteSheet.GnosticeneAncientLookRight;
                     break;
                 case GnosticeneAncientState.JUMPING:
                 case GnosticeneAncientState.FALLING:
@@ -728,7 +707,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
             if (this.MoveState != GnosticeneAncientState.STUNNED)
             {
                 this.MoveState = GnosticeneAncientState.STUNNED;
-                _sprite= Properties.Resources.keen4_gnosticene_ancient_stun1;
+                _sprite= SpriteSheet.SpriteSheet.GnosticeneAncientStunned;
                 this.HitBox = new Rectangle(this.HitBox.Location, new Size(_sprite.Width, _sprite.Height + 30));
                 this.UpdateCollisionNodes(Enums.Direction.DOWN);
                 _currentVerticalVelocity = INITIAL_FALL_VELOCITY;
