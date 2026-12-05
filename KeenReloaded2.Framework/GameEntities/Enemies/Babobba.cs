@@ -470,20 +470,20 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
                     if (!this.IsDead())
                     {
                         _sprite = this.Direction == Enums.Direction.LEFT
-                            ? Properties.Resources.keen6_babobba_fall_left
-                            : Properties.Resources.keen6_babobba_fall_right;
+                            ? SpriteSheet.SpriteSheet.BabobbaFallLeft
+                            : SpriteSheet.SpriteSheet.BabobbaFallRight;
                     }
                     break;
                 case BabobbaState.JUMPING:
                     _sprite = this.Direction == Enums.Direction.LEFT
-                      ? Properties.Resources.keen6_babobba_jump_left
-                      : Properties.Resources.keen6_babobba_jump_right;
+                      ? SpriteSheet.SpriteSheet.BabobbaJumpLeft
+                      : SpriteSheet.SpriteSheet.BabobbaJumpRight;
                     break;
                 case BabobbaState.LANDED:
                 case BabobbaState.FIRING:
                     _sprite = this.Direction == Enums.Direction.LEFT
-                       ? Properties.Resources.keen6_babobba_land_left
-                       : Properties.Resources.keen6_babobba_land_right;
+                       ? SpriteSheet.SpriteSheet.BabobbaLandLeft
+                       : SpriteSheet.SpriteSheet.BabobbaLandRight;
                     break;
                 case BabobbaState.STUNNED:
                     if (_currentStunnedSprite >= _stunnedSprites.Length)

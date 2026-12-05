@@ -1669,9 +1669,33 @@ namespace KeenReloaded2.Framework.SpriteSheet
             }
         }
 
-        public static readonly Image WormmouthStunned = Properties.Resources.keen4_wormmouth_stun1;
+        private static Image _wormmouthStunned;
 
-        public static readonly Image WormmouthMove = Properties.Resources.keen4_wormmouth_move;
+        public static Image WormmouthStunned
+        {
+            get
+            {
+                if (_wormmouthStunned == null)
+                {
+                    _wormmouthStunned = Properties.Resources.keen4_wormmouth_stun1;
+                }
+                return _wormmouthStunned;
+            }
+        }
+
+        private static Image _wormmouthMove;
+
+        public static Image WormmouthMove
+        {
+            get
+            {
+                if (_wormmouthMove == null)
+                {
+                    _wormmouthMove = Properties.Resources.keen4_wormmouth_move;
+                }
+                return _wormmouthMove;
+            }
+        }
 
         private static Image[] _wormmouthAttackLeftImages;
 
@@ -2253,6 +2277,90 @@ namespace KeenReloaded2.Framework.SpriteSheet
                     };
                 }
                 return _babobbaSleepImages;
+            }
+        }
+
+        private static Image _babobbaFallLeft;
+
+        public static Image BabobbaFallLeft
+        {
+            get
+            {
+                if (_babobbaFallLeft == null)
+                {
+                    _babobbaFallLeft = Properties.Resources.keen6_babobba_fall_left;
+                }
+                return _babobbaFallLeft;
+            }
+        }
+
+        private static Image _babobbaFallRight;
+
+        public static Image BabobbaFallRight
+        {
+            get
+            {
+                if (_babobbaFallRight == null)
+                {
+                    _babobbaFallRight = Properties.Resources.keen6_babobba_fall_right;
+                }
+                return _babobbaFallRight;
+            }
+        }
+
+        private static Image _babobbaJumpLeft;
+
+        public static Image BabobbaJumpLeft
+        {
+            get
+            {
+                if (_babobbaJumpLeft == null)
+                {
+                    _babobbaJumpLeft = Properties.Resources.keen6_babobba_jump_left;
+                }
+                return _babobbaJumpLeft;
+            }
+        }
+
+        private static Image _babobbaJumpRight;
+
+        public static Image BabobbaJumpRight
+        {
+            get
+            {
+                if (_babobbaJumpRight == null)
+                {
+                    _babobbaJumpRight = Properties.Resources.keen6_babobba_jump_right;
+                }
+                return _babobbaJumpRight;
+            }
+        }
+
+        private static Image _babobbaLandLeft;
+
+        public static Image BabobbaLandLeft
+        {
+            get
+            {
+                if (_babobbaLandLeft == null)
+                {
+                    _babobbaLandLeft = Properties.Resources.keen6_babobba_land_left;
+                }
+                return _babobbaLandLeft;
+            }
+        }
+
+        private static Image _babobbaLandRight;
+
+        public static Image BabobbaLandRight
+        {
+            get
+            {
+                if (_babobbaLandRight == null)
+                {
+                    _babobbaLandRight = Properties.Resources.keen6_babobba_land_right;
+                }
+                return _babobbaLandRight;
             }
         }
         #endregion
