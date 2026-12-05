@@ -175,18 +175,9 @@ namespace KeenReloaded2.Framework.GameEntities.Projectiles
                     _refireDelay = -1;
                     _spread = 0;
                     _blastRadius = 0;
-                    _shotSprites = new Image[]
-                    {
-                        Properties.Resources.keen4_sprite_shot1,
-                        Properties.Resources.keen4_sprite_shot2,
-                        Properties.Resources.keen4_sprite_shot3,
-                        Properties.Resources.keen4_sprite_shot4
-                    };
+                    _shotSprites = SpriteSheet.SpriteSheet.Keen4SpriteShotImages;
 
-                    _shotCompleteSprites = new Image[]
-                    {
-                        Properties.Resources.keen4_sprite_shot1
-                    };
+                    _shotCompleteSprites = new Image[] { SpriteSheet.SpriteSheet.Keen4SpriteShotImages[0] };
                     break;
                 case EnemyProjectileType.KEEN5_LASER_TURRET_SHOT:
                     UPDATE_SPRITE_DELAY = 0;
@@ -197,19 +188,9 @@ namespace KeenReloaded2.Framework.GameEntities.Projectiles
                     _spread = 0;
                     _blastRadius = 0;
                     _impactSound = GeneralGameConstants.Sounds.LASER_TURRET_HIT;
-                    _shotSprites = new Image[]
-                    {
-                        Properties.Resources.keen5_turret_laser1,
-                        Properties.Resources.keen5_turret_laser2,
-                        Properties.Resources.keen5_turret_laser3,
-                        Properties.Resources.keen5_turret_laser4
-                    };
+                    _shotSprites = SpriteSheet.SpriteSheet.Keen5LaserTurretShotImages;
 
-                    _shotCompleteSprites = new Image[]
-                    {
-                        Properties.Resources.keen5_turret_laser_hit1,
-                        Properties.Resources.keen5_turret_laser_hit2
-                    };
+                    _shotCompleteSprites = SpriteSheet.SpriteSheet.Keen5LaserTurretShotHitImages;
                     break;
                 case EnemyProjectileType.KEEN5_ROBO_RED_SHOT:
                     UPDATE_SPRITE_DELAY = 0;
@@ -220,17 +201,9 @@ namespace KeenReloaded2.Framework.GameEntities.Projectiles
                     _spread = 3;
                     _blastRadius = 0;
                     _impactSound = GeneralGameConstants.Sounds.LASER_TURRET_HIT;
-                    _shotSprites = new Image[]
-                    {
-                        Properties.Resources.keen5_robo_red_shot1,
-                        Properties.Resources.keen5_robo_red_shot2
-                    };
+                    _shotSprites = SpriteSheet.SpriteSheet.RoboRedShotImages;
 
-                    _shotCompleteSprites = new Image[]
-                    {
-                        Properties.Resources.keen5_robo_red_shot_hit1,
-                        Properties.Resources.keen5_robo_red_shot_hit2
-                    };
+                    _shotCompleteSprites = SpriteSheet.SpriteSheet.RoboRedShotHitImages;
                     break;
                 case EnemyProjectileType.KEEN5_SHOCKSHUND_SHOT:
                     UPDATE_SPRITE_DELAY = 0;
@@ -241,17 +214,9 @@ namespace KeenReloaded2.Framework.GameEntities.Projectiles
                     _spread = 0;
                     _blastRadius = 0;
                     _impactSound = GeneralGameConstants.Sounds.SHOCKSHUND_SHOT_HIT;
-                    _shotSprites = new Image[]
-                    {
-                        Properties.Resources.keen5_shockshund_shot1,
-                        Properties.Resources.keen5_shockshund_shot2
-                    };
+                    _shotSprites = SpriteSheet.SpriteSheet.ShockshundShotImages;
 
-                    _shotCompleteSprites = new Image[]
-                    {
-                        Properties.Resources.keen5_shockshund_shot_hit1,
-                        Properties.Resources.keen5_shockshund_shot_hit2
-                    };
+                    _shotCompleteSprites = SpriteSheet.SpriteSheet.ShockshundShotHitImages;
                     break;
                 case EnemyProjectileType.KEEN5_SHIKADI_SHOCK:
                     UPDATE_SPRITE_DELAY = 0;
@@ -261,15 +226,9 @@ namespace KeenReloaded2.Framework.GameEntities.Projectiles
                     _refireDelay = -1;
                     _spread = 0;
                     _blastRadius = 0;
-                    _shotSprites = new Image[]
-                    {
-                        Properties.Resources.keen5_standard_shikadi_electricity1
-                    };
+                    _shotSprites = SpriteSheet.SpriteSheet.ShikadiShockImages;
 
-                    _shotCompleteSprites = new Image[]
-                    {
-                        Properties.Resources.keen5_standard_shikadi_electricity2
-                    };
+                    _shotCompleteSprites = SpriteSheet.SpriteSheet.ShikadiShockHitImages;
                     break;
                 case EnemyProjectileType.KEEN6_BOBBA_SHOT:
                     UPDATE_SPRITE_DELAY = 0;
@@ -279,18 +238,9 @@ namespace KeenReloaded2.Framework.GameEntities.Projectiles
                     _refireDelay = -1;
                     _spread = 0;
                     _blastRadius = 0;
-                    _shotSprites = new Image[]
-                    {
-                        Properties.Resources.keen6_bobba_fireball1,
-                        Properties.Resources.keen6_bobba_fireball2,
-                        Properties.Resources.keen6_bobba_fireball3,
-                        Properties.Resources.keen6_bobba_fireball4
-                    };
+                    _shotSprites = SpriteSheet.SpriteSheet.BobbaFireBallImages;
 
-                    _shotCompleteSprites = new Image[]
-                    {
-                         Properties.Resources.keen6_bobba_fireball1
-                    };
+                    _shotCompleteSprites = new Image[] { SpriteSheet.SpriteSheet.BobbaFireBallImages[0] };
                     break;
             }
 

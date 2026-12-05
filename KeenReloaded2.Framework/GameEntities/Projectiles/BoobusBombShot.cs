@@ -22,10 +22,7 @@ namespace KeenReloaded2.Framework.GameEntities.Projectiles
     {
         private Enums.Direction _direction;
 
-        private Image[] _collidedImages = new Image[]
-        {
-            Properties.Resources.keen_dreams_boobus_bomb1
-        };
+        private Image[] _collidedImages = new Image[] { SpriteSheet.SpriteSheet.BoobusBombShotFlashImages[0] };
         private bool _collided;
         private int _currentCollidedSprite = 0;
         private bool _reverse;
@@ -207,11 +204,11 @@ namespace KeenReloaded2.Framework.GameEntities.Projectiles
                     _explodeDelayTick++;
                     if (_explodeDelayTick % 2 == 0)
                     {
-                        _sprite = Properties.Resources.keen_dreams_boobus_bomb2;
+                        _sprite = SpriteSheet.SpriteSheet.BoobusBombShotFlashImages[1];
                     }
                     else
                     {
-                        _sprite = Properties.Resources.keen_dreams_boobus_bomb1;
+                        _sprite = SpriteSheet.SpriteSheet.BoobusBombShotFlashImages[0];
                     }
                 }
             }
@@ -632,10 +629,7 @@ namespace KeenReloaded2.Framework.GameEntities.Projectiles
             _shotCompleteSprites = new Image[]{
 
             };
-            _shotSprites = new Image[]
-            {
-                Properties.Resources.keen_dreams_boobus_bomb1
-            };
+            _shotSprites = new Image[] { SpriteSheet.SpriteSheet.BoobusBombShotFlashImages[0] };
             _sprite = _shotSprites[0];
         }
 

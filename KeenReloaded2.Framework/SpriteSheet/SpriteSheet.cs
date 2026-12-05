@@ -5644,6 +5644,857 @@ namespace KeenReloaded2.Framework.SpriteSheet
             }
         }
 
+        #region Keen Weapon Projectiles
+
+        #region BFG Projectile
+
+        private static Image[] _bFGProjectileShotImages;
+
+        public static Image[] BFGProjectileShotImages
+        {
+            get
+            {
+                if (_bFGProjectileShotImages == null)
+                {
+                    _bFGProjectileShotImages = new Image[]
+                    {
+                        Properties.Resources.BFG_shot1,
+                        Properties.Resources.BFG_shot2,
+                        Properties.Resources.BFG_shot3,
+                        Properties.Resources.BFG_shot4
+                    };
+                }
+                return _bFGProjectileShotImages;
+            }
+        }
+
+        #endregion
+
+        #region Biome Projectile
+
+        private static Image _biomeProjectileKeen4Cave;
+
+        public static Image BiomeProjectileKeen4Cave
+        {
+            get
+            {
+                if (_biomeProjectileKeen4Cave == null)
+                {
+                    _biomeProjectileKeen4Cave = Properties.Resources.keen4_cave_floor_middle;
+                }
+                return _biomeProjectileKeen4Cave;
+            }
+        }
+
+        private static Image _biomeProjectileKeen4Forest;
+
+        public static Image BiomeProjectileKeen4Forest
+        {
+            get
+            {
+                if (_biomeProjectileKeen4Forest == null)
+                {
+                    _biomeProjectileKeen4Forest = Properties.Resources.keen4_forest_floor_middle;
+                }
+                return _biomeProjectileKeen4Forest;
+            }
+        }
+
+        private static Image _biomeProjectileKeen4Mirage;
+
+        public static Image BiomeProjectileKeen4Mirage
+        {
+            get
+            {
+                if (_biomeProjectileKeen4Mirage == null)
+                {
+                    _biomeProjectileKeen4Mirage = Properties.Resources.keen4_mirage_floor_middle;
+                }
+                return _biomeProjectileKeen4Mirage;
+            }
+        }
+
+        private static Image _biomeProjectileKeen4Pyramid;
+
+        public static Image BiomeProjectileKeen4Pyramid
+        {
+            get
+            {
+                if (_biomeProjectileKeen4Pyramid == null)
+                {
+                    _biomeProjectileKeen4Pyramid = Properties.Resources.keen4_pyramid_floor_middle;
+                }
+                return _biomeProjectileKeen4Pyramid;
+            }
+        }
+
+        private static Image _biomeProjectileKeen5Black;
+
+        public static Image BiomeProjectileKeen5Black
+        {
+            get
+            {
+                if (_biomeProjectileKeen5Black == null)
+                {
+                    _biomeProjectileKeen5Black = Properties.Resources.keen5_floor_black_middle;
+                }
+                return _biomeProjectileKeen5Black;
+            }
+        }
+
+        private static Image _biomeProjectileKeen5Green;
+
+        public static Image BiomeProjectileKeen5Green
+        {
+            get
+            {
+                if (_biomeProjectileKeen5Green == null)
+                {
+                    _biomeProjectileKeen5Green = Properties.Resources.keen5_floor_green_middle;
+                }
+                return _biomeProjectileKeen5Green;
+            }
+        }
+
+        private static Image _biomeProjectileKeen5Red;
+
+        public static Image BiomeProjectileKeen5Red
+        {
+            get
+            {
+                if (_biomeProjectileKeen5Red == null)
+                {
+                    _biomeProjectileKeen5Red = Properties.Resources.keen5_floor_red_middle;
+                }
+                return _biomeProjectileKeen5Red;
+            }
+        }
+
+        private static Image _biomeProjectileKeen6Forest;
+
+        public static Image BiomeProjectileKeen6Forest
+        {
+            get
+            {
+                if (_biomeProjectileKeen6Forest == null)
+                {
+                    _biomeProjectileKeen6Forest = Properties.Resources.keen6_forest_floor_middle;
+                }
+                return _biomeProjectileKeen6Forest;
+            }
+        }
+
+        private static Image _biomeProjectileKeen6Industrial;
+
+        public static Image BiomeProjectileKeen6Industrial
+        {
+            get
+            {
+                if (_biomeProjectileKeen6Industrial == null)
+                {
+                    _biomeProjectileKeen6Industrial = Properties.Resources.keen6_industrial_floor_middle;
+                }
+                return _biomeProjectileKeen6Industrial;
+            }
+        }
+
+        private static Image _biomeProjectileKeen6Dome;
+
+        public static Image BiomeProjectileKeen6Dome
+        {
+            get
+            {
+                if (_biomeProjectileKeen6Dome == null)
+                {
+                    _biomeProjectileKeen6Dome = Properties.Resources.keen6_dome_floor_middle;
+                }
+                return _biomeProjectileKeen6Dome;
+            }
+        }
+
+        private static Image _biomeProjectileKeen6Final;
+
+        public static Image BiomeProjectileKeen6Final
+        {
+            get
+            {
+                if (_biomeProjectileKeen6Final == null)
+                {
+                    _biomeProjectileKeen6Final = Properties.Resources.keen6_eyeball_platform;
+                }
+                return _biomeProjectileKeen6Final;
+            }
+        }
+
+        #endregion
+
+        #region Keen RPG Shot
+
+        private static Image[] _keenRPGShotRightImages;
+
+        public static Image[] KeenRPGShotRightImages
+        {
+            get
+            {
+                if (_keenRPGShotRightImages == null)
+                {
+                    _keenRPGShotRightImages = new Image[]
+                    {
+                        Properties.Resources.neural_stunner_rpg1,
+                        Properties.Resources.neural_stunner_rpg2
+                    };
+                }
+                return _keenRPGShotRightImages;
+            }
+        }
+
+        private static Image[] _keenRPGShotLeftImages;
+
+        public static Image[] KeenRPGShotLeftImages
+        {
+            get
+            {
+                if (_keenRPGShotLeftImages == null)
+                {
+                    _keenRPGShotLeftImages = new Image[]
+                    {
+                        Properties.Resources.neural_stunner_rpg1_left,
+                        Properties.Resources.neural_stunner_rpg2_left
+                    };
+                }
+                return _keenRPGShotLeftImages;
+            }
+        }
+
+        private static Image[] _keenRPGShotUpImages;
+
+        public static Image[] KeenRPGShotUpImages
+        {
+            get
+            {
+                if (_keenRPGShotUpImages == null)
+                {
+                    _keenRPGShotUpImages = new Image[]
+                    {
+                        Properties.Resources.neural_stunner_rpg1_up,
+                        Properties.Resources.neural_stunner_rpg2_up
+                    };
+                }
+                return _keenRPGShotUpImages;
+            }
+        }
+
+        private static Image[] _keenRPGShotDownImages;
+
+        public static Image[] KeenRPGShotDownImages
+        {
+            get
+            {
+                if (_keenRPGShotDownImages == null)
+                {
+                    _keenRPGShotDownImages = new Image[]
+                    {
+                        Properties.Resources.neural_stunner_rpg1_down,
+                        Properties.Resources.neural_stunner_rpg2_down
+                    };
+                }
+                return _keenRPGShotDownImages;
+            }
+        }
+
+        #endregion
+
+        #region Keen Stun Shot
+
+        private static Image[] _keenStunShotImages;
+
+        public static Image[] KeenStunShotImages
+        {
+            get
+            {
+                if (_keenStunShotImages == null)
+                {
+                    _keenStunShotImages = new Image[]
+                    {
+                        Properties.Resources.keen_stun_shot1,
+                        Properties.Resources.keen_stun_shot2,
+                        Properties.Resources.keen_stun_shot3,
+                        Properties.Resources.keen_stun_shot4
+                    };
+                }
+                return _keenStunShotImages;
+            }
+        }
+
+        private static Image[] _keenStunShotHitImages;
+
+        public static Image[] KeenStunShotHitImages
+        {
+            get
+            {
+                if (_keenStunShotHitImages == null)
+                {
+                    _keenStunShotHitImages = new Image[]
+                    {
+                        Properties.Resources.keen_stun_shot_hit1,
+                        Properties.Resources.keen_stun_shot_hit2
+                    };
+                }
+                return _keenStunShotHitImages;
+            }
+        }
+
+        #endregion
+
+        #region Snake Gun Shot
+
+        private static Image[] _snakeGunShotHorizontalImages;
+
+        public static Image[] SnakeGunShotHorizontalImages
+        {
+            get
+            {
+                if (_snakeGunShotHorizontalImages == null)
+                {
+                    _snakeGunShotHorizontalImages = new Image[]
+                    {
+                        Properties.Resources.snake_gun_shot_horizontal1,
+                        Properties.Resources.snake_gun_shot_horizontal2,
+                        Properties.Resources.snake_gun_shot_horizontal3,
+                        Properties.Resources.snake_gun_shot_horizontal4
+                    };
+                }
+                return _snakeGunShotHorizontalImages;
+            }
+        }
+
+        private static Image[] _snakeGunShotVerticalImages;
+
+        public static Image[] SnakeGunShotVerticalImages
+        {
+            get
+            {
+                if (_snakeGunShotVerticalImages == null)
+                {
+                    _snakeGunShotVerticalImages = new Image[]
+                    {
+                        Properties.Resources.snake_gun_shot_vertical1,
+                        Properties.Resources.snake_gun_shot_vertical2,
+                        Properties.Resources.snake_gun_shot_vertical3,
+                        Properties.Resources.snake_gun_shot_vertical4
+                    };
+                }
+                return _snakeGunShotVerticalImages;
+            }
+        }
+
+        #endregion
+
+        #endregion
+
+        #region Keen 4 Projectiles
+
+        #region Berkeloid Fire
+
+        private static Image[] _berkeloidFireHitImages;
+
+        public static Image[] BerkeloidFireHitImages
+        {
+            get
+            {
+                if (_berkeloidFireHitImages == null)
+                {
+                    _berkeloidFireHitImages = new Image[]
+                    {
+                        Properties.Resources.keen4_berkeloid_fire_hit1,
+                        Properties.Resources.keen4_berkeloid_fire_hit2,
+                        Properties.Resources.keen4_berkeloid_fire_hit3
+                    };
+                }
+                return _berkeloidFireHitImages;
+            }
+        }
+
+        private static Image _berkeloidFireIdle;
+
+        public static Image BerkeloidFireIdle
+        {
+            get
+            {
+                if (_berkeloidFireIdle == null)
+                {
+                    _berkeloidFireIdle = Properties.Resources.keen4_berkeloid_fire;
+                }
+                return _berkeloidFireIdle;
+            }
+        }
+
+        #endregion
+
+        #region Dart
+
+        private static Image[] _dartMoveDownImages;
+
+        public static Image[] DartMoveDownImages
+        {
+            get
+            {
+                if (_dartMoveDownImages == null)
+                {
+                    _dartMoveDownImages = new Image[]
+                    {
+                        Properties.Resources.keen4_dart_down1,
+                        Properties.Resources.keen4_dart_down2
+                    };
+                }
+                return _dartMoveDownImages;
+            }
+        }
+
+        private static Image[] _dartMoveUpImages;
+
+        public static Image[] DartMoveUpImages
+        {
+            get
+            {
+                if (_dartMoveUpImages == null)
+                {
+                    _dartMoveUpImages = new Image[]
+                    {
+                        Properties.Resources.keen4_dart_up1,
+                        Properties.Resources.keen4_dart_up2
+                    };
+                }
+                return _dartMoveUpImages;
+            }
+        }
+
+        private static Image[] _dartMoveLeftImages;
+
+        public static Image[] DartMoveLeftImages
+        {
+            get
+            {
+                if (_dartMoveLeftImages == null)
+                {
+                    _dartMoveLeftImages = new Image[]
+                    {
+                        Properties.Resources.keen4_dart_left1,
+                        Properties.Resources.keen4_dart_left2
+                    };
+                }
+                return _dartMoveLeftImages;
+            }
+        }
+
+        private static Image[] _dartMoveRightImages;
+
+        public static Image[] DartMoveRightImages
+        {
+            get
+            {
+                if (_dartMoveRightImages == null)
+                {
+                    _dartMoveRightImages = new Image[]
+                    {
+                        Properties.Resources.keen4_dart_right1,
+                        Properties.Resources.keen4_dart_right2
+                    };
+                }
+                return _dartMoveRightImages;
+            }
+        }
+
+        #endregion
+
+        #region Fart Bubble
+
+        private static Image _fartBubbleIdle;
+
+        public static Image FartBubbleIdle
+        {
+            get
+            {
+                if (_fartBubbleIdle == null)
+                {
+                    _fartBubbleIdle = Properties.Resources.keen4_dopefish_fart_bubble;
+                }
+                return _fartBubbleIdle;
+            }
+        }
+
+        #endregion
+
+        #region Keen 4 Sprite Shot
+
+        private static Image[] _keen4SpriteShotImages;
+
+        public static Image[] Keen4SpriteShotImages
+        {
+            get
+            {
+                if (_keen4SpriteShotImages == null)
+                {
+                    _keen4SpriteShotImages = new Image[]
+                    {
+                        Properties.Resources.keen4_sprite_shot1,
+                        Properties.Resources.keen4_sprite_shot2,
+                        Properties.Resources.keen4_sprite_shot3,
+                        Properties.Resources.keen4_sprite_shot4
+                    };
+                }
+                return _keen4SpriteShotImages;
+            }
+        }
+
+        #endregion
+
+        #endregion
+
+        #region Keen 5 Projectiles
+
+        #region Fragment
+
+        private static Image _shelleyShardLeft;
+
+        public static Image ShelleyShardLeft
+        {
+            get
+            {
+                if (_shelleyShardLeft == null)
+                {
+                    _shelleyShardLeft = Properties.Resources.keen5_shelley_shard1;
+                }
+                return _shelleyShardLeft;
+            }
+        }
+
+        private static Image _shelleyShardRight;
+
+        public static Image ShelleyShardRight
+        {
+            get
+            {
+                if (_shelleyShardRight == null)
+                {
+                    _shelleyShardRight = Properties.Resources.keen5_shelley_shard2;
+                }
+                return _shelleyShardRight;
+            }
+        }
+
+        private static Image _shikadiMineFragment;
+
+        public static Image ShikadiMineFragment
+        {
+            get
+            {
+                if (_shikadiMineFragment == null)
+                {
+                    _shikadiMineFragment = Properties.Resources.keen5_shikadi_mine_fragment;
+                }
+                return _shikadiMineFragment;
+            }
+        }
+
+        #endregion
+
+        #region Laser Turret Shot
+
+        private static Image[] _keen5LaserTurretShotImages;
+
+        public static Image[] Keen5LaserTurretShotImages
+        {
+            get
+            {
+                if (_keen5LaserTurretShotImages == null)
+                {
+                    _keen5LaserTurretShotImages = new Image[]
+                    {
+                        Properties.Resources.keen5_turret_laser1,
+                        Properties.Resources.keen5_turret_laser2,
+                        Properties.Resources.keen5_turret_laser3,
+                        Properties.Resources.keen5_turret_laser4
+                    };
+                }
+                return _keen5LaserTurretShotImages;
+            }
+        }
+
+        private static Image[] _keen5LaserTurretShotHitImages;
+
+        public static Image[] Keen5LaserTurretShotHitImages
+        {
+            get
+            {
+                if (_keen5LaserTurretShotHitImages == null)
+                {
+                    _keen5LaserTurretShotHitImages = new Image[]
+                    {
+                        Properties.Resources.keen5_turret_laser_hit1,
+                        Properties.Resources.keen5_turret_laser_hit2
+                    };
+                }
+                return _keen5LaserTurretShotHitImages;
+            }
+        }
+
+        #endregion
+
+        #region Robo Red Shot
+
+        private static Image[] _roboRedShotImages;
+
+        public static Image[] RoboRedShotImages
+        {
+            get
+            {
+                if (_roboRedShotImages == null)
+                {
+                    _roboRedShotImages = new Image[]
+                    {
+                        Properties.Resources.keen5_robo_red_shot1,
+                        Properties.Resources.keen5_robo_red_shot2
+                    };
+                }
+                return _roboRedShotImages;
+            }
+        }
+
+        private static Image[] _roboRedShotHitImages;
+
+        public static Image[] RoboRedShotHitImages
+        {
+            get
+            {
+                if (_roboRedShotHitImages == null)
+                {
+                    _roboRedShotHitImages = new Image[]
+                    {
+                        Properties.Resources.keen5_robo_red_shot_hit1,
+                        Properties.Resources.keen5_robo_red_shot_hit2
+                    };
+                }
+                return _roboRedShotHitImages;
+            }
+        }
+
+        #endregion
+
+        #region Shelley Explosion
+
+        private static Image[] _shelleyExplosionImages;
+
+        public static Image[] ShelleyExplosionImages
+        {
+            get
+            {
+                if (_shelleyExplosionImages == null)
+                {
+                    _shelleyExplosionImages = new Image[]
+                    {
+                        Properties.Resources.keen5_shelley_explosion1,
+                        Properties.Resources.keen5_shelley_explosion2,
+                        Properties.Resources.keen5_shelley_explosion3,
+                        Properties.Resources.keen5_shelley_explosion4
+                    };
+                }
+                return _shelleyExplosionImages;
+            }
+        }
+
+        #endregion
+
+        #region Shikadi Shock
+
+        private static Image[] _shikadiShockImages;
+
+        public static Image[] ShikadiShockImages
+        {
+            get
+            {
+                if (_shikadiShockImages == null)
+                {
+                    _shikadiShockImages = new Image[]
+                    {
+                        Properties.Resources.keen5_standard_shikadi_electricity1
+                    };
+                }
+                return _shikadiShockImages;
+            }
+        }
+
+        private static Image[] _shikadiShockHitImages;
+
+        public static Image[] ShikadiShockHitImages
+        {
+            get
+            {
+                if (_shikadiShockHitImages == null)
+                {
+                    _shikadiShockHitImages = new Image[]
+                    {
+                        Properties.Resources.keen5_standard_shikadi_electricity2
+                    };
+                }
+                return _shikadiShockHitImages;
+            }
+        }
+
+        #endregion
+
+        #region Shockshund Shot
+
+        private static Image[] _shockshundShotImages;
+
+        public static Image[] ShockshundShotImages
+        {
+            get
+            {
+                if (_shockshundShotImages == null)
+                {
+                    _shockshundShotImages = new Image[]
+                    {
+                        Properties.Resources.keen5_shockshund_shot1,
+                        Properties.Resources.keen5_shockshund_shot2
+                    };
+                }
+                return _shockshundShotImages;
+            }
+        }
+
+        private static Image[] _shockshundShotHitImages;
+
+        public static Image[] ShockshundShotHitImages
+        {
+            get
+            {
+                if (_shockshundShotHitImages == null)
+                {
+                    _shockshundShotHitImages = new Image[]
+                    {
+                        Properties.Resources.keen5_shockshund_shot_hit1,
+                        Properties.Resources.keen5_shockshund_shot_hit2
+                    };
+                }
+                return _shockshundShotHitImages;
+            }
+        }
+
+        #endregion
+
+        #endregion
+
+        #region Keen 6 Projectiles
+
+        #region Babobba Fire Ball
+
+        private static Image[] _babobbaFireBallImages;
+
+        public static Image[] BabobbaFireBallImages
+        {
+            get
+            {
+                if (_babobbaFireBallImages == null)
+                {
+                    _babobbaFireBallImages = new Image[]
+                    {
+                        Properties.Resources.keen6_babobba_fire_ball1,
+                        Properties.Resources.keen6_babobba_fire_ball2
+                    };
+                }
+                return _babobbaFireBallImages;
+            }
+        }
+
+        #endregion
+
+        #region Bip Ship Debris
+
+        private static Image _bipShipDebrisIdle;
+
+        public static Image BipShipDebrisIdle
+        {
+            get
+            {
+                if (_bipShipDebrisIdle == null)
+                {
+                    _bipShipDebrisIdle = Properties.Resources.keen6_bip_ship_debris;
+                }
+                return _bipShipDebrisIdle;
+            }
+        }
+
+        #endregion
+
+        #region Bip Ship Shot
+
+        private static Image _bipShipShotIdle;
+
+        public static Image BipShipShotIdle
+        {
+            get
+            {
+                if (_bipShipShotIdle == null)
+                {
+                    _bipShipShotIdle = Properties.Resources.keen6_bip_ship_laser;
+                }
+                return _bipShipShotIdle;
+            }
+        }
+
+        #endregion
+
+        #endregion
+
+        #region Keen Dreams Projectiles
+
+        #region Boobus Bomb Explosion
+
+        private static Image[] _boobusBombExplosionImages;
+
+        public static Image[] BoobusBombExplosionImages
+        {
+            get
+            {
+                if (_boobusBombExplosionImages == null)
+                {
+                    _boobusBombExplosionImages = new Image[]
+                    {
+                        Properties.Resources.keen_dreams_boobus_bomb_explode1,
+                        Properties.Resources.keen_dreams_boobus_bomb_explode2
+                    };
+                }
+                return _boobusBombExplosionImages;
+            }
+        }
+
+        #endregion
+
+        #region Boobus Bomb Shot
+
+        private static Image[] _boobusBombShotFlashImages;
+
+        public static Image[] BoobusBombShotFlashImages
+        {
+            get
+            {
+                if (_boobusBombShotFlashImages == null)
+                {
+                    _boobusBombShotFlashImages = new Image[]
+                    {
+                        Properties.Resources.keen_dreams_boobus_bomb1,
+                        Properties.Resources.keen_dreams_boobus_bomb2
+                    };
+                }
+                return _boobusBombShotFlashImages;
+            }
+        }
+
+        #endregion
+
+        #endregion
+
         #endregion
 
         #region platforms

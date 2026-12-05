@@ -131,37 +131,37 @@ namespace KeenReloaded2.Framework.GameEntities.Projectiles
             switch (_biome)
             {
                 case Biomes.BIOME_KEEN4_CAVE:
-                    _sprite = Properties.Resources.keen4_cave_floor_middle;
+                    _sprite = SpriteSheet.SpriteSheet.BiomeProjectileKeen4Cave;
                     break;
                 case Biomes.BIOME_KEEN4_FOREST:
-                    _sprite = Properties.Resources.keen4_forest_floor_middle;
+                    _sprite = SpriteSheet.SpriteSheet.BiomeProjectileKeen4Forest;
                     break;
                 case Biomes.BIOME_KEEN4_MIRAGE:
-                    _sprite = Properties.Resources.keen4_mirage_floor_middle;
+                    _sprite = SpriteSheet.SpriteSheet.BiomeProjectileKeen4Mirage;
                     break;
                 case Biomes.BIOME_KEEN4_PYRAMID:
-                    _sprite = Properties.Resources.keen4_pyramid_floor_middle;
+                    _sprite = SpriteSheet.SpriteSheet.BiomeProjectileKeen4Pyramid;
                     break;
                 case Biomes.BIOME_KEEN5_BLACK:
-                    _sprite = Properties.Resources.keen5_floor_black_middle;
+                    _sprite = SpriteSheet.SpriteSheet.BiomeProjectileKeen5Black;
                     break;
                 case Biomes.BIOME_KEEN5_GREEN:
-                    _sprite = Properties.Resources.keen5_floor_green_middle;
+                    _sprite = SpriteSheet.SpriteSheet.BiomeProjectileKeen5Green;
                     break;
                 case Biomes.BIOME_KEEN5_RED:
-                    _sprite = Properties.Resources.keen5_floor_red_middle;
+                    _sprite = SpriteSheet.SpriteSheet.BiomeProjectileKeen5Red;
                     break;
                 case Biomes.BIOME_KEEN6_FOREST:
-                    _sprite = Properties.Resources.keen6_forest_floor_middle;
+                    _sprite = SpriteSheet.SpriteSheet.BiomeProjectileKeen6Forest;
                     break;
                 case Biomes.BIOME_KEEN6_INDUSTRIAL:
-                    _sprite = Properties.Resources.keen6_industrial_floor_middle;
+                    _sprite = SpriteSheet.SpriteSheet.BiomeProjectileKeen6Industrial;
                     break;
                 case Biomes.BIOME_KEEN6_DOME:
-                    _sprite = Properties.Resources.keen6_dome_floor_middle;
+                    _sprite = SpriteSheet.SpriteSheet.BiomeProjectileKeen6Dome;
                     break;
                 case Biomes.BIOME_KEEN6_FINAL:
-                    _sprite = Properties.Resources.keen6_eyeball_platform;
+                    _sprite = SpriteSheet.SpriteSheet.BiomeProjectileKeen6Final;
                     break;
             }
         }

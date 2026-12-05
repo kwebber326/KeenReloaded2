@@ -34,12 +34,12 @@ namespace KeenReloaded2.Framework.GameEntities.Projectiles
         {
             if (_fragmentType == FragmentType.KEEN5_SHELLEY)
             {
-                _sprite = _direction == Direction.LEFT ? Properties.Resources.keen5_shelley_shard1
-                    : Properties.Resources.keen5_shelley_shard2;
+                _sprite = _direction == Direction.LEFT ? SpriteSheet.SpriteSheet.ShelleyShardLeft
+                    : SpriteSheet.SpriteSheet.ShelleyShardRight;
             }
             else if (_fragmentType == FragmentType.KEEN5_SHIKADI_MINE)
             {
-                _sprite = Properties.Resources.keen5_shikadi_mine_fragment;
+                _sprite = SpriteSheet.SpriteSheet.ShikadiMineFragment;
             }
 
             if (!_explodeVertically)

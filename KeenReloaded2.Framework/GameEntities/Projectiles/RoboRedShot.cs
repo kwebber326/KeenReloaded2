@@ -23,18 +23,10 @@ namespace KeenReloaded2.Framework.GameEntities.Projectiles
         private const int HIT_SPRITE_CHANGE_DELAY = 1;
         private int _currentHitSpriteChangeDelayTick;
 
-        private Image[] _fireSprites = new Image[]
-        {
-            Properties.Resources.keen5_robo_red_shot1,
-            Properties.Resources.keen5_robo_red_shot2
-        };
+        private Image[] _fireSprites = SpriteSheet.SpriteSheet.RoboRedShotImages;
 
         private int _currentHitSprite;
-        private Image[] _hitSprites = new Image[]
-        {
-            Properties.Resources.keen5_robo_red_shot_hit1,
-            Properties.Resources.keen5_robo_red_shot_hit2
-        };
+        private Image[] _hitSprites = SpriteSheet.SpriteSheet.RoboRedShotHitImages;
 
         public RoboRedShot(SpaceHashGrid grid, Rectangle hitbox, Direction direction)
             : base(grid, hitbox)

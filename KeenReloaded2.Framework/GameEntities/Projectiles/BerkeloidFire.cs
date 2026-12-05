@@ -21,12 +21,7 @@ namespace KeenReloaded2.Framework.GameEntities.Projectiles
         private Enums.Direction _direction;
         private Image _sprite;
 
-        private Image[] _collidedImages = new Image[]
-        {
-            Properties.Resources.keen4_berkeloid_fire_hit1,
-            Properties.Resources.keen4_berkeloid_fire_hit2,
-            Properties.Resources.keen4_berkeloid_fire_hit3
-        };
+        private Image[] _collidedImages = SpriteSheet.SpriteSheet.BerkeloidFireHitImages;
         private bool _collided;
         private int _currentCollidedSprite = 0;
         private bool _reverse;
@@ -65,7 +60,7 @@ namespace KeenReloaded2.Framework.GameEntities.Projectiles
 
         private void Initialize()
         {
-            _sprite = Properties.Resources.keen4_berkeloid_fire;
+            _sprite = SpriteSheet.SpriteSheet.BerkeloidFireIdle;
 
             _velocity = INITIAL_MOVE_VELOCITY;
             _fallVelocity = INITIAL_FALL_VELOCITY;

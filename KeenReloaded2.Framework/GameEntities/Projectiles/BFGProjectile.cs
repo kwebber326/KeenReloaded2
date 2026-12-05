@@ -50,13 +50,7 @@ namespace KeenReloaded2.Framework.GameEntities.Projectiles
             base.InitializeSprites();
 
             _shotCompleteSprites = new Image[] { };
-            _shotSprites = new Image[]
-            {
-                Properties.Resources.BFG_shot1,
-                Properties.Resources.BFG_shot2,
-                Properties.Resources.BFG_shot3,
-                Properties.Resources.BFG_shot4,
-            };
+            _shotSprites = SpriteSheet.SpriteSheet.BFGProjectileShotImages;
             _sprite = _shotSprites[0];
         }
 

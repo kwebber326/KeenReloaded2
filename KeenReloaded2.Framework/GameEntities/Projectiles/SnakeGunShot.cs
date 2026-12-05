@@ -40,23 +40,11 @@ namespace KeenReloaded2.Framework.GameEntities.Projectiles
             {
                 case Enums.Direction.RIGHT:
                 case Enums.Direction.LEFT:
-                    _shotSprites = new Image[]
-                    {
-                        Properties.Resources.snake_gun_shot_horizontal1,
-                        Properties.Resources.snake_gun_shot_horizontal2,
-                        Properties.Resources.snake_gun_shot_horizontal3,
-                        Properties.Resources.snake_gun_shot_horizontal4,
-                    };
+                    _shotSprites = SpriteSheet.SpriteSheet.SnakeGunShotHorizontalImages;
                     break;
                 case Enums.Direction.UP:
                 case Enums.Direction.DOWN:
-                    _shotSprites = new Image[]
-                    {
-                        Properties.Resources.snake_gun_shot_vertical1,
-                        Properties.Resources.snake_gun_shot_vertical2,
-                        Properties.Resources.snake_gun_shot_vertical3,
-                        Properties.Resources.snake_gun_shot_vertical4,
-                    };
+                    _shotSprites = SpriteSheet.SpriteSheet.SnakeGunShotVerticalImages;
                     break;
             }
             _sprite = _shotSprites[0];

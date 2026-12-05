@@ -25,7 +25,7 @@ namespace KeenReloaded2.Framework.GameEntities.Projectiles
             : base(grid, hitbox)
         {
             _zIndex = zIndex;
-            _sprite = Properties.Resources.keen6_bip_ship_debris;
+            _sprite = SpriteSheet.SpriteSheet.BipShipDebrisIdle;
         }
 
         public override Rectangle HitBox

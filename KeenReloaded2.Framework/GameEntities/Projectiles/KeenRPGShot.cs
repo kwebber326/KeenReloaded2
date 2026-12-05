@@ -41,32 +41,16 @@ namespace KeenReloaded2.Framework.GameEntities.Projectiles
             switch (this.Direction)
             {
                 case Enums.Direction.RIGHT:
-                    _shotSprites = new Image[]
-                    {
-                        Properties.Resources.neural_stunner_rpg1,
-                        Properties.Resources.neural_stunner_rpg2
-                    };
+                    _shotSprites = SpriteSheet.SpriteSheet.KeenRPGShotRightImages;
                     break;
                 case Enums.Direction.LEFT:
-                    _shotSprites = new Image[]
-                    {
-                        Properties.Resources.neural_stunner_rpg1_left,
-                        Properties.Resources.neural_stunner_rpg2_left
-                    };
+                    _shotSprites = SpriteSheet.SpriteSheet.KeenRPGShotLeftImages;
                     break;
                 case Enums.Direction.UP:
-                    _shotSprites = new Image[]
-                    {
-                        Properties.Resources.neural_stunner_rpg1_up,
-                        Properties.Resources.neural_stunner_rpg2_up
-                    };
+                    _shotSprites = SpriteSheet.SpriteSheet.KeenRPGShotUpImages;
                     break;
                 case Enums.Direction.DOWN:
-                    _shotSprites = new Image[]
-                    {
-                        Properties.Resources.neural_stunner_rpg1_down,
-                        Properties.Resources.neural_stunner_rpg2_down
-                    };
+                    _shotSprites = SpriteSheet.SpriteSheet.KeenRPGShotDownImages;
                     break;
             }
         }

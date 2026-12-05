@@ -48,7 +48,7 @@ namespace KeenReloaded2.Framework.GameEntities.Projectiles
 
         private void Initialize()
         {
-            _sprite = Properties.Resources.keen6_babobba_fire_ball1;
+            _sprite = SpriteSheet.SpriteSheet.BabobbaFireBallImages[0];
 
             _currentHorizontalVelocity = _direction == Direction.LEFT ? INITIAL_MOVE_VELOCITY * -1 : INITIAL_MOVE_VELOCITY;
             _currentVerticalVelocity = 0;
@@ -203,17 +203,17 @@ namespace KeenReloaded2.Framework.GameEntities.Projectiles
                 case BabobbaFireBallState.STOPPED_STAGE_1:
                     if (_currentStopSprite == 0)
                     {
-                        _sprite = Properties.Resources.keen6_babobba_fire_ball1;
+                        _sprite = SpriteSheet.SpriteSheet.BabobbaFireBallImages[0];
                     }
                     else
                     {
-                        _sprite = Properties.Resources.keen6_babobba_fire_ball2;
+                        _sprite = SpriteSheet.SpriteSheet.BabobbaFireBallImages[1];
                     }
                     break;
                 case BabobbaFireBallState.STOPPED_STAGE_2:
                     if (_currentStopSprite == 0)
                     {
-                        _sprite = Properties.Resources.keen6_babobba_fire_ball2;
+                        _sprite = SpriteSheet.SpriteSheet.BabobbaFireBallImages[1];
                     }
                     else
                     {

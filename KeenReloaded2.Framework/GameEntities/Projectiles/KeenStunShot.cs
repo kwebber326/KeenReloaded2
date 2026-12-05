@@ -371,19 +371,9 @@ namespace KeenReloaded2.Framework.GameEntities.Projectiles
         protected virtual void InitializeSprites()
         {
 
-            _shotSprites = new Image[]
-            {
-                Properties.Resources.keen_stun_shot1,
-                Properties.Resources.keen_stun_shot2,
-                Properties.Resources.keen_stun_shot3,
-                Properties.Resources.keen_stun_shot4
-            };
+            _shotSprites = SpriteSheet.SpriteSheet.KeenStunShotImages;
 
-            _shotCompleteSprites = new Image[]
-            {
-                Properties.Resources.keen_stun_shot_hit1,
-                Properties.Resources.keen_stun_shot_hit2
-            };
+            _shotCompleteSprites = SpriteSheet.SpriteSheet.KeenStunShotHitImages;
 
             _sprite = _shotSprites[_currentShootSprite];
         }

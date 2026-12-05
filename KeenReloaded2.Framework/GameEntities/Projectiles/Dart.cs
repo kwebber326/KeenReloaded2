@@ -30,35 +30,19 @@ namespace KeenReloaded2.Framework.GameEntities.Projectiles
             switch (direction)
             {
                 case Enums.Direction.DOWN:
-                    _images = new Image[]
-                    {
-                        Properties.Resources.keen4_dart_down1,
-                        Properties.Resources.keen4_dart_down2
-                    };
+                    _images = SpriteSheet.SpriteSheet.DartMoveDownImages;
                     break;
 
                 case Enums.Direction.UP:
-                    _images = new Image[]
-                    {
-                        Properties.Resources.keen4_dart_up1,
-                        Properties.Resources.keen4_dart_up2
-                    };
+                    _images = SpriteSheet.SpriteSheet.DartMoveUpImages;
                     break;
 
                 case Enums.Direction.RIGHT:
-                    _images = new Image[]
-                    {
-                        Properties.Resources.keen4_dart_right1,
-                        Properties.Resources.keen4_dart_right2
-                    };
+                    _images = SpriteSheet.SpriteSheet.DartMoveRightImages;
                     break;
 
                 case Enums.Direction.LEFT:
-                    _images = new Image[]
-                    {
-                        Properties.Resources.keen4_dart_left1,
-                        Properties.Resources.keen4_dart_left2
-                    };
+                    _images = SpriteSheet.SpriteSheet.DartMoveLeftImages;
                     break;
             }
             if (_images != null && _images.Any())

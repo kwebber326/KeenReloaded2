@@ -16,11 +16,7 @@ namespace KeenReloaded2.Framework.GameEntities.Projectiles
     public class BoobusBombExplosion : CollisionObject, IUpdatable, IExplodable, ISprite, ICreateRemove
     {
         private int _currentSprite;
-        private Image[] _explosionImages = new Image[]
-        {
-            Properties.Resources.keen_dreams_boobus_bomb_explode1,
-            Properties.Resources.keen_dreams_boobus_bomb_explode2
-        };
+        private Image[] _explosionImages = SpriteSheet.SpriteSheet.BoobusBombExplosionImages;
 
         private const int EXPLOSION_LENGTH = 4;
         private int _explosionTick;

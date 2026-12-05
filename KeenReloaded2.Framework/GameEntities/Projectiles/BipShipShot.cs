@@ -29,7 +29,7 @@ namespace KeenReloaded2.Framework.GameEntities.Projectiles
 
         private void Initialize()
         {
-            _sprite = Properties.Resources.keen6_bip_ship_laser;
+            _sprite = SpriteSheet.SpriteSheet.BipShipShotIdle;
         }
 
         public override Rectangle HitBox

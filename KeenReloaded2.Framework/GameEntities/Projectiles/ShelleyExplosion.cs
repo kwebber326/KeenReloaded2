@@ -18,13 +18,7 @@ namespace KeenReloaded2.Framework.GameEntities.Projectiles
         private int _currentSprite;
         private const int SPRITE_CHANGE_DELAY = 2;
         private int _currentSpriteChangeDelayTick;
-        private Image[] _explosionSprites = new Image[]
-        {
-            Properties.Resources.keen5_shelley_explosion1,
-            Properties.Resources.keen5_shelley_explosion2,
-            Properties.Resources.keen5_shelley_explosion3,
-            Properties.Resources.keen5_shelley_explosion4
-        };
+        private Image[] _explosionSprites = SpriteSheet.SpriteSheet.ShelleyExplosionImages;
         public ShelleyExplosion(SpaceHashGrid grid, Rectangle hitbox)
             : base(grid, hitbox)
         {

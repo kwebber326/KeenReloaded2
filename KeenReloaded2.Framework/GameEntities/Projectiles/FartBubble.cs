@@ -34,7 +34,7 @@ namespace KeenReloaded2.Framework.GameEntities.Projectiles
 
         private void Initialize()
         {
-            _sprite = Properties.Resources.keen4_dopefish_fart_bubble;
+            _sprite = SpriteSheet.SpriteSheet.FartBubbleIdle;
             _direction = Direction.RIGHT;
         }
 

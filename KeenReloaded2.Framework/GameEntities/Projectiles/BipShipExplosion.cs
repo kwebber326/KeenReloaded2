@@ -24,11 +24,7 @@ namespace KeenReloaded2.Framework.GameEntities.Projectiles
         private Image _sprite;
         private Point _location;
 
-        Image[] _sprites = new Image[]
-        {
-            Properties.Resources.keen6_bip_ship_explosion1,
-            Properties.Resources.keen6_bip_ship_explosion2
-        };
+        Image[] _sprites = SpriteSheet.SpriteSheet.BipShipExplodeImages;
 
         public BipShipExplosion(Point location)
         {
