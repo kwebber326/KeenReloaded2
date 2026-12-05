@@ -44,31 +44,31 @@ namespace KeenReloaded2.Framework.GameEntities.Tiles.Platforms
             switch (_type)
             {
                 case PlatformType.KEEN4:
-                    _image = Properties.Resources.keen4_platform_stationary;
+                    _image = SpriteSheet.SpriteSheet.Keen4PlatformStationary;
                     _images = new Image[]
                     {
-                        Properties.Resources.keen4_platform_stationary
+                        SpriteSheet.SpriteSheet.Keen4PlatformStationary
                     };
                     break;
                 case PlatformType.KEEN5_PINK:
-                    _image = Properties.Resources.keen5_pink_platform;
+                    _image = SpriteSheet.SpriteSheet.Keen5PinkPlatform;
                     _images = new Image[]
                     {
-                        Properties.Resources.keen5_pink_platform
+                        SpriteSheet.SpriteSheet.Keen5PinkPlatform
                     };
                     break;
                 case PlatformType.KEEN5_ORANGE:
-                    _image = Properties.Resources.keen5_orange_platform;
+                    _image = SpriteSheet.SpriteSheet.Keen5OrangePlatform;
                     _images = new Image[]
                     {
-                        Properties.Resources.keen5_orange_platform
+                        SpriteSheet.SpriteSheet.Keen5OrangePlatform
                     };
                     break;
                 case PlatformType.KEEN6:
-                    _image = Properties.Resources.keen6_bip_platform;
+                    _image = SpriteSheet.SpriteSheet.Keen6BipPlatform;
                     _images = new Image[]
                     {
-                        Properties.Resources.keen6_bip_platform
+                        SpriteSheet.SpriteSheet.Keen6BipPlatform
                     };
                     break;
             }

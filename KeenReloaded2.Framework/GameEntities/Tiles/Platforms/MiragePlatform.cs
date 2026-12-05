@@ -39,10 +39,10 @@ namespace KeenReloaded2.Framework.GameEntities.Tiles.Platforms
                 this.HitBox = new Rectangle(this.HitBox.X + STANDING_OFFSET_X, this.HitBox.Y + STANDING_OFFSET_Y, this.HitBox.Width - (STANDING_OFFSET_X * 2), this.HitBox.Height - STANDING_OFFSET_Y);
 
             _spritesByState = new Dictionary<MiragePlatformState, Image>();
-            _spritesByState.Add(MiragePlatformState.PHASE1, Properties.Resources.keen4_mirage_platform1);
-            _spritesByState.Add(MiragePlatformState.PHASE2, Properties.Resources.keen4_mirage_platform2);
-            _spritesByState.Add(MiragePlatformState.PHASE3, Properties.Resources.keen4_mirage_platform3);
-            _spritesByState.Add(MiragePlatformState.PHASE4, Properties.Resources.keen4_mirage_platform4);
+            _spritesByState.Add(MiragePlatformState.PHASE1, SpriteSheet.SpriteSheet.Keen4MiragePlatformImages[0]);
+            _spritesByState.Add(MiragePlatformState.PHASE2, SpriteSheet.SpriteSheet.Keen4MiragePlatformImages[1]);
+            _spritesByState.Add(MiragePlatformState.PHASE3, SpriteSheet.SpriteSheet.Keen4MiragePlatformImages[2]);
+            _spritesByState.Add(MiragePlatformState.PHASE4, SpriteSheet.SpriteSheet.Keen4MiragePlatformImages[3]);
 
             SetImageByState();
             if (_state != MiragePlatformState.PHASE3)

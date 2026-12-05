@@ -15,7 +15,7 @@ namespace KeenReloaded2.Framework.GameEntities.Tiles.Floors
         public Keen6SingleBlock(Rectangle area, SpaceHashGrid grid, int zIndex)
             : base(area, grid, area, null, zIndex)
         {
-            _image = Properties.Resources.keen6_industrial_single_block;
+            _image = SpriteSheet.SpriteSheet.Keen6IndustrialSingleBlock;
 
             _image = CommonGameFunctions.DrawImage(_area, _image);
             _downwardCollisionOffset = 8;

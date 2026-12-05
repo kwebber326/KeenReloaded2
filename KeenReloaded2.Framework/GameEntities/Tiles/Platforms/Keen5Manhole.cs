@@ -41,17 +41,17 @@ namespace KeenReloaded2.Framework.GameEntities.Tiles.Platforms
             switch (_biome)
             {
                 case Biomes.BIOME_KEEN5_BLACK:
-                    _image = Properties.Resources.keen5_manhole_black;
-                    _backgroundImage = Properties.Resources.keen5_blue_cylinder_middle;
+                    _image = SpriteSheet.SpriteSheet.Keen5ManholeBlack;
+                    _backgroundImage = SpriteSheet.SpriteSheet.Keen5BlueCylinderMiddle;
                     break;
                 case Biomes.BIOME_KEEN5_GREEN:
-                    _image = Properties.Resources.keen5_manhole_green;
-                    _backgroundImage = Properties.Resources.keen5_green_cylinder_middle;
+                    _image = SpriteSheet.SpriteSheet.Keen5ManholeGreen;
+                    _backgroundImage = SpriteSheet.SpriteSheet.Keen5GreenCylinderMiddle;
                     break;
                 case Biomes.BIOME_KEEN5_RED:
                 default:
-                    _image = Properties.Resources.keen5_manhole_red;
-                    _backgroundImage = Properties.Resources.keen5_red_cylinder_middle;
+                    _image = SpriteSheet.SpriteSheet.Keen5ManholeRed;
+                    _backgroundImage = SpriteSheet.SpriteSheet.Keen5RedCylinderMiddle;
                     break;
             }
 

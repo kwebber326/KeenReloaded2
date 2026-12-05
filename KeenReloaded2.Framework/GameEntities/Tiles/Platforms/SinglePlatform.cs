@@ -49,24 +49,24 @@ namespace KeenReloaded2.Framework.GameEntities.Tiles
             {
                 case Biomes.BIOME_KEEN4_FOREST:
                 case Biomes.BIOME_KEEN4_PYRAMID:
-                    _image = Properties.Resources.keen4_forest_platform_single;
+                    _image = SpriteSheet.SpriteSheet.Keen4ForestPlatformSingle;
                     break;
                 case Biomes.BIOME_KEEN4_MIRAGE:
-                    _image = Properties.Resources.keen4_mirage_platform_single;
+                    _image = SpriteSheet.SpriteSheet.Keen4MiragePlatformSingle;
                     break;
                 case Biomes.BIOME_KEEN5_BLACK:
                 case Biomes.BIOME_KEEN5_GREEN:
-                    _image = Properties.Resources.keen5_single_platform_blue;
+                    _image = SpriteSheet.SpriteSheet.Keen5SinglePlatformBlue;
                     break;
                 case Biomes.BIOME_KEEN5_RED:
-                    _image = Properties.Resources.keen5_single_platform_red;
+                    _image = SpriteSheet.SpriteSheet.Keen5SinglePlatformRed;
                     break;
                 case Biomes.BIOME_KEEN6_DOME:
                 case Biomes.BIOME_KEEN6_FOREST:
-                    _image = Properties.Resources.keen6_dome_platform_single;
+                    _image = SpriteSheet.SpriteSheet.Keen6DomePlatformSingle;
                     break;
                 case Biomes.BIOME_KEEN6_INDUSTRIAL:
-                    _image = Properties.Resources.keen6_industrial_single_platform;
+                    _image = SpriteSheet.SpriteSheet.Keen6IndustrialSinglePlatform;
                     break;
             }
         }

@@ -34,7 +34,7 @@ namespace KeenReloaded2.Framework.GameEntities.Tiles.CustomTiles
             _imageFile = imageFile;
             _imageName = FileIOUtility.ExtractFileNameFromPath(imageFile);
             _zIndex = zIndex;
-            _sprite = Image.FromFile(imageFile);
+            _sprite = SpriteSheet.ImageCache.GetImage(imageFile);
             if (_collisionGrid != null && _collidingNodes != null)
             {
                 _collisionTiles = _hitBoxes.Select(r => 

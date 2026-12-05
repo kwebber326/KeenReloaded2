@@ -14,7 +14,7 @@ namespace KeenReloaded2.Framework.GameEntities.Tiles.Walls
         public Keen5AltWallRight(Rectangle area, SpaceHashGrid grid, int zIndex) 
             : base(area, grid, area, null, zIndex)
         {
-            _image = Properties.Resources.keen5_alternate_black_tile_right;
+            _image = SpriteSheet.SpriteSheet.Keen5AlternateBlackTileRight;
             _initialImageName = nameof(Properties.Resources.keen5_alternate_black_tile_right);
             this.HitBox = new Rectangle(_area.X, _area.Y, 36, _image.Height);
         }

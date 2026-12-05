@@ -16,7 +16,7 @@ namespace KeenReloaded2.Framework.GameEntities.Tiles.Walls
         public Keen5IronBeam(Rectangle area, SpaceHashGrid grid, int zIndex) 
             : base(area, grid, area, null, zIndex)
         {
-            _image = CommonGameFunctions.DrawImage(_area, Properties.Resources.keen5_iron_beam);
+            _image = CommonGameFunctions.DrawImage(_area, SpriteSheet.SpriteSheet.Keen5IronBeam);
             _initialImageName = nameof(Properties.Resources.keen5_iron_beam);
             this.HitBox = new Rectangle(_area.Location, _area.Size);
         }

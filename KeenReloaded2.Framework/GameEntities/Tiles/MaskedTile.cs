@@ -31,7 +31,7 @@ namespace KeenReloaded2.Framework.GameEntities.Tiles
             {
                 _area = area;
                 if (imageFile != null)
-                    _image = Image.FromFile(imageFile);
+                    _image = SpriteSheet.ImageCache.GetImage(imageFile);
 
                 this.HitBox = area;
                 _initialImageName = FileIOUtility.ExtractFileNameFromPath(imageFile);

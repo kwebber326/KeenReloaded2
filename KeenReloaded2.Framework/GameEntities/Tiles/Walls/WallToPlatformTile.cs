@@ -50,36 +50,36 @@ namespace KeenReloaded2.Framework.GameEntities.Tiles.Walls
                 case Biomes.BIOME_KEEN4_MIRAGE:
                 default:
                     _sprite = _direction == Direction.LEFT
-                        ? Properties.Resources.keen4_mirage_wall_to_platform_left
-                        : Properties.Resources.keen4_mirage_wall_to_platform_right;
+                        ? SpriteSheet.SpriteSheet.Keen4MirageWallToPlatformLeft
+                        : SpriteSheet.SpriteSheet.Keen4MirageWallToPlatformRight;
                     _initialImageName = _direction == Direction.LEFT
                         ? nameof(Properties.Resources.keen4_mirage_wall_to_platform_left)
                         : nameof(Properties.Resources.keen4_mirage_wall_to_platform_right);
                     break;
                 case Biomes.BIOME_KEEN5_RED:
                     _direction = Direction.LEFT;
-                    _sprite = Properties.Resources.keen5_red_wall_to_platform_left;
+                    _sprite = SpriteSheet.SpriteSheet.Keen5RedWallToPlatformLeft;
                     _initialImageName = nameof(Properties.Resources.keen5_red_wall_to_platform_left);
                     break;
                 case Biomes.BIOME_KEEN5_BLACK:
                     _direction = Direction.LEFT;
-                    _sprite = Properties.Resources.keen5_black_wall_to_platform_left;
+                    _sprite = SpriteSheet.SpriteSheet.Keen5BlackWallToPlatformLeft;
                     _initialImageName = nameof(Properties.Resources.keen5_black_wall_to_platform_left);
                     break;
                 case Biomes.BIOME_KEEN5_GREEN:
                     _direction = Direction.LEFT;
-                    _sprite = Properties.Resources.keen5_green_wall_to_platform_left;
+                    _sprite = SpriteSheet.SpriteSheet.Keen5GreenWallToPlatformLeft;
                     _initialImageName = nameof(Properties.Resources.keen5_green_wall_to_platform_left);
                     VERTICAL_OFFSET = 36;
                     break;
                 case Biomes.BIOME_KEEN6_DOME:
                     _direction = Direction.LEFT;
-                    _sprite = Properties.Resources.keen6_dome_wall_to_platform;
+                    _sprite = SpriteSheet.SpriteSheet.Keen6DomeWallToPlatform;
                     _initialImageName = nameof(Properties.Resources.keen6_dome_wall_to_platform);
                     break;
                 case Biomes.BIOME_KEEN6_INDUSTRIAL:
                     _direction = Direction.LEFT;
-                    _sprite = Properties.Resources.keen6_industrial_wall_to_platform_tile;
+                    _sprite = SpriteSheet.SpriteSheet.Keen6IndustrialWallToPlatformTile;
                     _initialImageName = nameof(Properties.Resources.keen6_industrial_wall_to_platform_tile);
                     break;
             }

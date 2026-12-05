@@ -210,6 +210,2284 @@ namespace KeenReloaded2.Framework.SpriteSheet
 
         #endregion
 
+        #region floors
+
+        #region keen4
+
+        private static Image _keen4CaveFloorMiddle;
+
+        public static Image Keen4CaveFloorMiddle
+        {
+            get
+            {
+                if (_keen4CaveFloorMiddle == null)
+                {
+                    _keen4CaveFloorMiddle = Properties.Resources.keen4_cave_floor_middle;
+                }
+                return _keen4CaveFloorMiddle;
+            }
+        }
+
+        private static Image _keen4CaveFloorEdgeRight;
+
+        public static Image Keen4CaveFloorEdgeRight
+        {
+            get
+            {
+                if (_keen4CaveFloorEdgeRight == null)
+                {
+                    _keen4CaveFloorEdgeRight = Properties.Resources.keen4_cave_floor_edge_right;
+                }
+                return _keen4CaveFloorEdgeRight;
+            }
+        }
+
+        private static Image _keen4CaveAirFloorEdgeLeft;
+
+        public static Image Keen4CaveAirFloorEdgeLeft
+        {
+            get
+            {
+                if (_keen4CaveAirFloorEdgeLeft == null)
+                {
+                    _keen4CaveAirFloorEdgeLeft = Properties.Resources.keen4_cave_air_floor_edge_left;
+                }
+                return _keen4CaveAirFloorEdgeLeft;
+            }
+        }
+
+        private static Image _keen4CaveAirFloorEdgeRight;
+
+        public static Image Keen4CaveAirFloorEdgeRight
+        {
+            get
+            {
+                if (_keen4CaveAirFloorEdgeRight == null)
+                {
+                    _keen4CaveAirFloorEdgeRight = Properties.Resources.keen4_cave_air_floor_edge_right;
+                }
+                return _keen4CaveAirFloorEdgeRight;
+            }
+        }
+
+        private static Image _keen4ForestFloorMiddle;
+
+        public static Image Keen4ForestFloorMiddle
+        {
+            get
+            {
+                if (_keen4ForestFloorMiddle == null)
+                {
+                    _keen4ForestFloorMiddle = Properties.Resources.keen4_forest_floor_middle;
+                }
+                return _keen4ForestFloorMiddle;
+            }
+        }
+
+        private static Image _keen4ForestFloorEdgeLeft;
+
+        public static Image Keen4ForestFloorEdgeLeft
+        {
+            get
+            {
+                if (_keen4ForestFloorEdgeLeft == null)
+                {
+                    _keen4ForestFloorEdgeLeft = Properties.Resources.keen4_forest_floor_edge_left;
+                }
+                return _keen4ForestFloorEdgeLeft;
+            }
+        }
+
+        private static Image _keen4ForestFloorEdgeRight;
+
+        public static Image Keen4ForestFloorEdgeRight
+        {
+            get
+            {
+                if (_keen4ForestFloorEdgeRight == null)
+                {
+                    _keen4ForestFloorEdgeRight = Properties.Resources.keen4_forest_floor_edge_right;
+                }
+                return _keen4ForestFloorEdgeRight;
+            }
+        }
+
+        private static Image _keen4PyramidFloorMiddle;
+
+        public static Image Keen4PyramidFloorMiddle
+        {
+            get
+            {
+                if (_keen4PyramidFloorMiddle == null)
+                {
+                    _keen4PyramidFloorMiddle = Properties.Resources.keen4_pyramid_floor_middle;
+                }
+                return _keen4PyramidFloorMiddle;
+            }
+        }
+
+        private static Image _keen4PyramidFloorEdgeLeft;
+
+        public static Image Keen4PyramidFloorEdgeLeft
+        {
+            get
+            {
+                if (_keen4PyramidFloorEdgeLeft == null)
+                {
+                    _keen4PyramidFloorEdgeLeft = Properties.Resources.keen4_pyramid_floor_edge_left;
+                }
+                return _keen4PyramidFloorEdgeLeft;
+            }
+        }
+
+        private static Image _keen4PyramidFloorEdgeRight;
+
+        public static Image Keen4PyramidFloorEdgeRight
+        {
+            get
+            {
+                if (_keen4PyramidFloorEdgeRight == null)
+                {
+                    _keen4PyramidFloorEdgeRight = Properties.Resources.keen4_pyramid_floor_edge_right;
+                }
+                return _keen4PyramidFloorEdgeRight;
+            }
+        }
+
+        private static Image _keen4MirageFloorMiddle;
+
+        public static Image Keen4MirageFloorMiddle
+        {
+            get
+            {
+                if (_keen4MirageFloorMiddle == null)
+                {
+                    _keen4MirageFloorMiddle = Properties.Resources.keen4_mirage_floor_middle;
+                }
+                return _keen4MirageFloorMiddle;
+            }
+        }
+
+        private static Image _keen4MirageFloorEdgeLeft;
+
+        public static Image Keen4MirageFloorEdgeLeft
+        {
+            get
+            {
+                if (_keen4MirageFloorEdgeLeft == null)
+                {
+                    _keen4MirageFloorEdgeLeft = Properties.Resources.keen4_mirage_floor_edge_left;
+                }
+                return _keen4MirageFloorEdgeLeft;
+            }
+        }
+
+        private static Image _keen4MirageFloorEdgeRight;
+
+        public static Image Keen4MirageFloorEdgeRight
+        {
+            get
+            {
+                if (_keen4MirageFloorEdgeRight == null)
+                {
+                    _keen4MirageFloorEdgeRight = Properties.Resources.keen4_mirage_floor_edge_right;
+                }
+                return _keen4MirageFloorEdgeRight;
+            }
+        }
+
+        private static Image _keen4MirageFloorToPlatformLeft;
+
+        public static Image Keen4MirageFloorToPlatformLeft
+        {
+            get
+            {
+                if (_keen4MirageFloorToPlatformLeft == null)
+                {
+                    _keen4MirageFloorToPlatformLeft = Properties.Resources.keen4_mirage_floor_to_platform_left;
+                }
+                return _keen4MirageFloorToPlatformLeft;
+            }
+        }
+
+        #endregion
+
+        #region keen5
+
+        private static Image _keen5BlackFloorMiddle;
+
+        public static Image Keen5BlackFloorMiddle
+        {
+            get
+            {
+                if (_keen5BlackFloorMiddle == null)
+                {
+                    _keen5BlackFloorMiddle = Properties.Resources.keen5_floor_black_middle;
+                }
+                return _keen5BlackFloorMiddle;
+            }
+        }
+
+        private static Image _keen5BlackFloorEdgeLeft;
+
+        public static Image Keen5BlackFloorEdgeLeft
+        {
+            get
+            {
+                if (_keen5BlackFloorEdgeLeft == null)
+                {
+                    _keen5BlackFloorEdgeLeft = Properties.Resources.keen5_floor_black_floor_edge_left;
+                }
+                return _keen5BlackFloorEdgeLeft;
+            }
+        }
+
+        private static Image _keen5BlackFloorEdgeRight;
+
+        public static Image Keen5BlackFloorEdgeRight
+        {
+            get
+            {
+                if (_keen5BlackFloorEdgeRight == null)
+                {
+                    _keen5BlackFloorEdgeRight = Properties.Resources.keen5_floor_black_floor_edge_right;
+                }
+                return _keen5BlackFloorEdgeRight;
+            }
+        }
+
+        private static Image _keen5BlackFloorToPlatformLeft;
+
+        public static Image Keen5BlackFloorToPlatformLeft
+        {
+            get
+            {
+                if (_keen5BlackFloorToPlatformLeft == null)
+                {
+                    _keen5BlackFloorToPlatformLeft = Properties.Resources.keen5_black_floor_to_platform_left;
+                }
+                return _keen5BlackFloorToPlatformLeft;
+            }
+        }
+
+        private static Image _keen5GreenFloorMiddle;
+
+        public static Image Keen5GreenFloorMiddle
+        {
+            get
+            {
+                if (_keen5GreenFloorMiddle == null)
+                {
+                    _keen5GreenFloorMiddle = Properties.Resources.keen5_floor_green_middle;
+                }
+                return _keen5GreenFloorMiddle;
+            }
+        }
+
+        private static Image _keen5GreenFloorEdgeLeft;
+
+        public static Image Keen5GreenFloorEdgeLeft
+        {
+            get
+            {
+                if (_keen5GreenFloorEdgeLeft == null)
+                {
+                    _keen5GreenFloorEdgeLeft = Properties.Resources.keen5_floor_green_edge_left;
+                }
+                return _keen5GreenFloorEdgeLeft;
+            }
+        }
+
+        private static Image _keen5GreenFloorEdgeRight;
+
+        public static Image Keen5GreenFloorEdgeRight
+        {
+            get
+            {
+                if (_keen5GreenFloorEdgeRight == null)
+                {
+                    _keen5GreenFloorEdgeRight = Properties.Resources.keen5_floor_green_edge_right;
+                }
+                return _keen5GreenFloorEdgeRight;
+            }
+        }
+
+        private static Image _keen5RedFloorMiddle;
+
+        public static Image Keen5RedFloorMiddle
+        {
+            get
+            {
+                if (_keen5RedFloorMiddle == null)
+                {
+                    _keen5RedFloorMiddle = Properties.Resources.keen5_floor_red_middle;
+                }
+                return _keen5RedFloorMiddle;
+            }
+        }
+
+        private static Image _keen5RedFloorEdgeLeft;
+
+        public static Image Keen5RedFloorEdgeLeft
+        {
+            get
+            {
+                if (_keen5RedFloorEdgeLeft == null)
+                {
+                    _keen5RedFloorEdgeLeft = Properties.Resources.keen5_floor_red_edge_left;
+                }
+                return _keen5RedFloorEdgeLeft;
+            }
+        }
+
+        private static Image _keen5RedFloorEdgeRight;
+
+        public static Image Keen5RedFloorEdgeRight
+        {
+            get
+            {
+                if (_keen5RedFloorEdgeRight == null)
+                {
+                    _keen5RedFloorEdgeRight = Properties.Resources.keen5_floor_red_edge_right;
+                }
+                return _keen5RedFloorEdgeRight;
+            }
+        }
+
+        private static Image _keen5RedFloorToPlatformLeft;
+
+        public static Image Keen5RedFloorToPlatformLeft
+        {
+            get
+            {
+                if (_keen5RedFloorToPlatformLeft == null)
+                {
+                    _keen5RedFloorToPlatformLeft = Properties.Resources.keen5_red_floor_to_platform_left;
+                }
+                return _keen5RedFloorToPlatformLeft;
+            }
+        }
+
+        #endregion
+
+        #region keen6
+
+        private static Image _keen6DomeFloorMiddle;
+
+        public static Image Keen6DomeFloorMiddle
+        {
+            get
+            {
+                if (_keen6DomeFloorMiddle == null)
+                {
+                    _keen6DomeFloorMiddle = Properties.Resources.keen6_dome_floor_middle;
+                }
+                return _keen6DomeFloorMiddle;
+            }
+        }
+
+        private static Image _keen6DomeFloorEdgeLeft;
+
+        public static Image Keen6DomeFloorEdgeLeft
+        {
+            get
+            {
+                if (_keen6DomeFloorEdgeLeft == null)
+                {
+                    _keen6DomeFloorEdgeLeft = Properties.Resources.keen6_dome_floor_edge_left;
+                }
+                return _keen6DomeFloorEdgeLeft;
+            }
+        }
+
+        private static Image _keen6DomeFloorEdgeRight;
+
+        public static Image Keen6DomeFloorEdgeRight
+        {
+            get
+            {
+                if (_keen6DomeFloorEdgeRight == null)
+                {
+                    _keen6DomeFloorEdgeRight = Properties.Resources.keen6_dome_floor_edge_right;
+                }
+                return _keen6DomeFloorEdgeRight;
+            }
+        }
+
+        private static Image _keen6ForestFloorMiddle;
+
+        public static Image Keen6ForestFloorMiddle
+        {
+            get
+            {
+                if (_keen6ForestFloorMiddle == null)
+                {
+                    _keen6ForestFloorMiddle = Properties.Resources.keen6_forest_floor_middle;
+                }
+                return _keen6ForestFloorMiddle;
+            }
+        }
+
+        private static Image _keen6ForestFloorEdgeLeft;
+
+        public static Image Keen6ForestFloorEdgeLeft
+        {
+            get
+            {
+                if (_keen6ForestFloorEdgeLeft == null)
+                {
+                    _keen6ForestFloorEdgeLeft = Properties.Resources.keen6_forest_floor_edge_left;
+                }
+                return _keen6ForestFloorEdgeLeft;
+            }
+        }
+
+        private static Image _keen6ForestFloorEdgeRight;
+
+        public static Image Keen6ForestFloorEdgeRight
+        {
+            get
+            {
+                if (_keen6ForestFloorEdgeRight == null)
+                {
+                    _keen6ForestFloorEdgeRight = Properties.Resources.keen6_forest_floor_edge_right;
+                }
+                return _keen6ForestFloorEdgeRight;
+            }
+        }
+
+        private static Image _keen6IndustrialFloorMiddle;
+
+        public static Image Keen6IndustrialFloorMiddle
+        {
+            get
+            {
+                if (_keen6IndustrialFloorMiddle == null)
+                {
+                    _keen6IndustrialFloorMiddle = Properties.Resources.keen6_industrial_floor_middle;
+                }
+                return _keen6IndustrialFloorMiddle;
+            }
+        }
+
+        private static Image _keen6IndustrialFloorEdgeLeft;
+
+        public static Image Keen6IndustrialFloorEdgeLeft
+        {
+            get
+            {
+                if (_keen6IndustrialFloorEdgeLeft == null)
+                {
+                    _keen6IndustrialFloorEdgeLeft = Properties.Resources.keen6_industrial_floor_edge_left;
+                }
+                return _keen6IndustrialFloorEdgeLeft;
+            }
+        }
+
+        private static Image _keen6IndustrialFloorEdgeRight;
+
+        public static Image Keen6IndustrialFloorEdgeRight
+        {
+            get
+            {
+                if (_keen6IndustrialFloorEdgeRight == null)
+                {
+                    _keen6IndustrialFloorEdgeRight = Properties.Resources.keen6_industrial_floor_edge_right;
+                }
+                return _keen6IndustrialFloorEdgeRight;
+            }
+        }
+
+        private static Image _keen6IndustrialSingleBlock;
+
+        public static Image Keen6IndustrialSingleBlock
+        {
+            get
+            {
+                if (_keen6IndustrialSingleBlock == null)
+                {
+                    _keen6IndustrialSingleBlock = Properties.Resources.keen6_industrial_single_block;
+                }
+                return _keen6IndustrialSingleBlock;
+            }
+        }
+
+        #endregion
+
+        #endregion
+
+        #region platforms
+
+        #region common
+
+        private static Image[] _flippingPlatformImages;
+
+        public static Image[] FlippingPlatformImages
+        {
+            get
+            {
+                if (_flippingPlatformImages == null)
+                {
+                    _flippingPlatformImages = new Image[]
+                    {
+                        Properties.Resources.flipping_platform_still,
+                        Properties.Resources.flipping_platform_flip_45,
+                        Properties.Resources.flipping_platform_flip_90,
+                        Properties.Resources.flipping_platform_flip_135
+                    };
+                }
+                return _flippingPlatformImages;
+            }
+        }
+
+        #endregion
+
+        #region keen4
+
+        private static Image _keen4CavePlatformLeftEdge;
+
+        public static Image Keen4CavePlatformLeftEdge
+        {
+            get
+            {
+                if (_keen4CavePlatformLeftEdge == null)
+                {
+                    _keen4CavePlatformLeftEdge = Properties.Resources.keen4_cave_platform_left_edge;
+                }
+                return _keen4CavePlatformLeftEdge;
+            }
+        }
+
+        private static Image _keen4CavePlatformMiddle;
+
+        public static Image Keen4CavePlatformMiddle
+        {
+            get
+            {
+                if (_keen4CavePlatformMiddle == null)
+                {
+                    _keen4CavePlatformMiddle = Properties.Resources.keen4_cave_platform_middle;
+                }
+                return _keen4CavePlatformMiddle;
+            }
+        }
+
+        private static Image _keen4CavePlatformRightEdge;
+
+        public static Image Keen4CavePlatformRightEdge
+        {
+            get
+            {
+                if (_keen4CavePlatformRightEdge == null)
+                {
+                    _keen4CavePlatformRightEdge = Properties.Resources.keen4_cave_platform_right_edge;
+                }
+                return _keen4CavePlatformRightEdge;
+            }
+        }
+
+        private static Image _keen4ForestPlatformLeftEdge;
+
+        public static Image Keen4ForestPlatformLeftEdge
+        {
+            get
+            {
+                if (_keen4ForestPlatformLeftEdge == null)
+                {
+                    _keen4ForestPlatformLeftEdge = Properties.Resources.keen4_forest_platform_left_edge;
+                }
+                return _keen4ForestPlatformLeftEdge;
+            }
+        }
+
+        private static Image _keen4ForestPlatformMiddle;
+
+        public static Image Keen4ForestPlatformMiddle
+        {
+            get
+            {
+                if (_keen4ForestPlatformMiddle == null)
+                {
+                    _keen4ForestPlatformMiddle = Properties.Resources.keen4_forest_platform_middle;
+                }
+                return _keen4ForestPlatformMiddle;
+            }
+        }
+
+        private static Image _keen4ForestPlatformRightEdge;
+
+        public static Image Keen4ForestPlatformRightEdge
+        {
+            get
+            {
+                if (_keen4ForestPlatformRightEdge == null)
+                {
+                    _keen4ForestPlatformRightEdge = Properties.Resources.keen4_forest_platform_right_edge;
+                }
+                return _keen4ForestPlatformRightEdge;
+            }
+        }
+
+        private static Image _keen4ForestPlatformSingle;
+
+        public static Image Keen4ForestPlatformSingle
+        {
+            get
+            {
+                if (_keen4ForestPlatformSingle == null)
+                {
+                    _keen4ForestPlatformSingle = Properties.Resources.keen4_forest_platform_single;
+                }
+                return _keen4ForestPlatformSingle;
+            }
+        }
+
+        private static Image[] _keen4MiragePlatformImages;
+
+        public static Image[] Keen4MiragePlatformImages
+        {
+            get
+            {
+                if (_keen4MiragePlatformImages == null)
+                {
+                    _keen4MiragePlatformImages = new Image[]
+                    {
+                        Properties.Resources.keen4_mirage_platform1,
+                        Properties.Resources.keen4_mirage_platform2,
+                        Properties.Resources.keen4_mirage_platform3,
+                        Properties.Resources.keen4_mirage_platform4
+                    };
+                }
+                return _keen4MiragePlatformImages;
+            }
+        }
+
+        private static Image _keen4MiragePlatformLeftEdge;
+
+        public static Image Keen4MiragePlatformLeftEdge
+        {
+            get
+            {
+                if (_keen4MiragePlatformLeftEdge == null)
+                {
+                    _keen4MiragePlatformLeftEdge = Properties.Resources.keen4_mirage_platform_left_edge;
+                }
+                return _keen4MiragePlatformLeftEdge;
+            }
+        }
+
+        private static Image _keen4MiragePlatformMiddle;
+
+        public static Image Keen4MiragePlatformMiddle
+        {
+            get
+            {
+                if (_keen4MiragePlatformMiddle == null)
+                {
+                    _keen4MiragePlatformMiddle = Properties.Resources.keen4_mirage_platform_middle;
+                }
+                return _keen4MiragePlatformMiddle;
+            }
+        }
+
+        private static Image _keen4MiragePlatformRightEdge;
+
+        public static Image Keen4MiragePlatformRightEdge
+        {
+            get
+            {
+                if (_keen4MiragePlatformRightEdge == null)
+                {
+                    _keen4MiragePlatformRightEdge = Properties.Resources.keen4_mirage_platform_right_edge;
+                }
+                return _keen4MiragePlatformRightEdge;
+            }
+        }
+
+        private static Image _keen4MiragePlatformSingle;
+
+        public static Image Keen4MiragePlatformSingle
+        {
+            get
+            {
+                if (_keen4MiragePlatformSingle == null)
+                {
+                    _keen4MiragePlatformSingle = Properties.Resources.keen4_mirage_platform_single;
+                }
+                return _keen4MiragePlatformSingle;
+            }
+        }
+
+        private static Image _keen4PlatformStationary;
+
+        public static Image Keen4PlatformStationary
+        {
+            get
+            {
+                if (_keen4PlatformStationary == null)
+                {
+                    _keen4PlatformStationary = Properties.Resources.keen4_platform_stationary;
+                }
+                return _keen4PlatformStationary;
+            }
+        }
+
+        private static Image _keen4RemovablePlatform;
+
+        public static Image Keen4RemovablePlatform
+        {
+            get
+            {
+                if (_keen4RemovablePlatform == null)
+                {
+                    _keen4RemovablePlatform = Properties.Resources.keen4_removable_platform;
+                }
+                return _keen4RemovablePlatform;
+            }
+        }
+
+        private static Image _keen4RemovablePlatformInactive;
+
+        public static Image Keen4RemovablePlatformInactive
+        {
+            get
+            {
+                if (_keen4RemovablePlatformInactive == null)
+                {
+                    _keen4RemovablePlatformInactive = Properties.Resources.keen4_removable_platform_inactive;
+                }
+                return _keen4RemovablePlatformInactive;
+            }
+        }
+
+        private static Image _keen4RemovablePlatformLeftEdge;
+
+        public static Image Keen4RemovablePlatformLeftEdge
+        {
+            get
+            {
+                if (_keen4RemovablePlatformLeftEdge == null)
+                {
+                    _keen4RemovablePlatformLeftEdge = Properties.Resources.keen4_removable_platform_left_edge;
+                }
+                return _keen4RemovablePlatformLeftEdge;
+            }
+        }
+
+        private static Image _keen4RemovablePlatformLeftEdgeFilled;
+
+        public static Image Keen4RemovablePlatformLeftEdgeFilled
+        {
+            get
+            {
+                if (_keen4RemovablePlatformLeftEdgeFilled == null)
+                {
+                    _keen4RemovablePlatformLeftEdgeFilled = Properties.Resources.keen4_removable_platform_left_edge_filled;
+                }
+                return _keen4RemovablePlatformLeftEdgeFilled;
+            }
+        }
+
+        private static Image _keen4RemovablePlatformLeftEdgeFilledPyramid;
+
+        public static Image Keen4RemovablePlatformLeftEdgeFilledPyramid
+        {
+            get
+            {
+                if (_keen4RemovablePlatformLeftEdgeFilledPyramid == null)
+                {
+                    _keen4RemovablePlatformLeftEdgeFilledPyramid = Properties.Resources.keen4_removable_platform_left_edge_filled_pyramid;
+                }
+                return _keen4RemovablePlatformLeftEdgeFilledPyramid;
+            }
+        }
+
+        private static Image _keen4RemovablePlatformLeftEdgePyramid;
+
+        public static Image Keen4RemovablePlatformLeftEdgePyramid
+        {
+            get
+            {
+                if (_keen4RemovablePlatformLeftEdgePyramid == null)
+                {
+                    _keen4RemovablePlatformLeftEdgePyramid = Properties.Resources.keen4_removable_platform_left_edge_pyramid;
+                }
+                return _keen4RemovablePlatformLeftEdgePyramid;
+            }
+        }
+
+        private static Image _keen4RemovablePlatformRightEdge;
+
+        public static Image Keen4RemovablePlatformRightEdge
+        {
+            get
+            {
+                if (_keen4RemovablePlatformRightEdge == null)
+                {
+                    _keen4RemovablePlatformRightEdge = Properties.Resources.keen4_removable_platform_right_edge;
+                }
+                return _keen4RemovablePlatformRightEdge;
+            }
+        }
+
+        private static Image _keen4RemovablePlatformRightEdgeFilled;
+
+        public static Image Keen4RemovablePlatformRightEdgeFilled
+        {
+            get
+            {
+                if (_keen4RemovablePlatformRightEdgeFilled == null)
+                {
+                    _keen4RemovablePlatformRightEdgeFilled = Properties.Resources.keen4_removable_platform_right_edge_filled;
+                }
+                return _keen4RemovablePlatformRightEdgeFilled;
+            }
+        }
+
+        private static Image _keen4RemovablePlatformRightEdgeFilledPyramid;
+
+        public static Image Keen4RemovablePlatformRightEdgeFilledPyramid
+        {
+            get
+            {
+                if (_keen4RemovablePlatformRightEdgeFilledPyramid == null)
+                {
+                    _keen4RemovablePlatformRightEdgeFilledPyramid = Properties.Resources.keen4_removable_platform_right_edge_filled_pyramid;
+                }
+                return _keen4RemovablePlatformRightEdgeFilledPyramid;
+            }
+        }
+
+        private static Image _keen4RemovablePlatformRightEdgePyramid;
+
+        public static Image Keen4RemovablePlatformRightEdgePyramid
+        {
+            get
+            {
+                if (_keen4RemovablePlatformRightEdgePyramid == null)
+                {
+                    _keen4RemovablePlatformRightEdgePyramid = Properties.Resources.keen4_removable_platform_right_edge_pyramid;
+                }
+                return _keen4RemovablePlatformRightEdgePyramid;
+            }
+        }
+
+        #endregion
+
+        #region keen5
+
+        private static Image _keen5BlueCylinderMiddle;
+
+        public static Image Keen5BlueCylinderMiddle
+        {
+            get
+            {
+                if (_keen5BlueCylinderMiddle == null)
+                {
+                    _keen5BlueCylinderMiddle = Properties.Resources.keen5_blue_cylinder_middle;
+                }
+                return _keen5BlueCylinderMiddle;
+            }
+        }
+
+        private static Image _keen5GreenCylinderMiddle;
+
+        public static Image Keen5GreenCylinderMiddle
+        {
+            get
+            {
+                if (_keen5GreenCylinderMiddle == null)
+                {
+                    _keen5GreenCylinderMiddle = Properties.Resources.keen5_green_cylinder_middle;
+                }
+                return _keen5GreenCylinderMiddle;
+            }
+        }
+
+        private static Image _keen5ManholeBlack;
+
+        public static Image Keen5ManholeBlack
+        {
+            get
+            {
+                if (_keen5ManholeBlack == null)
+                {
+                    _keen5ManholeBlack = Properties.Resources.keen5_manhole_black;
+                }
+                return _keen5ManholeBlack;
+            }
+        }
+
+        private static Image _keen5ManholeGreen;
+
+        public static Image Keen5ManholeGreen
+        {
+            get
+            {
+                if (_keen5ManholeGreen == null)
+                {
+                    _keen5ManholeGreen = Properties.Resources.keen5_manhole_green;
+                }
+                return _keen5ManholeGreen;
+            }
+        }
+
+        private static Image _keen5ManholeRed;
+
+        public static Image Keen5ManholeRed
+        {
+            get
+            {
+                if (_keen5ManholeRed == null)
+                {
+                    _keen5ManholeRed = Properties.Resources.keen5_manhole_red;
+                }
+                return _keen5ManholeRed;
+            }
+        }
+
+        private static Image _keen5OrangePlatform;
+
+        public static Image Keen5OrangePlatform
+        {
+            get
+            {
+                if (_keen5OrangePlatform == null)
+                {
+                    _keen5OrangePlatform = Properties.Resources.keen5_orange_platform;
+                }
+                return _keen5OrangePlatform;
+            }
+        }
+
+        private static Image _keen5PinkPlatform;
+
+        public static Image Keen5PinkPlatform
+        {
+            get
+            {
+                if (_keen5PinkPlatform == null)
+                {
+                    _keen5PinkPlatform = Properties.Resources.keen5_pink_platform;
+                }
+                return _keen5PinkPlatform;
+            }
+        }
+
+        private static Image _keen5PipePlatform;
+
+        public static Image Keen5PipePlatform
+        {
+            get
+            {
+                if (_keen5PipePlatform == null)
+                {
+                    _keen5PipePlatform = Properties.Resources.keen5_pipe_platform;
+                }
+                return _keen5PipePlatform;
+            }
+        }
+
+        private static Image _keen5PlatformBlueEdgeLeft;
+
+        public static Image Keen5PlatformBlueEdgeLeft
+        {
+            get
+            {
+                if (_keen5PlatformBlueEdgeLeft == null)
+                {
+                    _keen5PlatformBlueEdgeLeft = Properties.Resources.keen5_platform_blue_edge_left;
+                }
+                return _keen5PlatformBlueEdgeLeft;
+            }
+        }
+
+        private static Image _keen5PlatformBlueEdgeRight;
+
+        public static Image Keen5PlatformBlueEdgeRight
+        {
+            get
+            {
+                if (_keen5PlatformBlueEdgeRight == null)
+                {
+                    _keen5PlatformBlueEdgeRight = Properties.Resources.keen5_platform_blue_edge_right;
+                }
+                return _keen5PlatformBlueEdgeRight;
+            }
+        }
+
+        private static Image _keen5PlatformBlueMiddle;
+
+        public static Image Keen5PlatformBlueMiddle
+        {
+            get
+            {
+                if (_keen5PlatformBlueMiddle == null)
+                {
+                    _keen5PlatformBlueMiddle = Properties.Resources.keen5_platform_blue_middle;
+                }
+                return _keen5PlatformBlueMiddle;
+            }
+        }
+
+        private static Image _keen5PlatformGreenEdgeLeft;
+
+        public static Image Keen5PlatformGreenEdgeLeft
+        {
+            get
+            {
+                if (_keen5PlatformGreenEdgeLeft == null)
+                {
+                    _keen5PlatformGreenEdgeLeft = Properties.Resources.keen5_platform_green_edge_left;
+                }
+                return _keen5PlatformGreenEdgeLeft;
+            }
+        }
+
+        private static Image _keen5PlatformGreenEdgeRight;
+
+        public static Image Keen5PlatformGreenEdgeRight
+        {
+            get
+            {
+                if (_keen5PlatformGreenEdgeRight == null)
+                {
+                    _keen5PlatformGreenEdgeRight = Properties.Resources.keen5_platform_green_edge_right;
+                }
+                return _keen5PlatformGreenEdgeRight;
+            }
+        }
+
+        private static Image _keen5PlatformGreenMiddle;
+
+        public static Image Keen5PlatformGreenMiddle
+        {
+            get
+            {
+                if (_keen5PlatformGreenMiddle == null)
+                {
+                    _keen5PlatformGreenMiddle = Properties.Resources.keen5_platform_green_middle;
+                }
+                return _keen5PlatformGreenMiddle;
+            }
+        }
+
+        private static Image _keen5PlatformRedEdgeLeft;
+
+        public static Image Keen5PlatformRedEdgeLeft
+        {
+            get
+            {
+                if (_keen5PlatformRedEdgeLeft == null)
+                {
+                    _keen5PlatformRedEdgeLeft = Properties.Resources.keen5_platform_red_edge_left;
+                }
+                return _keen5PlatformRedEdgeLeft;
+            }
+        }
+
+        private static Image _keen5PlatformRedEdgeRight;
+
+        public static Image Keen5PlatformRedEdgeRight
+        {
+            get
+            {
+                if (_keen5PlatformRedEdgeRight == null)
+                {
+                    _keen5PlatformRedEdgeRight = Properties.Resources.keen5_platform_red_edge_right;
+                }
+                return _keen5PlatformRedEdgeRight;
+            }
+        }
+
+        private static Image _keen5PlatformRedMiddle;
+
+        public static Image Keen5PlatformRedMiddle
+        {
+            get
+            {
+                if (_keen5PlatformRedMiddle == null)
+                {
+                    _keen5PlatformRedMiddle = Properties.Resources.keen5_platform_red_middle;
+                }
+                return _keen5PlatformRedMiddle;
+            }
+        }
+
+        private static Image _keen5RedCylinderMiddle;
+
+        public static Image Keen5RedCylinderMiddle
+        {
+            get
+            {
+                if (_keen5RedCylinderMiddle == null)
+                {
+                    _keen5RedCylinderMiddle = Properties.Resources.keen5_red_cylinder_middle;
+                }
+                return _keen5RedCylinderMiddle;
+            }
+        }
+
+        private static Image _keen5RemovablePlatformLeftEdgeBlack;
+
+        public static Image Keen5RemovablePlatformLeftEdgeBlack
+        {
+            get
+            {
+                if (_keen5RemovablePlatformLeftEdgeBlack == null)
+                {
+                    _keen5RemovablePlatformLeftEdgeBlack = Properties.Resources.keen5_removable_platform_left_edge_black;
+                }
+                return _keen5RemovablePlatformLeftEdgeBlack;
+            }
+        }
+
+        private static Image _keen5RemovablePlatformLeftEdgeFilledBlack;
+
+        public static Image Keen5RemovablePlatformLeftEdgeFilledBlack
+        {
+            get
+            {
+                if (_keen5RemovablePlatformLeftEdgeFilledBlack == null)
+                {
+                    _keen5RemovablePlatformLeftEdgeFilledBlack = Properties.Resources.keen5_removable_platform_left_edge_filled_black;
+                }
+                return _keen5RemovablePlatformLeftEdgeFilledBlack;
+            }
+        }
+
+        private static Image _keen5RemovablePlatformLeftEdgeFilledGreen;
+
+        public static Image Keen5RemovablePlatformLeftEdgeFilledGreen
+        {
+            get
+            {
+                if (_keen5RemovablePlatformLeftEdgeFilledGreen == null)
+                {
+                    _keen5RemovablePlatformLeftEdgeFilledGreen = Properties.Resources.keen5_removable_platform_left_edge_filled_green;
+                }
+                return _keen5RemovablePlatformLeftEdgeFilledGreen;
+            }
+        }
+
+        private static Image _keen5RemovablePlatformLeftEdgeFilledRed;
+
+        public static Image Keen5RemovablePlatformLeftEdgeFilledRed
+        {
+            get
+            {
+                if (_keen5RemovablePlatformLeftEdgeFilledRed == null)
+                {
+                    _keen5RemovablePlatformLeftEdgeFilledRed = Properties.Resources.keen5_removable_platform_left_edge_filled_red;
+                }
+                return _keen5RemovablePlatformLeftEdgeFilledRed;
+            }
+        }
+
+        private static Image _keen5RemovablePlatformLeftEdgeGreen;
+
+        public static Image Keen5RemovablePlatformLeftEdgeGreen
+        {
+            get
+            {
+                if (_keen5RemovablePlatformLeftEdgeGreen == null)
+                {
+                    _keen5RemovablePlatformLeftEdgeGreen = Properties.Resources.keen5_removable_platform_left_edge_green;
+                }
+                return _keen5RemovablePlatformLeftEdgeGreen;
+            }
+        }
+
+        private static Image _keen5RemovablePlatformLeftEdgeRed;
+
+        public static Image Keen5RemovablePlatformLeftEdgeRed
+        {
+            get
+            {
+                if (_keen5RemovablePlatformLeftEdgeRed == null)
+                {
+                    _keen5RemovablePlatformLeftEdgeRed = Properties.Resources.keen5_removable_platform_left_edge_red;
+                }
+                return _keen5RemovablePlatformLeftEdgeRed;
+            }
+        }
+
+        private static Image _keen5RemovablePlatformRightEdgeBlack;
+
+        public static Image Keen5RemovablePlatformRightEdgeBlack
+        {
+            get
+            {
+                if (_keen5RemovablePlatformRightEdgeBlack == null)
+                {
+                    _keen5RemovablePlatformRightEdgeBlack = Properties.Resources.keen5_removable_platform_right_edge_black;
+                }
+                return _keen5RemovablePlatformRightEdgeBlack;
+            }
+        }
+
+        private static Image _keen5RemovablePlatformRightEdgeFilledBlack;
+
+        public static Image Keen5RemovablePlatformRightEdgeFilledBlack
+        {
+            get
+            {
+                if (_keen5RemovablePlatformRightEdgeFilledBlack == null)
+                {
+                    _keen5RemovablePlatformRightEdgeFilledBlack = Properties.Resources.keen5_removable_platform_right_edge_filled_black;
+                }
+                return _keen5RemovablePlatformRightEdgeFilledBlack;
+            }
+        }
+
+        private static Image _keen5RemovablePlatformRightEdgeFilledGreen;
+
+        public static Image Keen5RemovablePlatformRightEdgeFilledGreen
+        {
+            get
+            {
+                if (_keen5RemovablePlatformRightEdgeFilledGreen == null)
+                {
+                    _keen5RemovablePlatformRightEdgeFilledGreen = Properties.Resources.keen5_removable_platform_right_edge_filled_green;
+                }
+                return _keen5RemovablePlatformRightEdgeFilledGreen;
+            }
+        }
+
+        private static Image _keen5RemovablePlatformRightEdgeFilledRed;
+
+        public static Image Keen5RemovablePlatformRightEdgeFilledRed
+        {
+            get
+            {
+                if (_keen5RemovablePlatformRightEdgeFilledRed == null)
+                {
+                    _keen5RemovablePlatformRightEdgeFilledRed = Properties.Resources.keen5_removable_platform_right_edge_filled_red;
+                }
+                return _keen5RemovablePlatformRightEdgeFilledRed;
+            }
+        }
+
+        private static Image _keen5RemovablePlatformRightEdgeGreen;
+
+        public static Image Keen5RemovablePlatformRightEdgeGreen
+        {
+            get
+            {
+                if (_keen5RemovablePlatformRightEdgeGreen == null)
+                {
+                    _keen5RemovablePlatformRightEdgeGreen = Properties.Resources.keen5_removable_platform_right_edge_green;
+                }
+                return _keen5RemovablePlatformRightEdgeGreen;
+            }
+        }
+
+        private static Image _keen5RemovablePlatformRightEdgeRed;
+
+        public static Image Keen5RemovablePlatformRightEdgeRed
+        {
+            get
+            {
+                if (_keen5RemovablePlatformRightEdgeRed == null)
+                {
+                    _keen5RemovablePlatformRightEdgeRed = Properties.Resources.keen5_removable_platform_right_edge_red;
+                }
+                return _keen5RemovablePlatformRightEdgeRed;
+            }
+        }
+
+        private static Image _keen5SinglePlatformBlue;
+
+        public static Image Keen5SinglePlatformBlue
+        {
+            get
+            {
+                if (_keen5SinglePlatformBlue == null)
+                {
+                    _keen5SinglePlatformBlue = Properties.Resources.keen5_single_platform_blue;
+                }
+                return _keen5SinglePlatformBlue;
+            }
+        }
+
+        private static Image _keen5SinglePlatformRed;
+
+        public static Image Keen5SinglePlatformRed
+        {
+            get
+            {
+                if (_keen5SinglePlatformRed == null)
+                {
+                    _keen5SinglePlatformRed = Properties.Resources.keen5_single_platform_red;
+                }
+                return _keen5SinglePlatformRed;
+            }
+        }
+
+        #endregion
+
+        #region keen6
+
+        private static Image _keen6BipPlatform;
+
+        public static Image Keen6BipPlatform
+        {
+            get
+            {
+                if (_keen6BipPlatform == null)
+                {
+                    _keen6BipPlatform = Properties.Resources.keen6_bip_platform;
+                }
+                return _keen6BipPlatform;
+            }
+        }
+
+        private static Image _keen6ClawPlatform;
+
+        public static Image Keen6ClawPlatform
+        {
+            get
+            {
+                if (_keen6ClawPlatform == null)
+                {
+                    _keen6ClawPlatform = Properties.Resources.keen6_claw_platform;
+                }
+                return _keen6ClawPlatform;
+            }
+        }
+
+        private static Image _keen6ClawPlatformArm;
+
+        public static Image Keen6ClawPlatformArm
+        {
+            get
+            {
+                if (_keen6ClawPlatformArm == null)
+                {
+                    _keen6ClawPlatformArm = Properties.Resources.keen6_claw_platform_arm;
+                }
+                return _keen6ClawPlatformArm;
+            }
+        }
+
+        private static Image _keen6DomePlatformEdgeLeft;
+
+        public static Image Keen6DomePlatformEdgeLeft
+        {
+            get
+            {
+                if (_keen6DomePlatformEdgeLeft == null)
+                {
+                    _keen6DomePlatformEdgeLeft = Properties.Resources.keen6_dome_platform_edge_left;
+                }
+                return _keen6DomePlatformEdgeLeft;
+            }
+        }
+
+        private static Image _keen6DomePlatformEdgeRight;
+
+        public static Image Keen6DomePlatformEdgeRight
+        {
+            get
+            {
+                if (_keen6DomePlatformEdgeRight == null)
+                {
+                    _keen6DomePlatformEdgeRight = Properties.Resources.keen6_dome_platform_edge_right;
+                }
+                return _keen6DomePlatformEdgeRight;
+            }
+        }
+
+        private static Image _keen6DomePlatformMiddle;
+
+        public static Image Keen6DomePlatformMiddle
+        {
+            get
+            {
+                if (_keen6DomePlatformMiddle == null)
+                {
+                    _keen6DomePlatformMiddle = Properties.Resources.keen6_dome_platform_middle;
+                }
+                return _keen6DomePlatformMiddle;
+            }
+        }
+
+        private static Image _keen6DomePlatformSingle;
+
+        public static Image Keen6DomePlatformSingle
+        {
+            get
+            {
+                if (_keen6DomePlatformSingle == null)
+                {
+                    _keen6DomePlatformSingle = Properties.Resources.keen6_dome_platform_single;
+                }
+                return _keen6DomePlatformSingle;
+            }
+        }
+
+        private static Image _keen6EyeballPlatform;
+
+        public static Image Keen6EyeballPlatform
+        {
+            get
+            {
+                if (_keen6EyeballPlatform == null)
+                {
+                    _keen6EyeballPlatform = Properties.Resources.keen6_eyeball_platform;
+                }
+                return _keen6EyeballPlatform;
+            }
+        }
+
+        private static Image _keen6IndustrialPlatformLeftEdge;
+
+        public static Image Keen6IndustrialPlatformLeftEdge
+        {
+            get
+            {
+                if (_keen6IndustrialPlatformLeftEdge == null)
+                {
+                    _keen6IndustrialPlatformLeftEdge = Properties.Resources.keen6_industrial_platform_left_edge;
+                }
+                return _keen6IndustrialPlatformLeftEdge;
+            }
+        }
+
+        private static Image _keen6IndustrialPlatformMiddle;
+
+        public static Image Keen6IndustrialPlatformMiddle
+        {
+            get
+            {
+                if (_keen6IndustrialPlatformMiddle == null)
+                {
+                    _keen6IndustrialPlatformMiddle = Properties.Resources.keen6_industrial_platform_middle;
+                }
+                return _keen6IndustrialPlatformMiddle;
+            }
+        }
+
+        private static Image _keen6IndustrialPlatformRightEdge;
+
+        public static Image Keen6IndustrialPlatformRightEdge
+        {
+            get
+            {
+                if (_keen6IndustrialPlatformRightEdge == null)
+                {
+                    _keen6IndustrialPlatformRightEdge = Properties.Resources.keen6_industrial_platform_right_edge;
+                }
+                return _keen6IndustrialPlatformRightEdge;
+            }
+        }
+
+        private static Image _keen6IndustrialSinglePlatform;
+
+        public static Image Keen6IndustrialSinglePlatform
+        {
+            get
+            {
+                if (_keen6IndustrialSinglePlatform == null)
+                {
+                    _keen6IndustrialSinglePlatform = Properties.Resources.keen6_industrial_single_platform;
+                }
+                return _keen6IndustrialSinglePlatform;
+            }
+        }
+
+        private static Image _keen6RemovablePlatformForestLeftEdge;
+
+        public static Image Keen6RemovablePlatformForestLeftEdge
+        {
+            get
+            {
+                if (_keen6RemovablePlatformForestLeftEdge == null)
+                {
+                    _keen6RemovablePlatformForestLeftEdge = Properties.Resources.keen6_removable_platform_forest_left_edge;
+                }
+                return _keen6RemovablePlatformForestLeftEdge;
+            }
+        }
+
+        private static Image _keen6RemovablePlatformForestLeftEdgeFilled;
+
+        public static Image Keen6RemovablePlatformForestLeftEdgeFilled
+        {
+            get
+            {
+                if (_keen6RemovablePlatformForestLeftEdgeFilled == null)
+                {
+                    _keen6RemovablePlatformForestLeftEdgeFilled = Properties.Resources.keen6_removable_platform_forest_left_edge_filled;
+                }
+                return _keen6RemovablePlatformForestLeftEdgeFilled;
+            }
+        }
+
+        private static Image _keen6RemovablePlatformForestRightEdge;
+
+        public static Image Keen6RemovablePlatformForestRightEdge
+        {
+            get
+            {
+                if (_keen6RemovablePlatformForestRightEdge == null)
+                {
+                    _keen6RemovablePlatformForestRightEdge = Properties.Resources.keen6_removable_platform_forest_right_edge;
+                }
+                return _keen6RemovablePlatformForestRightEdge;
+            }
+        }
+
+        private static Image _keen6RemovablePlatformForestRightEdgeFilled;
+
+        public static Image Keen6RemovablePlatformForestRightEdgeFilled
+        {
+            get
+            {
+                if (_keen6RemovablePlatformForestRightEdgeFilled == null)
+                {
+                    _keen6RemovablePlatformForestRightEdgeFilled = Properties.Resources.keen6_removable_platform_forest_right_edge_filled;
+                }
+                return _keen6RemovablePlatformForestRightEdgeFilled;
+            }
+        }
+
+        private static Image _keen6RemovablePlatformLeftEdgeDome;
+
+        public static Image Keen6RemovablePlatformLeftEdgeDome
+        {
+            get
+            {
+                if (_keen6RemovablePlatformLeftEdgeDome == null)
+                {
+                    _keen6RemovablePlatformLeftEdgeDome = Properties.Resources.keen6_removable_platform_left_edge_dome;
+                }
+                return _keen6RemovablePlatformLeftEdgeDome;
+            }
+        }
+
+        private static Image _keen6RemovablePlatformLeftEdgeFilledDome;
+
+        public static Image Keen6RemovablePlatformLeftEdgeFilledDome
+        {
+            get
+            {
+                if (_keen6RemovablePlatformLeftEdgeFilledDome == null)
+                {
+                    _keen6RemovablePlatformLeftEdgeFilledDome = Properties.Resources.keen6_removable_platform_left_edge_filled_dome;
+                }
+                return _keen6RemovablePlatformLeftEdgeFilledDome;
+            }
+        }
+
+        private static Image _keen6RemovablePlatformRightEdgeDome;
+
+        public static Image Keen6RemovablePlatformRightEdgeDome
+        {
+            get
+            {
+                if (_keen6RemovablePlatformRightEdgeDome == null)
+                {
+                    _keen6RemovablePlatformRightEdgeDome = Properties.Resources.keen6_removable_platform_right_edge_dome;
+                }
+                return _keen6RemovablePlatformRightEdgeDome;
+            }
+        }
+
+        private static Image _keen6RemovablePlatformRightEdgeFilledDome;
+
+        public static Image Keen6RemovablePlatformRightEdgeFilledDome
+        {
+            get
+            {
+                if (_keen6RemovablePlatformRightEdgeFilledDome == null)
+                {
+                    _keen6RemovablePlatformRightEdgeFilledDome = Properties.Resources.keen6_removable_platform_right_edge_filled_dome;
+                }
+                return _keen6RemovablePlatformRightEdgeFilledDome;
+            }
+        }
+
+        #endregion
+
+        #endregion
+
+        #region walls
+
+        #region keen4
+
+        private static Image _keen4CaveWallEdgeLeft;
+
+        public static Image Keen4CaveWallEdgeLeft
+        {
+            get
+            {
+                if (_keen4CaveWallEdgeLeft == null)
+                {
+                    _keen4CaveWallEdgeLeft = Properties.Resources.keen4_cave_wall_edge_left;
+                }
+                return _keen4CaveWallEdgeLeft;
+            }
+        }
+
+        private static Image _keen4CaveWallEdgeRight;
+
+        public static Image Keen4CaveWallEdgeRight
+        {
+            get
+            {
+                if (_keen4CaveWallEdgeRight == null)
+                {
+                    _keen4CaveWallEdgeRight = Properties.Resources.keen4_cave_wall_edge_right;
+                }
+                return _keen4CaveWallEdgeRight;
+            }
+        }
+
+        private static Image _keen4CaveWallMiddle;
+
+        public static Image Keen4CaveWallMiddle
+        {
+            get
+            {
+                if (_keen4CaveWallMiddle == null)
+                {
+                    _keen4CaveWallMiddle = Properties.Resources.keen4_cave_wall_middle;
+                }
+                return _keen4CaveWallMiddle;
+            }
+        }
+
+        private static Image _keen4ForestWallLeftEdge;
+
+        public static Image Keen4ForestWallLeftEdge
+        {
+            get
+            {
+                if (_keen4ForestWallLeftEdge == null)
+                {
+                    _keen4ForestWallLeftEdge = Properties.Resources.keen4_forest_wall_left_edge;
+                }
+                return _keen4ForestWallLeftEdge;
+            }
+        }
+
+        private static Image _keen4ForestWallMiddle;
+
+        public static Image Keen4ForestWallMiddle
+        {
+            get
+            {
+                if (_keen4ForestWallMiddle == null)
+                {
+                    _keen4ForestWallMiddle = Properties.Resources.keen4_forest_wall_middle;
+                }
+                return _keen4ForestWallMiddle;
+            }
+        }
+
+        private static Image _keen4ForestWallRightEdge;
+
+        public static Image Keen4ForestWallRightEdge
+        {
+            get
+            {
+                if (_keen4ForestWallRightEdge == null)
+                {
+                    _keen4ForestWallRightEdge = Properties.Resources.keen4_forest_wall_right_edge;
+                }
+                return _keen4ForestWallRightEdge;
+            }
+        }
+
+        private static Image _keen4MirageWallLeftEdge;
+
+        public static Image Keen4MirageWallLeftEdge
+        {
+            get
+            {
+                if (_keen4MirageWallLeftEdge == null)
+                {
+                    _keen4MirageWallLeftEdge = Properties.Resources.keen4_mirage_wall_left_edge;
+                }
+                return _keen4MirageWallLeftEdge;
+            }
+        }
+
+        private static Image _keen4MirageWallMiddle;
+
+        public static Image Keen4MirageWallMiddle
+        {
+            get
+            {
+                if (_keen4MirageWallMiddle == null)
+                {
+                    _keen4MirageWallMiddle = Properties.Resources.keen4_mirage_wall_middle;
+                }
+                return _keen4MirageWallMiddle;
+            }
+        }
+
+        private static Image _keen4MirageWallRightEdge;
+
+        public static Image Keen4MirageWallRightEdge
+        {
+            get
+            {
+                if (_keen4MirageWallRightEdge == null)
+                {
+                    _keen4MirageWallRightEdge = Properties.Resources.keen4_mirage_wall_right_edge;
+                }
+                return _keen4MirageWallRightEdge;
+            }
+        }
+
+        private static Image _keen4MirageWallToPlatformLeft;
+
+        public static Image Keen4MirageWallToPlatformLeft
+        {
+            get
+            {
+                if (_keen4MirageWallToPlatformLeft == null)
+                {
+                    _keen4MirageWallToPlatformLeft = Properties.Resources.keen4_mirage_wall_to_platform_left;
+                }
+                return _keen4MirageWallToPlatformLeft;
+            }
+        }
+
+        private static Image _keen4MirageWallToPlatformRight;
+
+        public static Image Keen4MirageWallToPlatformRight
+        {
+            get
+            {
+                if (_keen4MirageWallToPlatformRight == null)
+                {
+                    _keen4MirageWallToPlatformRight = Properties.Resources.keen4_mirage_wall_to_platform_right;
+                }
+                return _keen4MirageWallToPlatformRight;
+            }
+        }
+
+        private static Image _keen4PyramidWallEdgeLeft;
+
+        public static Image Keen4PyramidWallEdgeLeft
+        {
+            get
+            {
+                if (_keen4PyramidWallEdgeLeft == null)
+                {
+                    _keen4PyramidWallEdgeLeft = Properties.Resources.keen4_pyramid_wall_edge_left;
+                }
+                return _keen4PyramidWallEdgeLeft;
+            }
+        }
+
+        private static Image _keen4PyramidWallEdgeRight;
+
+        public static Image Keen4PyramidWallEdgeRight
+        {
+            get
+            {
+                if (_keen4PyramidWallEdgeRight == null)
+                {
+                    _keen4PyramidWallEdgeRight = Properties.Resources.keen4_pyramid_wall_edge_right;
+                }
+                return _keen4PyramidWallEdgeRight;
+            }
+        }
+
+        private static Image _keen4PyramidWallMiddle;
+
+        public static Image Keen4PyramidWallMiddle
+        {
+            get
+            {
+                if (_keen4PyramidWallMiddle == null)
+                {
+                    _keen4PyramidWallMiddle = Properties.Resources.keen4_pyramid_wall_middle;
+                }
+                return _keen4PyramidWallMiddle;
+            }
+        }
+
+        #endregion
+
+        #region keen5
+
+        private static Image _keen5AlternateBlackTileLeft;
+
+        public static Image Keen5AlternateBlackTileLeft
+        {
+            get
+            {
+                if (_keen5AlternateBlackTileLeft == null)
+                {
+                    _keen5AlternateBlackTileLeft = Properties.Resources.keen5_alternate_black_tile_left;
+                }
+                return _keen5AlternateBlackTileLeft;
+            }
+        }
+
+        private static Image _keen5AlternateBlackTileRight;
+
+        public static Image Keen5AlternateBlackTileRight
+        {
+            get
+            {
+                if (_keen5AlternateBlackTileRight == null)
+                {
+                    _keen5AlternateBlackTileRight = Properties.Resources.keen5_alternate_black_tile_right;
+                }
+                return _keen5AlternateBlackTileRight;
+            }
+        }
+
+        private static Image _keen5BlackPortalWall;
+
+        public static Image Keen5BlackPortalWall
+        {
+            get
+            {
+                if (_keen5BlackPortalWall == null)
+                {
+                    _keen5BlackPortalWall = Properties.Resources.keen5_black_portal_wall;
+                }
+                return _keen5BlackPortalWall;
+            }
+        }
+
+        private static Image _keen5BlackWallToPlatformLeft;
+
+        public static Image Keen5BlackWallToPlatformLeft
+        {
+            get
+            {
+                if (_keen5BlackWallToPlatformLeft == null)
+                {
+                    _keen5BlackWallToPlatformLeft = Properties.Resources.keen5_black_wall_to_platform_left;
+                }
+                return _keen5BlackWallToPlatformLeft;
+            }
+        }
+
+        private static Image _keen5GreenWallToPlatformLeft;
+
+        public static Image Keen5GreenWallToPlatformLeft
+        {
+            get
+            {
+                if (_keen5GreenWallToPlatformLeft == null)
+                {
+                    _keen5GreenWallToPlatformLeft = Properties.Resources.keen5_green_wall_to_platform_left;
+                }
+                return _keen5GreenWallToPlatformLeft;
+            }
+        }
+
+        private static Image _keen5IronBeam;
+
+        public static Image Keen5IronBeam
+        {
+            get
+            {
+                if (_keen5IronBeam == null)
+                {
+                    _keen5IronBeam = Properties.Resources.keen5_iron_beam;
+                }
+                return _keen5IronBeam;
+            }
+        }
+
+        private static Image _keen5RedWallToPlatformLeft;
+
+        public static Image Keen5RedWallToPlatformLeft
+        {
+            get
+            {
+                if (_keen5RedWallToPlatformLeft == null)
+                {
+                    _keen5RedWallToPlatformLeft = Properties.Resources.keen5_red_wall_to_platform_left;
+                }
+                return _keen5RedWallToPlatformLeft;
+            }
+        }
+
+        private static Image _keen5WallBlackEdgeLeft;
+
+        public static Image Keen5WallBlackEdgeLeft
+        {
+            get
+            {
+                if (_keen5WallBlackEdgeLeft == null)
+                {
+                    _keen5WallBlackEdgeLeft = Properties.Resources.keen5_wall_black_edge_left;
+                }
+                return _keen5WallBlackEdgeLeft;
+            }
+        }
+
+        private static Image _keen5WallBlackEdgeRight;
+
+        public static Image Keen5WallBlackEdgeRight
+        {
+            get
+            {
+                if (_keen5WallBlackEdgeRight == null)
+                {
+                    _keen5WallBlackEdgeRight = Properties.Resources.keen5_wall_black_edge_right;
+                }
+                return _keen5WallBlackEdgeRight;
+            }
+        }
+
+        private static Image _keen5WallBlackMiddle;
+
+        public static Image Keen5WallBlackMiddle
+        {
+            get
+            {
+                if (_keen5WallBlackMiddle == null)
+                {
+                    _keen5WallBlackMiddle = Properties.Resources.keen5_wall_black_middle;
+                }
+                return _keen5WallBlackMiddle;
+            }
+        }
+
+        private static Image _keen5WallGreenEdgeLeft;
+
+        public static Image Keen5WallGreenEdgeLeft
+        {
+            get
+            {
+                if (_keen5WallGreenEdgeLeft == null)
+                {
+                    _keen5WallGreenEdgeLeft = Properties.Resources.keen5_wall_green_edge_left;
+                }
+                return _keen5WallGreenEdgeLeft;
+            }
+        }
+
+        private static Image _keen5WallGreenEdgeRight;
+
+        public static Image Keen5WallGreenEdgeRight
+        {
+            get
+            {
+                if (_keen5WallGreenEdgeRight == null)
+                {
+                    _keen5WallGreenEdgeRight = Properties.Resources.keen5_wall_green_edge_right;
+                }
+                return _keen5WallGreenEdgeRight;
+            }
+        }
+
+        private static Image _keen5WallGreenMiddle;
+
+        public static Image Keen5WallGreenMiddle
+        {
+            get
+            {
+                if (_keen5WallGreenMiddle == null)
+                {
+                    _keen5WallGreenMiddle = Properties.Resources.keen5_wall_green_middle;
+                }
+                return _keen5WallGreenMiddle;
+            }
+        }
+
+        private static Image _keen5WallRedEdgeLeft;
+
+        public static Image Keen5WallRedEdgeLeft
+        {
+            get
+            {
+                if (_keen5WallRedEdgeLeft == null)
+                {
+                    _keen5WallRedEdgeLeft = Properties.Resources.keen5_wall_red_edge_left;
+                }
+                return _keen5WallRedEdgeLeft;
+            }
+        }
+
+        private static Image _keen5WallRedEdgeRight;
+
+        public static Image Keen5WallRedEdgeRight
+        {
+            get
+            {
+                if (_keen5WallRedEdgeRight == null)
+                {
+                    _keen5WallRedEdgeRight = Properties.Resources.keen5_wall_red_edge_right;
+                }
+                return _keen5WallRedEdgeRight;
+            }
+        }
+
+        private static Image _keen5WallRedMiddle;
+
+        public static Image Keen5WallRedMiddle
+        {
+            get
+            {
+                if (_keen5WallRedMiddle == null)
+                {
+                    _keen5WallRedMiddle = Properties.Resources.keen5_wall_red_middle;
+                }
+                return _keen5WallRedMiddle;
+            }
+        }
+
+        #endregion
+
+        #region keen6
+
+        private static Image _keen6DomeWallEdgeLeft;
+
+        public static Image Keen6DomeWallEdgeLeft
+        {
+            get
+            {
+                if (_keen6DomeWallEdgeLeft == null)
+                {
+                    _keen6DomeWallEdgeLeft = Properties.Resources.keen6_dome_wall_edge_left;
+                }
+                return _keen6DomeWallEdgeLeft;
+            }
+        }
+
+        private static Image _keen6DomeWallEdgeRight;
+
+        public static Image Keen6DomeWallEdgeRight
+        {
+            get
+            {
+                if (_keen6DomeWallEdgeRight == null)
+                {
+                    _keen6DomeWallEdgeRight = Properties.Resources.keen6_dome_wall_edge_right;
+                }
+                return _keen6DomeWallEdgeRight;
+            }
+        }
+
+        private static Image[] _keen6DomeWallMiddleImages;
+
+        public static Image[] Keen6DomeWallMiddleImages
+        {
+            get
+            {
+                if (_keen6DomeWallMiddleImages == null)
+                {
+                    _keen6DomeWallMiddleImages = new Image[]
+                    {
+                        Properties.Resources.keen6_dome_wall_middle1,
+                        Properties.Resources.keen6_dome_wall_middle2
+                    };
+                }
+                return _keen6DomeWallMiddleImages;
+            }
+        }
+
+        private static Image _keen6DomeWallToPlatform;
+
+        public static Image Keen6DomeWallToPlatform
+        {
+            get
+            {
+                if (_keen6DomeWallToPlatform == null)
+                {
+                    _keen6DomeWallToPlatform = Properties.Resources.keen6_dome_wall_to_platform;
+                }
+                return _keen6DomeWallToPlatform;
+            }
+        }
+
+        private static Image _keen6ForestWallEdgeLeft;
+
+        public static Image Keen6ForestWallEdgeLeft
+        {
+            get
+            {
+                if (_keen6ForestWallEdgeLeft == null)
+                {
+                    _keen6ForestWallEdgeLeft = Properties.Resources.keen6_forest_wall_edge_left;
+                }
+                return _keen6ForestWallEdgeLeft;
+            }
+        }
+
+        private static Image _keen6ForestWallEdgeRight;
+
+        public static Image Keen6ForestWallEdgeRight
+        {
+            get
+            {
+                if (_keen6ForestWallEdgeRight == null)
+                {
+                    _keen6ForestWallEdgeRight = Properties.Resources.keen6_forest_wall_edge_right;
+                }
+                return _keen6ForestWallEdgeRight;
+            }
+        }
+
+        private static Image[] _keen6ForestWallMiddleImages;
+
+        public static Image[] Keen6ForestWallMiddleImages
+        {
+            get
+            {
+                if (_keen6ForestWallMiddleImages == null)
+                {
+                    _keen6ForestWallMiddleImages = new Image[]
+                    {
+                        Properties.Resources.keen6_forest_wall_middle1,
+                        Properties.Resources.keen6_forest_wall_middle2
+                    };
+                }
+                return _keen6ForestWallMiddleImages;
+            }
+        }
+
+        private static Image _keen6IndustrialWallEdgeLeft;
+
+        public static Image Keen6IndustrialWallEdgeLeft
+        {
+            get
+            {
+                if (_keen6IndustrialWallEdgeLeft == null)
+                {
+                    _keen6IndustrialWallEdgeLeft = Properties.Resources.keen6_industrial_wall_edge_left;
+                }
+                return _keen6IndustrialWallEdgeLeft;
+            }
+        }
+
+        private static Image _keen6IndustrialWallEdgeRight;
+
+        public static Image Keen6IndustrialWallEdgeRight
+        {
+            get
+            {
+                if (_keen6IndustrialWallEdgeRight == null)
+                {
+                    _keen6IndustrialWallEdgeRight = Properties.Resources.keen6_industrial_wall_edge_right;
+                }
+                return _keen6IndustrialWallEdgeRight;
+            }
+        }
+
+        private static Image _keen6IndustrialWallMiddle;
+
+        public static Image Keen6IndustrialWallMiddle
+        {
+            get
+            {
+                if (_keen6IndustrialWallMiddle == null)
+                {
+                    _keen6IndustrialWallMiddle = Properties.Resources.keen6_industrial_wall_middle;
+                }
+                return _keen6IndustrialWallMiddle;
+            }
+        }
+
+        private static Image _keen6IndustrialWallToPlatformTile;
+
+        public static Image Keen6IndustrialWallToPlatformTile
+        {
+            get
+            {
+                if (_keen6IndustrialWallToPlatformTile == null)
+                {
+                    _keen6IndustrialWallToPlatformTile = Properties.Resources.keen6_industrial_wall_to_platform_tile;
+                }
+                return _keen6IndustrialWallToPlatformTile;
+            }
+        }
+
+        #endregion
+
+        #endregion
+
+        #region interactive tiles
+
+        #region keen5
+
+        private static Image _keen5DestructibleGlassTileDestroyed;
+
+        public static Image Keen5DestructibleGlassTileDestroyed
+        {
+            get
+            {
+                if (_keen5DestructibleGlassTileDestroyed == null)
+                {
+                    _keen5DestructibleGlassTileDestroyed = Properties.Resources.keen5_destructible_glass_tile_destroyed;
+                }
+                return _keen5DestructibleGlassTileDestroyed;
+            }
+        }
+
+        private static Image _keen5OmegamaticFirstMachineCrossbar;
+
+        public static Image Keen5OmegamaticFirstMachineCrossbar
+        {
+            get
+            {
+                if (_keen5OmegamaticFirstMachineCrossbar == null)
+                {
+                    _keen5OmegamaticFirstMachineCrossbar = Properties.Resources.keen5_omegamatic_first_machine_crossbar;
+                }
+                return _keen5OmegamaticFirstMachineCrossbar;
+            }
+        }
+
+        private static Image _keen5OmegamaticFourthMachineCrossbar;
+
+        public static Image Keen5OmegamaticFourthMachineCrossbar
+        {
+            get
+            {
+                if (_keen5OmegamaticFourthMachineCrossbar == null)
+                {
+                    _keen5OmegamaticFourthMachineCrossbar = Properties.Resources.keen5_omegamatic_fourth_machine_crossbar;
+                }
+                return _keen5OmegamaticFourthMachineCrossbar;
+            }
+        }
+
+        private static Image _keen5OmegamaticSecondMachineCrossbar;
+
+        public static Image Keen5OmegamaticSecondMachineCrossbar
+        {
+            get
+            {
+                if (_keen5OmegamaticSecondMachineCrossbar == null)
+                {
+                    _keen5OmegamaticSecondMachineCrossbar = Properties.Resources.keen5_omegamatic_second_machine_crossbar;
+                }
+                return _keen5OmegamaticSecondMachineCrossbar;
+            }
+        }
+
+        private static Image _keen5OmegamaticThirdMachineCrossbar;
+
+        public static Image Keen5OmegamaticThirdMachineCrossbar
+        {
+            get
+            {
+                if (_keen5OmegamaticThirdMachineCrossbar == null)
+                {
+                    _keen5OmegamaticThirdMachineCrossbar = Properties.Resources.keen5_omegamatic_third_machine_crossbar;
+                }
+                return _keen5OmegamaticThirdMachineCrossbar;
+            }
+        }
+
+        #endregion
+
+        #endregion
+
         #region gems
 
         private static Image[] _redGemImages;
@@ -6077,7 +8355,7 @@ namespace KeenReloaded2.Framework.SpriteSheet
             {
                 if (_biomeProjectileKeen4Cave == null)
                 {
-                    _biomeProjectileKeen4Cave = Properties.Resources.keen4_cave_floor_middle;
+                    _biomeProjectileKeen4Cave = Keen4CaveFloorMiddle;
                 }
                 return _biomeProjectileKeen4Cave;
             }
@@ -6091,7 +8369,7 @@ namespace KeenReloaded2.Framework.SpriteSheet
             {
                 if (_biomeProjectileKeen4Forest == null)
                 {
-                    _biomeProjectileKeen4Forest = Properties.Resources.keen4_forest_floor_middle;
+                    _biomeProjectileKeen4Forest = Keen4ForestFloorMiddle;
                 }
                 return _biomeProjectileKeen4Forest;
             }
@@ -6105,7 +8383,7 @@ namespace KeenReloaded2.Framework.SpriteSheet
             {
                 if (_biomeProjectileKeen4Mirage == null)
                 {
-                    _biomeProjectileKeen4Mirage = Properties.Resources.keen4_mirage_floor_middle;
+                    _biomeProjectileKeen4Mirage = Keen4MirageFloorMiddle;
                 }
                 return _biomeProjectileKeen4Mirage;
             }
@@ -6119,7 +8397,7 @@ namespace KeenReloaded2.Framework.SpriteSheet
             {
                 if (_biomeProjectileKeen4Pyramid == null)
                 {
-                    _biomeProjectileKeen4Pyramid = Properties.Resources.keen4_pyramid_floor_middle;
+                    _biomeProjectileKeen4Pyramid = Keen4PyramidFloorMiddle;
                 }
                 return _biomeProjectileKeen4Pyramid;
             }
@@ -6133,7 +8411,7 @@ namespace KeenReloaded2.Framework.SpriteSheet
             {
                 if (_biomeProjectileKeen5Black == null)
                 {
-                    _biomeProjectileKeen5Black = Properties.Resources.keen5_floor_black_middle;
+                    _biomeProjectileKeen5Black = Keen5BlackFloorMiddle;
                 }
                 return _biomeProjectileKeen5Black;
             }
@@ -6147,7 +8425,7 @@ namespace KeenReloaded2.Framework.SpriteSheet
             {
                 if (_biomeProjectileKeen5Green == null)
                 {
-                    _biomeProjectileKeen5Green = Properties.Resources.keen5_floor_green_middle;
+                    _biomeProjectileKeen5Green = Keen5GreenFloorMiddle;
                 }
                 return _biomeProjectileKeen5Green;
             }
@@ -6161,7 +8439,7 @@ namespace KeenReloaded2.Framework.SpriteSheet
             {
                 if (_biomeProjectileKeen5Red == null)
                 {
-                    _biomeProjectileKeen5Red = Properties.Resources.keen5_floor_red_middle;
+                    _biomeProjectileKeen5Red = Keen5RedFloorMiddle;
                 }
                 return _biomeProjectileKeen5Red;
             }
@@ -6175,7 +8453,7 @@ namespace KeenReloaded2.Framework.SpriteSheet
             {
                 if (_biomeProjectileKeen6Forest == null)
                 {
-                    _biomeProjectileKeen6Forest = Properties.Resources.keen6_forest_floor_middle;
+                    _biomeProjectileKeen6Forest = Keen6ForestFloorMiddle;
                 }
                 return _biomeProjectileKeen6Forest;
             }
@@ -6189,7 +8467,7 @@ namespace KeenReloaded2.Framework.SpriteSheet
             {
                 if (_biomeProjectileKeen6Industrial == null)
                 {
-                    _biomeProjectileKeen6Industrial = Properties.Resources.keen6_industrial_floor_middle;
+                    _biomeProjectileKeen6Industrial = Keen6IndustrialFloorMiddle;
                 }
                 return _biomeProjectileKeen6Industrial;
             }
@@ -6203,7 +8481,7 @@ namespace KeenReloaded2.Framework.SpriteSheet
             {
                 if (_biomeProjectileKeen6Dome == null)
                 {
-                    _biomeProjectileKeen6Dome = Properties.Resources.keen6_dome_floor_middle;
+                    _biomeProjectileKeen6Dome = Keen6DomeFloorMiddle;
                 }
                 return _biomeProjectileKeen6Dome;
             }
@@ -6217,7 +8495,7 @@ namespace KeenReloaded2.Framework.SpriteSheet
             {
                 if (_biomeProjectileKeen6Final == null)
                 {
-                    _biomeProjectileKeen6Final = Properties.Resources.keen6_eyeball_platform;
+                    _biomeProjectileKeen6Final = Keen6EyeballPlatform;
                 }
                 return _biomeProjectileKeen6Final;
             }

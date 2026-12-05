@@ -49,8 +49,8 @@ namespace KeenReloaded2.Framework.GameEntities.Tiles.Platforms
         private void Initialize()
         {
             _originalLocation = new Point(this.HitBox.X, this.HitBox.Y);
-            _originalSize = new Size(Properties.Resources.flipping_platform_still.Width, this.HitBox.Height);
-            _area.Width = Properties.Resources.flipping_platform_still.Width;
+            _originalSize = new Size(SpriteSheet.SpriteSheet.FlippingPlatformImages[0].Width, this.HitBox.Height);
+            _area.Width = SpriteSheet.SpriteSheet.FlippingPlatformImages[0].Width;
             if (_collisionGrid != null && _collidingNodes != null)
             {
                 this.HitBox = new Rectangle(this.HitBox.X, this.HitBox.Y + STANDING_OFFSET_Y, this.HitBox.Width, this.HitBox.Height - STANDING_OFFSET_Y);
@@ -61,10 +61,10 @@ namespace KeenReloaded2.Framework.GameEntities.Tiles.Platforms
                 }
             }
             _spritesByState = new Dictionary<FlippingPlatformState, Image>();
-            _spritesByState.Add(FlippingPlatformState.STILL, Properties.Resources.flipping_platform_still);
-            _spritesByState.Add(FlippingPlatformState.FLIP_45, Properties.Resources.flipping_platform_flip_45);
-            _spritesByState.Add(FlippingPlatformState.FLIP_90, Properties.Resources.flipping_platform_flip_90);
-            _spritesByState.Add(FlippingPlatformState.FLIP_135, Properties.Resources.flipping_platform_flip_135);
+            _spritesByState.Add(FlippingPlatformState.STILL, SpriteSheet.SpriteSheet.FlippingPlatformImages[0]);
+            _spritesByState.Add(FlippingPlatformState.FLIP_45, SpriteSheet.SpriteSheet.FlippingPlatformImages[1]);
+            _spritesByState.Add(FlippingPlatformState.FLIP_90, SpriteSheet.SpriteSheet.FlippingPlatformImages[2]);
+            _spritesByState.Add(FlippingPlatformState.FLIP_135, SpriteSheet.SpriteSheet.FlippingPlatformImages[3]);
 
             _offsetsByState = new Dictionary<FlippingPlatformState, Point>();
             _offsetsByState.Add(FlippingPlatformState.STILL, new Point(0, 15));

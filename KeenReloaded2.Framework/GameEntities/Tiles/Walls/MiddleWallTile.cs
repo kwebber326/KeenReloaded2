@@ -34,36 +34,36 @@ namespace KeenReloaded2.Framework.GameEntities.Tiles
             switch (_biome)
             {
                 case Biomes.BIOME_KEEN4_CAVE:
-                    _image = Properties.Resources.keen4_cave_wall_middle;
+                    _image = SpriteSheet.SpriteSheet.Keen4CaveWallMiddle;
                     break;
                 case Biomes.BIOME_KEEN4_FOREST:
-                    _image = Properties.Resources.keen4_forest_wall_middle;
+                    _image = SpriteSheet.SpriteSheet.Keen4ForestWallMiddle;
                     break;
                 case Biomes.BIOME_KEEN4_PYRAMID:
-                    _image = Properties.Resources.keen4_pyramid_wall_middle;
+                    _image = SpriteSheet.SpriteSheet.Keen4PyramidWallMiddle;
                     break;
                 case Biomes.BIOME_KEEN4_MIRAGE:
-                    _image = Properties.Resources.keen4_mirage_wall_middle;
+                    _image = SpriteSheet.SpriteSheet.Keen4MirageWallMiddle;
                     break;
                 case Biomes.BIOME_KEEN5_BLACK:
-                    _image = Properties.Resources.keen5_wall_black_middle;
+                    _image = SpriteSheet.SpriteSheet.Keen5WallBlackMiddle;
                     break;
                 case Biomes.BIOME_KEEN5_GREEN:
-                    _image = Properties.Resources.keen5_wall_green_middle;
+                    _image = SpriteSheet.SpriteSheet.Keen5WallGreenMiddle;
                     break;
                 case Biomes.BIOME_KEEN5_RED:
-                    _image = Properties.Resources.keen5_wall_red_middle;
+                    _image = SpriteSheet.SpriteSheet.Keen5WallRedMiddle;
                     break;
                 case Biomes.BIOME_KEEN6_DOME:
                     var rand = _random.Next(1, 3);
-                    _image = rand == 1 ? Properties.Resources.keen6_dome_wall_middle1 : Properties.Resources.keen6_dome_wall_middle2;
+                    _image = rand == 1 ? SpriteSheet.SpriteSheet.Keen6DomeWallMiddleImages[0] : SpriteSheet.SpriteSheet.Keen6DomeWallMiddleImages[1];
                     break;
                 case Biomes.BIOME_KEEN6_FOREST:
                     rand = _random.Next(1, 3);
-                    _image = rand == 1 ? Properties.Resources.keen6_forest_wall_middle1 : Properties.Resources.keen6_forest_wall_middle2;
+                    _image = rand == 1 ? SpriteSheet.SpriteSheet.Keen6ForestWallMiddleImages[0] : SpriteSheet.SpriteSheet.Keen6ForestWallMiddleImages[1];
                     break;
                 case Biomes.BIOME_KEEN6_INDUSTRIAL:
-                    _image = Properties.Resources.keen6_industrial_wall_middle;
+                    _image = SpriteSheet.SpriteSheet.Keen6IndustrialWallMiddle;
                     break;
             }
             if (_image != null)

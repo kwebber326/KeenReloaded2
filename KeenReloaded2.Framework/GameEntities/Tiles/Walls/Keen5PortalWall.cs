@@ -14,7 +14,7 @@ namespace KeenReloaded2.Framework.GameEntities.Tiles.Walls
         public Keen5PortalWall(Rectangle area, SpaceHashGrid grid, int zIndex) 
             : base(area, grid, area, null, zIndex)
         {
-            _image = Properties.Resources.keen5_black_portal_wall;
+            _image = SpriteSheet.SpriteSheet.Keen5BlackPortalWall;
             _initialImageName = nameof(Properties.Resources.keen5_black_portal_wall);
             this.HitBox = new Rectangle(_area.X, _area.Y, 36, _image.Height);
         }

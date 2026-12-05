@@ -47,7 +47,7 @@ namespace KeenReloaded2.Framework.GameEntities.Tiles.Platforms
         {
             int thisX = this.HitBox.X, thisY = this.HitBox.Y;
             int thisWidth = this.HitBox.Width, thisHeight = this.HitBox.Height;
-            int bipOperatorWidth = Properties.Resources.keen6_bip_platform_down.Width;
+            int bipOperatorWidth = SpriteSheet.SpriteSheet.BipPlatformOperatorDown.Width;
             int x = thisX + (thisWidth / 2) - bipOperatorWidth / 2;//center the operator
             int y = this.HitBox.Bottom - (thisHeight / 2) + 1; //underneath the bottom of platform
             Point location = new Point(x, y);

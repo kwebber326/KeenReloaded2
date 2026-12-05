@@ -26,7 +26,7 @@ namespace KeenReloaded2.Framework.GameEntities.Tiles.Platforms
 
         protected void SetSprite()
         {
-            _image = Properties.Resources.keen5_pipe_platform;
+            _image = SpriteSheet.SpriteSheet.Keen5PipePlatform;
         }
 
         public override CollisionType CollisionType => CollisionType.PLATFORM;

@@ -44,14 +44,14 @@ namespace KeenReloaded2.Framework.GameEntities.Tiles.Platforms
         private void AddArmLengths()
         {
             this.ArmLengths = new List<LocatedImage>();
-            int addedHeight = Properties.Resources.keen6_claw_platform_arm.Height;
+            int addedHeight = SpriteSheet.SpriteSheet.Keen6ClawPlatformArm.Height;
             int totalHeight = _image.Height + (addedHeight * _addedLengths);
             Rectangle totalArea = new Rectangle(0, 0, _image.Width, totalHeight);
             for (int i = 0; i < _addedLengths; i++)
             {
                 int offsetY = i * ARM_LENGTH;
                 LocatedImage p = new LocatedImage();
-                p.Image = Properties.Resources.keen6_claw_platform_arm;
+                p.Image = SpriteSheet.SpriteSheet.Keen6ClawPlatformArm;
                 int x = ARM_HORIZONTAL_OFFSET;
                 int y = _image.Height + offsetY;
                 p.Location = new Point(x, y);
@@ -64,7 +64,7 @@ namespace KeenReloaded2.Framework.GameEntities.Tiles.Platforms
 
         protected void SetSprite()
         {
-            _image = Properties.Resources.keen6_claw_platform;
+            _image = SpriteSheet.SpriteSheet.Keen6ClawPlatform;
             _initialImageName = nameof(Properties.Resources.keen6_claw_platform);
         }
 

@@ -67,7 +67,7 @@ namespace KeenReloaded2.Framework.GameEntities.Tiles.InteractiveTiles
                 _keen = GetClosestAlivePlayer();
                 if (_keen != null)
                 {
-                    _sprite = Properties.Resources.keen5_destructible_glass_tile_destroyed;
+                    _sprite = SpriteSheet.SpriteSheet.Keen5DestructibleGlassTileDestroyed;
                     this.PublishSoundPlayEvent(
                         GeneralGameConstants.Sounds.GLASS_BREAK);
                     _performedAction = true;

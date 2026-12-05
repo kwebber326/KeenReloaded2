@@ -82,7 +82,7 @@ namespace KeenReloaded2.Framework.GameEntities.Tiles.InteractiveTiles
 
         public int ZIndex => 201;
 
-        public Image Image => Properties.Resources.keen5_omegamatic_first_machine_crossbar;
+        public Image Image => SpriteSheet.SpriteSheet.Keen5OmegamaticFirstMachineCrossbar;
 
         public Point Location => new Point(HorizontalOffset, VerticalOffset);
 

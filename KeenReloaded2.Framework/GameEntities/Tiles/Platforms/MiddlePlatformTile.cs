@@ -33,30 +33,30 @@ namespace KeenReloaded2.Framework.GameEntities.Tiles
             switch (_biome)
             {
                 case Biomes.BIOME_KEEN4_CAVE:
-                    _image = Properties.Resources.keen4_cave_platform_middle;
+                    _image = SpriteSheet.SpriteSheet.Keen4CavePlatformMiddle;
                     break;
                 case Biomes.BIOME_KEEN4_FOREST:
                 case Biomes.BIOME_KEEN4_PYRAMID:
-                    _image = Properties.Resources.keen4_forest_platform_middle;
+                    _image = SpriteSheet.SpriteSheet.Keen4ForestPlatformMiddle;
                     break;
                 case Biomes.BIOME_KEEN4_MIRAGE:
-                    _image = Properties.Resources.keen4_mirage_platform_middle;
+                    _image = SpriteSheet.SpriteSheet.Keen4MiragePlatformMiddle;
                     break;
                 case Biomes.BIOME_KEEN5_BLACK:
-                    _image = Properties.Resources.keen5_platform_blue_middle;
+                    _image = SpriteSheet.SpriteSheet.Keen5PlatformBlueMiddle;
                     break;
                 case Biomes.BIOME_KEEN5_GREEN:
-                    _image = Properties.Resources.keen5_platform_green_middle;
+                    _image = SpriteSheet.SpriteSheet.Keen5PlatformGreenMiddle;
                     break;
                 case Biomes.BIOME_KEEN5_RED:
-                    _image = Properties.Resources.keen5_platform_red_middle;
+                    _image = SpriteSheet.SpriteSheet.Keen5PlatformRedMiddle;
                     break;
                 case Biomes.BIOME_KEEN6_DOME:
                 case Biomes.BIOME_KEEN6_FOREST:
-                    _image = Properties.Resources.keen6_dome_platform_middle;
+                    _image = SpriteSheet.SpriteSheet.Keen6DomePlatformMiddle;
                     break;
                 case Biomes.BIOME_KEEN6_INDUSTRIAL:
-                    _image = Properties.Resources.keen6_industrial_platform_middle;
+                    _image = SpriteSheet.SpriteSheet.Keen6IndustrialPlatformMiddle;
                     break;
             }
             if (_image != null)

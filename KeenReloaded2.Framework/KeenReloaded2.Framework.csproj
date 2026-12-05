@@ -375,6 +375,7 @@
     <Compile Include="ReferenceDataClasses\AnimationDictionary.cs" />
     <Compile Include="ReferenceDataClasses\Biomes.cs" />
     <Compile Include="ReferenceDataClasses\Enemies.cs" />
+    <Compile Include="SpriteSheet\ImageCache.cs" />
     <Compile Include="SpriteSheet\SpriteSheet.cs" />
   </ItemGroup>
   <ItemGroup>

@@ -53,7 +53,7 @@ namespace KeenReloaded2.Framework.GameEntities.Tiles.Platforms
         {
             if (!_isActive)
             {
-                _image = Properties.Resources.keen4_platform_stationary;
+                _image = SpriteSheet.SpriteSheet.Keen4PlatformStationary;
                 return;
             }
             if (this.IsLeftDirection(_direction))
@@ -69,7 +69,7 @@ namespace KeenReloaded2.Framework.GameEntities.Tiles.Platforms
             }
             else
             {
-                _image = Properties.Resources.keen4_platform_stationary;
+                _image = SpriteSheet.SpriteSheet.Keen4PlatformStationary;
             }
         }
 
@@ -96,7 +96,7 @@ namespace KeenReloaded2.Framework.GameEntities.Tiles.Platforms
             }
             else
             {
-                _image = Properties.Resources.keen4_platform_stationary;
+                _image = SpriteSheet.SpriteSheet.Keen4PlatformStationary;
             }
         }
 

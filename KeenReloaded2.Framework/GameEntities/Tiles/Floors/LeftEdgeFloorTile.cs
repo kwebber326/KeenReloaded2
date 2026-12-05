@@ -47,34 +47,34 @@ namespace KeenReloaded2.Framework.GameEntities.Tiles
             switch (_biome)
             {
                 case Biomes.BIOME_KEEN4_CAVE:
-                    _image = Properties.Resources.keen4_cave_air_floor_edge_left;
+                    _image = SpriteSheet.SpriteSheet.Keen4CaveAirFloorEdgeLeft;
                     break;
                 case Biomes.BIOME_KEEN4_FOREST:
-                    _image = Properties.Resources.keen4_forest_floor_edge_left;
+                    _image = SpriteSheet.SpriteSheet.Keen4ForestFloorEdgeLeft;
                     break;
                 case Biomes.BIOME_KEEN4_PYRAMID:
-                    _image = Properties.Resources.keen4_pyramid_floor_edge_left;
+                    _image = SpriteSheet.SpriteSheet.Keen4PyramidFloorEdgeLeft;
                     break;
                 case Biomes.BIOME_KEEN4_MIRAGE:
-                    _image = Properties.Resources.keen4_mirage_floor_edge_left;
+                    _image = SpriteSheet.SpriteSheet.Keen4MirageFloorEdgeLeft;
                     break;
                 case Biomes.BIOME_KEEN5_BLACK:
-                    _image = Properties.Resources.keen5_floor_black_floor_edge_left;
+                    _image = SpriteSheet.SpriteSheet.Keen5BlackFloorEdgeLeft;
                     break;
                 case Biomes.BIOME_KEEN5_GREEN:
-                    _image = Properties.Resources.keen5_floor_green_edge_left;
+                    _image = SpriteSheet.SpriteSheet.Keen5GreenFloorEdgeLeft;
                     break;
                 case Biomes.BIOME_KEEN5_RED:
-                    _image = Properties.Resources.keen5_floor_red_edge_left;
+                    _image = SpriteSheet.SpriteSheet.Keen5RedFloorEdgeLeft;
                     break;
                 case Biomes.BIOME_KEEN6_DOME:
-                    _image = Properties.Resources.keen6_dome_floor_edge_left;
+                    _image = SpriteSheet.SpriteSheet.Keen6DomeFloorEdgeLeft;
                     break;
                 case Biomes.BIOME_KEEN6_FOREST:
-                    _image = Properties.Resources.keen6_forest_floor_edge_left;
+                    _image = SpriteSheet.SpriteSheet.Keen6ForestFloorEdgeLeft;
                     break;
                 case Biomes.BIOME_KEEN6_INDUSTRIAL:
-                    _image = Properties.Resources.keen6_industrial_floor_edge_left;
+                    _image = SpriteSheet.SpriteSheet.Keen6IndustrialFloorEdgeLeft;
                     break;
             }
             if (_image != null)

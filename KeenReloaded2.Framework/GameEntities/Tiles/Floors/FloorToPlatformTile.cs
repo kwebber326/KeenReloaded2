@@ -59,15 +59,15 @@ namespace KeenReloaded2.Framework.GameEntities.Tiles.Floors
             {
                 case Biomes.BIOME_KEEN4_MIRAGE:
                 default:
-                    _sprite = Properties.Resources.keen4_mirage_floor_to_platform_left;
+                    _sprite = SpriteSheet.SpriteSheet.Keen4MirageFloorToPlatformLeft;
                     _initialImageName = nameof(Properties.Resources.keen4_mirage_floor_to_platform_left);
                     break;
                 case Biomes.BIOME_KEEN5_BLACK:
-                    _sprite = Properties.Resources.keen5_black_floor_to_platform_left;
+                    _sprite = SpriteSheet.SpriteSheet.Keen5BlackFloorToPlatformLeft;
                     _initialImageName = nameof(Properties.Resources.keen5_black_floor_to_platform_left);
                     break;
                 case Biomes.BIOME_KEEN5_RED:
-                    _sprite = Properties.Resources.keen5_red_floor_to_platform_left;
+                    _sprite = SpriteSheet.SpriteSheet.Keen5RedFloorToPlatformLeft;
                     _initialImageName = nameof(Properties.Resources.keen5_red_floor_to_platform_left);
                     break;
                     

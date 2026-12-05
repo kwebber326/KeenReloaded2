@@ -65,8 +65,8 @@ namespace KeenReloaded2.Framework.GameEntities.Tiles.Platforms
         protected override void SetImageFromBiome()
         {
             _image = _isActive 
-                ? Properties.Resources.keen4_removable_platform 
-                : Properties.Resources.keen4_removable_platform_inactive;
+                ? SpriteSheet.SpriteSheet.Keen4RemovablePlatform 
+                : SpriteSheet.SpriteSheet.Keen4RemovablePlatformInactive;
             if (_image != null)
                 _image = CommonGameFunctions.DrawImage(_area, _image);
         }

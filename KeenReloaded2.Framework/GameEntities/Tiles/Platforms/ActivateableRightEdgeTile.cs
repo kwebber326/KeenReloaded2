@@ -60,39 +60,39 @@ namespace KeenReloaded2.Framework.GameEntities.Tiles.Platforms
                 case Biomes.BIOME_KEEN4_FOREST:
                 case Biomes.BIOME_KEEN4_MIRAGE:
                     _image = _isActive
-                        ? Properties.Resources.keen4_removable_platform_right_edge_filled
-                        : Properties.Resources.keen4_removable_platform_right_edge;
+                        ? SpriteSheet.SpriteSheet.Keen4RemovablePlatformRightEdgeFilled
+                        : SpriteSheet.SpriteSheet.Keen4RemovablePlatformRightEdge;
                     break;
                 case Biomes.BIOME_KEEN4_PYRAMID:
                     _image = _isActive
-                        ? Properties.Resources.keen4_removable_platform_right_edge_filled_pyramid
-                        : Properties.Resources.keen4_removable_platform_right_edge_pyramid;
+                        ? SpriteSheet.SpriteSheet.Keen4RemovablePlatformRightEdgeFilledPyramid
+                        : SpriteSheet.SpriteSheet.Keen4RemovablePlatformRightEdgePyramid;
                     break;
                 case Biomes.BIOME_KEEN5_BLACK:
                     _image = _isActive
-                         ? Properties.Resources.keen5_removable_platform_right_edge_filled_black
-                         : Properties.Resources.keen5_removable_platform_right_edge_black;
+                         ? SpriteSheet.SpriteSheet.Keen5RemovablePlatformRightEdgeFilledBlack
+                         : SpriteSheet.SpriteSheet.Keen5RemovablePlatformRightEdgeBlack;
                     break;
                 case Biomes.BIOME_KEEN5_GREEN:
                     _image = _isActive
-                         ? Properties.Resources.keen5_removable_platform_right_edge_filled_green
-                         : Properties.Resources.keen5_removable_platform_right_edge_green;
+                         ? SpriteSheet.SpriteSheet.Keen5RemovablePlatformRightEdgeFilledGreen
+                         : SpriteSheet.SpriteSheet.Keen5RemovablePlatformRightEdgeGreen;
                     break;
                 case Biomes.BIOME_KEEN5_RED:
                     _image = _isActive
-                         ? Properties.Resources.keen5_removable_platform_right_edge_filled_red
-                         : Properties.Resources.keen5_removable_platform_right_edge_red;
+                         ? SpriteSheet.SpriteSheet.Keen5RemovablePlatformRightEdgeFilledRed
+                         : SpriteSheet.SpriteSheet.Keen5RemovablePlatformRightEdgeRed;
                     break;
                 case Biomes.BIOME_KEEN6_DOME:
                     _image = _isActive
-                        ? Properties.Resources.keen6_removable_platform_right_edge_filled_dome
-                        : Properties.Resources.keen6_removable_platform_right_edge_dome;
+                        ? SpriteSheet.SpriteSheet.Keen6RemovablePlatformRightEdgeFilledDome
+                        : SpriteSheet.SpriteSheet.Keen6RemovablePlatformRightEdgeDome;
                     break;
                 case Biomes.BIOME_KEEN6_FOREST:
                 case Biomes.BIOME_KEEN6_INDUSTRIAL:
                     _image = _isActive
-                        ? Properties.Resources.keen6_removable_platform_forest_right_edge_filled
-                        : Properties.Resources.keen6_removable_platform_forest_right_edge;
+                        ? SpriteSheet.SpriteSheet.Keen6RemovablePlatformForestRightEdgeFilled
+                        : SpriteSheet.SpriteSheet.Keen6RemovablePlatformForestRightEdge;
                     break;
             }
             if (_image != null)

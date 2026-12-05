@@ -47,30 +47,30 @@ namespace KeenReloaded2.Framework.GameEntities.Tiles
             switch (_biome)
             {
                 case Biomes.BIOME_KEEN4_CAVE:
-                    _image = Properties.Resources.keen4_cave_platform_right_edge;
+                    _image = SpriteSheet.SpriteSheet.Keen4CavePlatformRightEdge;
                     break;
                 case Biomes.BIOME_KEEN4_FOREST:
                 case Biomes.BIOME_KEEN4_PYRAMID:
-                    _image = Properties.Resources.keen4_forest_platform_right_edge;
+                    _image = SpriteSheet.SpriteSheet.Keen4ForestPlatformRightEdge;
                     break;
                 case Biomes.BIOME_KEEN4_MIRAGE:
-                    _image = Properties.Resources.keen4_mirage_platform_right_edge;
+                    _image = SpriteSheet.SpriteSheet.Keen4MiragePlatformRightEdge;
                     break;
                 case Biomes.BIOME_KEEN5_BLACK:
-                    _image = Properties.Resources.keen5_platform_blue_edge_right;
+                    _image = SpriteSheet.SpriteSheet.Keen5PlatformBlueEdgeRight;
                     break;
                 case Biomes.BIOME_KEEN5_GREEN:
-                    _image = Properties.Resources.keen5_platform_green_edge_right;
+                    _image = SpriteSheet.SpriteSheet.Keen5PlatformGreenEdgeRight;
                     break;
                 case Biomes.BIOME_KEEN5_RED:
-                    _image = Properties.Resources.keen5_platform_red_edge_right;
+                    _image = SpriteSheet.SpriteSheet.Keen5PlatformRedEdgeRight;
                     break;
                 case Biomes.BIOME_KEEN6_DOME:
                 case Biomes.BIOME_KEEN6_FOREST:
-                    _image = Properties.Resources.keen6_dome_platform_edge_right;
+                    _image = SpriteSheet.SpriteSheet.Keen6DomePlatformEdgeRight;
                     break;
                 case Biomes.BIOME_KEEN6_INDUSTRIAL:
-                    _image = Properties.Resources.keen6_industrial_platform_right_edge;
+                    _image = SpriteSheet.SpriteSheet.Keen6IndustrialPlatformRightEdge;
                     break;
             }
             if (_image != null)

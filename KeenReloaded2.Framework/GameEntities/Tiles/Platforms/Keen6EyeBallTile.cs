@@ -28,7 +28,7 @@ namespace KeenReloaded2.Framework.GameEntities.Tiles.Platforms
 
         private void Initialize()
         {
-            _image = Properties.Resources.keen6_eyeball_platform;
+            _image = SpriteSheet.SpriteSheet.Keen6EyeballPlatform;
             _initialImageName = nameof(Properties.Resources.keen6_eyeball_platform);
         }
     }
