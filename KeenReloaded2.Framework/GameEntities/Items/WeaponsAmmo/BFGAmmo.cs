@@ -18,16 +18,9 @@ namespace KeenReloaded2.Framework.GameEntities.Items.WeaponsAmmo
 
         protected override void Initialize()
         {
-            this.SpriteList = new Image[]
-            {
-                Properties.Resources.BFG1,
-                Properties.Resources.BFG2
-            };
+            this.SpriteList = SpriteSheet.SpriteSheet.BFGAmmoImages;
 
-            this.AcquiredSpriteList = new Image[]
-            {
-                Properties.Resources.BFG_acquired
-            };
+            this.AcquiredSpriteList = SpriteSheet.SpriteSheet.BFGAmmoAcquiredImages;
             _sprite = this.SpriteList.FirstOrDefault();
         }
     }

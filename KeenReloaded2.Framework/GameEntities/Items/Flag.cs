@@ -191,7 +191,7 @@ namespace KeenReloaded2.Framework.GameEntities.Items
             var colorImages = SpriteSheet.SpriteSheet.CTFColors;
             var image = colorImages[(int)_color];
             this.SpriteList = new Image[] { image };
-            this.AcquiredSpriteList = new Image[] { Properties.Resources.Flag_Acquired };
+            this.AcquiredSpriteList = new Image[] { SpriteSheet.SpriteSheet.FlagAcquired };
             _sprite = image;
             _originalLocation = new Point(this.HitBox.X, this.HitBox.Y);
         }

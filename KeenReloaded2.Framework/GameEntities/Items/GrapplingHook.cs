@@ -27,7 +27,7 @@ namespace KeenReloaded2.Framework.GameEntities.Items
 
         public int ZIndex => _zIndex;
 
-        public Image Image => Properties.Resources.keen6_grappling_hook;
+        public Image Image => SpriteSheet.SpriteSheet.Keen6GrapplingHookIdle;
 
         public Point Location => this.HitBox.Location;
 

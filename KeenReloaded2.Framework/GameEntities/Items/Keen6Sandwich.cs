@@ -27,7 +27,7 @@ namespace KeenReloaded2.Framework.GameEntities.Items
 
         public int ZIndex => _zIndex;
 
-        public Image Image => Properties.Resources.keen6_sandwich;
+        public Image Image => SpriteSheet.SpriteSheet.Keen6SandwichIdle;
 
         public Point Location => this.HitBox.Location;
 

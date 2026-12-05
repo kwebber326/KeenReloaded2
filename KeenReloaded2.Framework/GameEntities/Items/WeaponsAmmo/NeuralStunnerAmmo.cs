@@ -22,17 +22,10 @@ namespace KeenReloaded2.Framework.GameEntities.Items.WeaponsAmmo
 
         protected virtual void Initialize()
         {
-            this.SpriteList = new Image[]
-            {
-                Properties.Resources.neural_stunner1,
-                Properties.Resources.neural_stunner2
-            };
+            this.SpriteList = SpriteSheet.SpriteSheet.NeuralStunnerAmmoImages;
 
-            this.AcquiredSpriteList = new Image[]
-            {
-                Properties.Resources.neural_stunner_acquired
-            };
-            _sprite = Properties.Resources.neural_stunner1;
+            this.AcquiredSpriteList = SpriteSheet.SpriteSheet.NeuralStunnerAmmoAcquiredImages;
+            _sprite = SpriteSheet.SpriteSheet.NeuralStunnerAmmoImages[0];
         }
 
         public int AmmoAmount

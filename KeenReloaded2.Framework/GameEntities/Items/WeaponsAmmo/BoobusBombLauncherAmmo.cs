@@ -17,17 +17,10 @@ namespace KeenReloaded2.Framework.GameEntities.Items.WeaponsAmmo
         }
         protected override void Initialize()
         {
-            this.SpriteList = new Image[]
-            {
-                Properties.Resources.keen_dreams_boobus_bomb1,
-                Properties.Resources.keen_dreams_boobus_bomb2
-            };
+            this.SpriteList = SpriteSheet.SpriteSheet.BoobusBombShotFlashImages;
 
-            this.AcquiredSpriteList = new Image[]
-            {
-                Properties.Resources.keen_dreams_boobus_bomb_acquired
-            };
-            _sprite = Properties.Resources.keen_dreams_boobus_bomb2;
+            this.AcquiredSpriteList = SpriteSheet.SpriteSheet.BoobusBombLauncherAmmoAcquiredImages;
+            _sprite = SpriteSheet.SpriteSheet.BoobusBombShotFlashImages[1];
         }
     }
 }

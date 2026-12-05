@@ -18,17 +18,10 @@ namespace KeenReloaded2.Framework.GameEntities.Items.WeaponsAmmo
 
         protected override void Initialize()
         {
-            this.SpriteList = new Image[]
-            {
-                Properties.Resources.neural_stunner_railgun1,
-                Properties.Resources.neural_stunner_railgun2
-            };
+            this.SpriteList = SpriteSheet.SpriteSheet.RailgunNeuralStunnerAmmoImages;
 
-            this.AcquiredSpriteList = new Image[]
-            {
-                Properties.Resources.neural_stunner_railgun_acquired
-            };
-            _sprite = Properties.Resources.neural_stunner_railgun1;
+            this.AcquiredSpriteList = SpriteSheet.SpriteSheet.RailgunNeuralStunnerAmmoAcquiredImages;
+            _sprite = SpriteSheet.SpriteSheet.RailgunNeuralStunnerAmmoImages[0];
         }
     }
 }

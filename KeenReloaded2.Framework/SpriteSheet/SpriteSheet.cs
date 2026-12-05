@@ -892,6 +892,401 @@ namespace KeenReloaded2.Framework.SpriteSheet
 
         #endregion
 
+        #region Weapon Ammo
+
+        #region BFG Ammo
+
+        private static Image[] _bfgAmmoImages;
+
+        public static Image[] BFGAmmoImages
+        {
+            get
+            {
+                if (_bfgAmmoImages == null)
+                {
+                    _bfgAmmoImages = new Image[]
+                    {
+                        Properties.Resources.BFG1,
+                        Properties.Resources.BFG2
+                    };
+                }
+                return _bfgAmmoImages;
+            }
+        }
+
+        private static Image[] _bfgAmmoAcquiredImages;
+
+        public static Image[] BFGAmmoAcquiredImages
+        {
+            get
+            {
+                if (_bfgAmmoAcquiredImages == null)
+                {
+                    _bfgAmmoAcquiredImages = new Image[]
+                    {
+                        Properties.Resources.BFG_acquired
+                    };
+                }
+                return _bfgAmmoAcquiredImages;
+            }
+        }
+
+        #endregion
+
+        #region Boobus Bomb Launcher Ammo
+
+        private static Image[] _boobusBombLauncherAmmoAcquiredImages;
+
+        public static Image[] BoobusBombLauncherAmmoAcquiredImages
+        {
+            get
+            {
+                if (_boobusBombLauncherAmmoAcquiredImages == null)
+                {
+                    _boobusBombLauncherAmmoAcquiredImages = new Image[]
+                    {
+                        Properties.Resources.keen_dreams_boobus_bomb_acquired
+                    };
+                }
+                return _boobusBombLauncherAmmoAcquiredImages;
+            }
+        }
+
+        #endregion
+
+        #region Neural Stunner Ammo
+
+        private static Image[] _neuralStunnerAmmoImages;
+
+        public static Image[] NeuralStunnerAmmoImages
+        {
+            get
+            {
+                if (_neuralStunnerAmmoImages == null)
+                {
+                    _neuralStunnerAmmoImages = new Image[]
+                    {
+                        Properties.Resources.neural_stunner1,
+                        Properties.Resources.neural_stunner2
+                    };
+                }
+                return _neuralStunnerAmmoImages;
+            }
+        }
+
+        private static Image[] _neuralStunnerAmmoAcquiredImages;
+
+        public static Image[] NeuralStunnerAmmoAcquiredImages
+        {
+            get
+            {
+                if (_neuralStunnerAmmoAcquiredImages == null)
+                {
+                    _neuralStunnerAmmoAcquiredImages = new Image[]
+                    {
+                        Properties.Resources.neural_stunner_acquired
+                    };
+                }
+                return _neuralStunnerAmmoAcquiredImages;
+            }
+        }
+
+        #endregion
+
+        #region Railgun Neural Stunner Ammo
+
+        private static Image[] _railgunNeuralStunnerAmmoImages;
+
+        public static Image[] RailgunNeuralStunnerAmmoImages
+        {
+            get
+            {
+                if (_railgunNeuralStunnerAmmoImages == null)
+                {
+                    _railgunNeuralStunnerAmmoImages = new Image[]
+                    {
+                        Properties.Resources.neural_stunner_railgun1,
+                        Properties.Resources.neural_stunner_railgun2
+                    };
+                }
+                return _railgunNeuralStunnerAmmoImages;
+            }
+        }
+
+        private static Image[] _railgunNeuralStunnerAmmoAcquiredImages;
+
+        public static Image[] RailgunNeuralStunnerAmmoAcquiredImages
+        {
+            get
+            {
+                if (_railgunNeuralStunnerAmmoAcquiredImages == null)
+                {
+                    _railgunNeuralStunnerAmmoAcquiredImages = new Image[]
+                    {
+                        Properties.Resources.neural_stunner_railgun_acquired
+                    };
+                }
+                return _railgunNeuralStunnerAmmoAcquiredImages;
+            }
+        }
+
+        #endregion
+
+        #region RPG Neural Stunner Ammo
+
+        private static Image[] _rpgNeuralStunnerAmmoImages;
+
+        public static Image[] RPGNeuralStunnerAmmoImages
+        {
+            get
+            {
+                if (_rpgNeuralStunnerAmmoImages == null)
+                {
+                    _rpgNeuralStunnerAmmoImages = new Image[]
+                    {
+                        Properties.Resources.neural_stunner_rocket_launcher1,
+                        Properties.Resources.neural_stunner_rocket_launcher2
+                    };
+                }
+                return _rpgNeuralStunnerAmmoImages;
+            }
+        }
+
+        private static Image[] _rpgNeuralStunnerAmmoAcquiredImages;
+
+        public static Image[] RPGNeuralStunnerAmmoAcquiredImages
+        {
+            get
+            {
+                if (_rpgNeuralStunnerAmmoAcquiredImages == null)
+                {
+                    _rpgNeuralStunnerAmmoAcquiredImages = new Image[]
+                    {
+                        Properties.Resources.neural_stunner_rocket_launcher_acquired
+                    };
+                }
+                return _rpgNeuralStunnerAmmoAcquiredImages;
+            }
+        }
+
+        #endregion
+
+        #region Shotgun Neural Stunner Ammo
+
+        private static Image[] _shotgunNeuralStunnerAmmoImages;
+
+        public static Image[] ShotgunNeuralStunnerAmmoImages
+        {
+            get
+            {
+                if (_shotgunNeuralStunnerAmmoImages == null)
+                {
+                    _shotgunNeuralStunnerAmmoImages = new Image[]
+                    {
+                        Properties.Resources.neural_stunner_shotgun,
+                        Properties.Resources.neural_stunner_shotgun2
+                    };
+                }
+                return _shotgunNeuralStunnerAmmoImages;
+            }
+        }
+
+        private static Image[] _shotgunNeuralStunnerAmmoAcquiredImages;
+
+        public static Image[] ShotgunNeuralStunnerAmmoAcquiredImages
+        {
+            get
+            {
+                if (_shotgunNeuralStunnerAmmoAcquiredImages == null)
+                {
+                    _shotgunNeuralStunnerAmmoAcquiredImages = new Image[]
+                    {
+                        Properties.Resources.neural_stunner_shotgun_acquired
+                    };
+                }
+                return _shotgunNeuralStunnerAmmoAcquiredImages;
+            }
+        }
+
+        #endregion
+
+        #region SMG Neural Stunner Ammo
+
+        private static Image[] _smgNeuralStunnerAmmoImages;
+
+        public static Image[] SMGNeuralStunnerAmmoImages
+        {
+            get
+            {
+                if (_smgNeuralStunnerAmmoImages == null)
+                {
+                    _smgNeuralStunnerAmmoImages = new Image[]
+                    {
+                        Properties.Resources.neural_stunner_smg_1,
+                        Properties.Resources.neural_stunner_smg_2
+                    };
+                }
+                return _smgNeuralStunnerAmmoImages;
+            }
+        }
+
+        private static Image[] _smgNeuralStunnerAmmoAcquiredImages;
+
+        public static Image[] SMGNeuralStunnerAmmoAcquiredImages
+        {
+            get
+            {
+                if (_smgNeuralStunnerAmmoAcquiredImages == null)
+                {
+                    _smgNeuralStunnerAmmoAcquiredImages = new Image[]
+                    {
+                        Properties.Resources.neural_stunner_smg_acquired
+                    };
+                }
+                return _smgNeuralStunnerAmmoAcquiredImages;
+            }
+        }
+
+        #endregion
+
+        #region Snake Gun Ammo
+
+        private static Image[] _snakeGunAmmoImages;
+
+        public static Image[] SnakeGunAmmoImages
+        {
+            get
+            {
+                if (_snakeGunAmmoImages == null)
+                {
+                    _snakeGunAmmoImages = new Image[]
+                    {
+                        Properties.Resources.snake_gun1,
+                        Properties.Resources.snake_gun2
+                    };
+                }
+                return _snakeGunAmmoImages;
+            }
+        }
+
+        private static Image[] _snakeGunAmmoAcquiredImages;
+
+        public static Image[] SnakeGunAmmoAcquiredImages
+        {
+            get
+            {
+                if (_snakeGunAmmoAcquiredImages == null)
+                {
+                    _snakeGunAmmoAcquiredImages = new Image[]
+                    {
+                        Properties.Resources.snake_gun_acquired
+                    };
+                }
+                return _snakeGunAmmoAcquiredImages;
+            }
+        }
+
+        #endregion
+
+        #endregion
+
+        #region Special Items
+
+        #region Keen 4 Swimsuit
+
+        private static Image _keen4SwimsuitIdle;
+
+        public static Image Keen4SwimsuitIdle
+        {
+            get
+            {
+                if (_keen4SwimsuitIdle == null)
+                {
+                    _keen4SwimsuitIdle = Properties.Resources.keen4_swimsuit;
+                }
+                return _keen4SwimsuitIdle;
+            }
+        }
+
+        #endregion
+
+        #region Keen 6 Grappling Hook
+
+        private static Image _keen6GrapplingHookIdle;
+
+        public static Image Keen6GrapplingHookIdle
+        {
+            get
+            {
+                if (_keen6GrapplingHookIdle == null)
+                {
+                    _keen6GrapplingHookIdle = Properties.Resources.keen6_grappling_hook;
+                }
+                return _keen6GrapplingHookIdle;
+            }
+        }
+
+        #endregion
+
+        #region Keen 6 Rocket Card
+
+        private static Image _keen6RocketCardIdle;
+
+        public static Image Keen6RocketCardIdle
+        {
+            get
+            {
+                if (_keen6RocketCardIdle == null)
+                {
+                    _keen6RocketCardIdle = Properties.Resources.keen6_rocket_card;
+                }
+                return _keen6RocketCardIdle;
+            }
+        }
+
+        #endregion
+
+        #region Keen 6 Sandwich
+
+        private static Image _keen6SandwichIdle;
+
+        public static Image Keen6SandwichIdle
+        {
+            get
+            {
+                if (_keen6SandwichIdle == null)
+                {
+                    _keen6SandwichIdle = Properties.Resources.keen6_sandwich;
+                }
+                return _keen6SandwichIdle;
+            }
+        }
+
+        #endregion
+
+        #region Shield
+
+        private static Image[] _shieldImages;
+
+        public static Image[] ShieldImages
+        {
+            get
+            {
+                if (_shieldImages == null)
+                {
+                    _shieldImages = new Image[]
+                    {
+                        Properties.Resources.Shield
+                    };
+                }
+                return _shieldImages;
+            }
+        }
+
+        #endregion
+
+        #endregion
+
         #region extra lives
         private static Image[] _keen4LifeWaterFlaskImages;
 
@@ -986,6 +1381,8 @@ namespace KeenReloaded2.Framework.SpriteSheet
         #endregion
 
         #region CTF Game Mode
+
+        public static readonly Image FlagAcquired = Properties.Resources.Flag_Acquired;
 
         private static Image[] _ctfColors;
 
@@ -5648,15 +6045,15 @@ namespace KeenReloaded2.Framework.SpriteSheet
 
         #region BFG Projectile
 
-        private static Image[] _bFGProjectileShotImages;
+        private static Image[] _bfgProjectileShotImages;
 
         public static Image[] BFGProjectileShotImages
         {
             get
             {
-                if (_bFGProjectileShotImages == null)
+                if (_bfgProjectileShotImages == null)
                 {
-                    _bFGProjectileShotImages = new Image[]
+                    _bfgProjectileShotImages = new Image[]
                     {
                         Properties.Resources.BFG_shot1,
                         Properties.Resources.BFG_shot2,
@@ -5664,7 +6061,7 @@ namespace KeenReloaded2.Framework.SpriteSheet
                         Properties.Resources.BFG_shot4
                     };
                 }
-                return _bFGProjectileShotImages;
+                return _bfgProjectileShotImages;
             }
         }
 

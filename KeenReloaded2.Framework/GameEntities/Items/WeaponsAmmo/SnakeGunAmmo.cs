@@ -17,16 +17,9 @@ namespace KeenReloaded2.Framework.GameEntities.Items.WeaponsAmmo
 
         protected override void Initialize()
         {
-            this.SpriteList = new Image[]
-            {
-                Properties.Resources.snake_gun1,
-                Properties.Resources.snake_gun2
-            };
+            this.SpriteList = SpriteSheet.SpriteSheet.SnakeGunAmmoImages;
 
-            this.AcquiredSpriteList = new Image[]
-            {
-                Properties.Resources.snake_gun_acquired
-            };
+            this.AcquiredSpriteList = SpriteSheet.SpriteSheet.SnakeGunAmmoAcquiredImages;
             _sprite = this.SpriteList.FirstOrDefault();
         }
     }

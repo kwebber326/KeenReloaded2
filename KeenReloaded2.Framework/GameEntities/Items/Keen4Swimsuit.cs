@@ -27,7 +27,7 @@ namespace KeenReloaded2.Framework.GameEntities.Items
 
         public int ZIndex => _zIndex;
 
-        public Image Image => Properties.Resources.keen4_swimsuit;
+        public Image Image => SpriteSheet.SpriteSheet.Keen4SwimsuitIdle;
 
         public Point Location => this.HitBox.Location;
 

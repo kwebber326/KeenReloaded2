@@ -40,32 +40,15 @@ namespace KeenReloaded2.Framework.GameEntities.Items
         {
             _canSteal = true;
             _moveUp = false;
-            this.AcquiredSpriteList = new Image[]
-            {
-                Properties.Resources.keen6_viva_acquired1,
-                Properties.Resources.keen6_viva_acquired2,
-                Properties.Resources.keen6_viva_acquired3,
-                Properties.Resources.keen6_viva_acquired4
-            };
+            this.AcquiredSpriteList = SpriteSheet.SpriteSheet.VivaAcquired;
 
             if (_perch)
             {
-                this.SpriteList = new Image[]
-                {
-                    Properties.Resources.keen6_viva_perched1,
-                    Properties.Resources.keen6_viva_perched2,
-                    Properties.Resources.keen6_viva_perched3,
-                    Properties.Resources.keen6_viva_perched4
-                };
+                this.SpriteList = SpriteSheet.SpriteSheet.VivaPerched;
             }
             else
             {
-                this.SpriteList = new Image[]
-                {
-                    Properties.Resources.keen6_viva_flying1,
-                    Properties.Resources.keen6_viva_flying2,
-                    Properties.Resources.keen6_viva_flying3
-                };
+                this.SpriteList = SpriteSheet.SpriteSheet.VivaFlying;
             }
             this.Image = this.SpriteList[0];
         }

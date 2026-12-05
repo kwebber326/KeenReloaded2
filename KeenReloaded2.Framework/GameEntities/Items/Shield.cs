@@ -34,7 +34,7 @@ namespace KeenReloaded2.Framework.GameEntities.Items
             : base(area, imageName, grid, zIndex)
         {
 
-            this.SpriteList = new Image[] { Properties.Resources.Shield };
+            this.SpriteList = SpriteSheet.SpriteSheet.ShieldImages;
             _duration = duration;
            _sprite = this.SpriteList[0];
         }
@@ -98,7 +98,7 @@ namespace KeenReloaded2.Framework.GameEntities.Items
         {
             if (this.IsAcquired && _isActive)
             {
-                _sprite = Properties.Resources.Shield;
+                _sprite = SpriteSheet.SpriteSheet.ShieldImages[0];
                 if (++_currentShieldDepletionDelayTick == SHIELD_DEPLETION_DELAY)
                 {
                     _currentShieldDepletionDelayTick = 0;
