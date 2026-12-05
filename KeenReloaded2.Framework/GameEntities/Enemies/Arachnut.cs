@@ -6,12 +6,9 @@ using KeenReloaded2.Framework.GameEntities.Players;
 using KeenReloaded2.Framework.GameEntities.Projectiles;
 using KeenReloaded2.Framework.Interfaces;
 using KeenReloaded2.Utilities;
-using System;
 using System.Collections.Generic;
 using System.Drawing;
 using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace KeenReloaded2.Framework.GameEntities.Enemies
 {
@@ -21,7 +18,6 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
         public static readonly int STAND_WIDTH = 80;
         public static readonly int STAND_HEIGHT = 80;
         private readonly int _zIndex;
-        private Size _standSize = new Size(80, 80);
         private Enums.MoveState _moveState;
         private Enums.Direction _direction;
 
@@ -42,13 +38,8 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
 
         private CommanderKeen _keen;
 
-        private Image[] _runImages = new Image[]
-        {
-            Properties.Resources.keen4_arachnut1,
-            Properties.Resources.keen4_arachnut2,
-            Properties.Resources.keen4_arachnut3,
-            Properties.Resources.keen4_arachnut4
-        };
+        private Image[] _runImages = SpriteSheet.SpriteSheet.ArachnutMoveImages;
+
         private const int VELOCITY = 17;
         private bool _isLayingDown;
 
@@ -63,7 +54,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
         private void Initialize()
         {
             _direction = Enums.Direction.RIGHT;
-            _sprite = Properties.Resources.keen4_arachnut1;
+            _sprite = SpriteSheet.SpriteSheet.ArachnutMoveImages[0];
             this.MoveState = Enums.MoveState.RUNNING;
             _keen = this.GetClosestPlayer();
         }
@@ -224,7 +215,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
             this.MoveState = Enums.MoveState.STUNNED;
         }
 
-        public override System.Drawing.Rectangle HitBox
+        public override Rectangle HitBox
         {
             get
             {
@@ -272,18 +263,18 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
                         _currentRunSprite = 0;
                         if (_awakenTick % 4 == 0)
                         {
-                            _sprite = Properties.Resources.keen4_arachnut1;
+                            _sprite = SpriteSheet.SpriteSheet.ArachnutMoveImages[0];
                             this.IsLayingDown = false;
                         }
                         else
                         {
-                            _sprite = Properties.Resources.keen4_arachnut_stunned;
+                            _sprite = SpriteSheet.SpriteSheet.ArachnutStunned;
                             this.IsLayingDown = true;
                         }
                     }
                     else
                     {
-                        _sprite = Properties.Resources.keen4_arachnut_stunned;
+                        _sprite = SpriteSheet.SpriteSheet.ArachnutStunned;
                         this.IsLayingDown = true;
                     }
                     break;

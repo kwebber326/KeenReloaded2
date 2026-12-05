@@ -109,7 +109,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
                 {
                     case 0:
                         int orginalWidth = _sprite.Width;
-                        _sprite = _direction == Enums.Direction.LEFT ? Properties.Resources.keen4_wormmouth_attack_left1 : Properties.Resources.keen4_wormmouth_attack_right1;
+                        _sprite = _direction == Enums.Direction.LEFT ? SpriteSheet.SpriteSheet.WormmouthAttackLeftImages[0] : SpriteSheet.SpriteSheet.WormmouthAttackRightImages[0];
                         int difference = _sprite.Width - orginalWidth;
                         SetVerticalPositionFromSpriteChange();
                         if (this.Direction == Enums.Direction.LEFT)
@@ -119,7 +119,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
                         break;
                     case 1:
                         orginalWidth = _sprite.Width;
-                        _sprite = _direction == Enums.Direction.LEFT ? Properties.Resources.keen4_wormmouth_attack_left2 : Properties.Resources.keen4_wormmouth_attack_right2;
+                        _sprite = _direction == Enums.Direction.LEFT ? SpriteSheet.SpriteSheet.WormmouthAttackLeftImages[1] : SpriteSheet.SpriteSheet.WormmouthAttackRightImages[1];
                         difference = _sprite.Width - orginalWidth;
                         SetVerticalPositionFromSpriteChange();
                         if (this.Direction == Enums.Direction.LEFT)
@@ -129,7 +129,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
                         break;
                     case 2:
                         orginalWidth = _sprite.Width;
-                        _sprite = _direction == Enums.Direction.LEFT ? Properties.Resources.keen4_wormmouth_attack_left3 : Properties.Resources.keen4_wormmouth_attack_right3;
+                        _sprite = _direction == Enums.Direction.LEFT ? SpriteSheet.SpriteSheet.WormmouthAttackLeftImages[2] : SpriteSheet.SpriteSheet.WormmouthAttackRightImages[2];
                         difference = _sprite.Width - orginalWidth;
                         SetVerticalPositionFromSpriteChange();
                         if (this.Direction == Enums.Direction.LEFT)
@@ -139,7 +139,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
                         break;
                     case 3:
                         orginalWidth = _sprite.Width;
-                        _sprite = _direction == Enums.Direction.LEFT ? Properties.Resources.keen4_wormmouth_attack_left2 : Properties.Resources.keen4_wormmouth_attack_right2;
+                        _sprite = _direction == Enums.Direction.LEFT ? SpriteSheet.SpriteSheet.WormmouthAttackLeftImages[1] : SpriteSheet.SpriteSheet.WormmouthAttackRightImages[1];
                         difference = _sprite.Width - orginalWidth;
                         SetVerticalPositionFromSpriteChange();
                         if (this.Direction == Enums.Direction.LEFT)
@@ -149,7 +149,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
                         break;
                     case 4:
                         orginalWidth = _sprite.Width;
-                        _sprite = _direction == Enums.Direction.LEFT ? Properties.Resources.keen4_wormmouth_attack_left1 : Properties.Resources.keen4_wormmouth_attack_right1;
+                        _sprite = _direction == Enums.Direction.LEFT ? SpriteSheet.SpriteSheet.WormmouthAttackLeftImages[0] : SpriteSheet.SpriteSheet.WormmouthAttackRightImages[0];
                         difference = _sprite.Width - orginalWidth;
                         SetVerticalPositionFromSpriteChange();
                         if (this.Direction == Enums.Direction.LEFT)
@@ -159,7 +159,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
                         break;
                     case 5:
                         orginalWidth = _sprite.Width;
-                        _sprite = _direction == Enums.Direction.LEFT ? Properties.Resources.keen4_wormmouth_attack_left1 : Properties.Resources.keen4_wormmouth_attack_right1;
+                        _sprite = _direction == Enums.Direction.LEFT ? SpriteSheet.SpriteSheet.WormmouthAttackLeftImages[0] : SpriteSheet.SpriteSheet.WormmouthAttackRightImages[0];
                         difference = _sprite.Width - orginalWidth;
                         SetVerticalPositionFromSpriteChange();
                         if (this.Direction == Enums.Direction.LEFT)
@@ -193,7 +193,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
                     {
                         _peekStateChangeDelayTick = 0;
                         _peekStateValue++;
-                        _sprite = _direction == Enums.Direction.LEFT ? Properties.Resources.keen4_wormmouth_peek_left1 : Properties.Resources.keen4_wormmouth_peek_right1;
+                        _sprite = _direction == Enums.Direction.LEFT ? SpriteSheet.SpriteSheet.WormmouthPeekLeftImages[0] : SpriteSheet.SpriteSheet.WormmouthPeekRightImages[0];
                         SetVerticalPositionFromSpriteChange();
                     }
                     break;
@@ -202,7 +202,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
                     {
                         _peekStateChangeDelayTick = 0;
                         _peekStateValue++;
-                        _sprite = _direction == Enums.Direction.LEFT ? Properties.Resources.keen4_wormmouth_peek_left2 : Properties.Resources.keen4_wormmouth_peek_right2;
+                        _sprite = _direction == Enums.Direction.LEFT ? SpriteSheet.SpriteSheet.WormmouthPeekLeftImages[1] : SpriteSheet.SpriteSheet.WormmouthPeekRightImages[1];
                     }
                     break;
                 case 2:
@@ -210,7 +210,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
                     {
                         _peekStateChangeDelayTick = 0;
                         _peekStateValue++;
-                        _sprite = Properties.Resources.keen4_wormmouth_move;
+                        _sprite = SpriteSheet.SpriteSheet.WormmouthMove;
                         SwitchDirection();
                         SetVerticalPositionFromSpriteChange();
                     }
@@ -220,7 +220,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
                     {
                         _peekStateChangeDelayTick = 0;
                         _peekStateValue++;
-                        _sprite = _direction == Enums.Direction.LEFT ? Properties.Resources.keen4_wormmouth_peek_left1 : Properties.Resources.keen4_wormmouth_peek_right1;
+                        _sprite = _direction == Enums.Direction.LEFT ? SpriteSheet.SpriteSheet.WormmouthPeekLeftImages[0] : SpriteSheet.SpriteSheet.WormmouthPeekRightImages[0];
                         SetVerticalPositionFromSpriteChange();
                     }
                     break;
@@ -229,7 +229,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
                     {
                         _peekStateChangeDelayTick = 0;
                         _peekStateValue++;
-                        _sprite = _direction == Enums.Direction.LEFT ? Properties.Resources.keen4_wormmouth_peek_left2 : Properties.Resources.keen4_wormmouth_peek_right2;
+                        _sprite = _direction == Enums.Direction.LEFT ? SpriteSheet.SpriteSheet.WormmouthPeekLeftImages[1] : SpriteSheet.SpriteSheet.WormmouthPeekRightImages[1];
                     }
                     break;
                 case 5:
@@ -237,7 +237,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
                     {
                         _peekStateChangeDelayTick = 0;
                         _peekStateValue = 0;
-                        _sprite = Properties.Resources.keen4_wormmouth_move;
+                        _sprite = SpriteSheet.SpriteSheet.WormmouthMove;
                         SetDirectionFromKeenLocation();
                         this.State = WormmoutMoveState.MOVING;
                         SetVerticalPositionFromSpriteChange();
@@ -453,14 +453,14 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
             switch (_state)
             {
                 case WormmoutMoveState.MOVING:
-                    _sprite = Properties.Resources.keen4_wormmouth_move;
+                    _sprite = SpriteSheet.SpriteSheet.WormmouthMove;
                     break;
                 case WormmoutMoveState.PEEKING:
                     break;
                 case WormmoutMoveState.ATTACKING:
                     break;
                 case WormmoutMoveState.STUNNED:
-                    _sprite = Properties.Resources.keen4_wormmouth_stun1;
+                    _sprite = SpriteSheet.SpriteSheet.WormmouthStunned;
                     SetVerticalPositionFromSpriteChange();
                     break;
             }

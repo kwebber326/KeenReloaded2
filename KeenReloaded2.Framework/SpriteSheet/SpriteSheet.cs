@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.Drawing;
 using System.Linq;
+using System.Runtime.InteropServices;
 using System.Runtime.Remoting;
 using System.Text;
 using System.Threading.Tasks;
@@ -1554,6 +1555,33 @@ namespace KeenReloaded2.Framework.SpriteSheet
         #region Enemies
 
         #region Keen 4
+
+        #region Arachnut
+
+        public static readonly Image ArachnutStunned = Properties.Resources.keen4_arachnut_stunned;
+
+        private static Image[] _arachnutImages;
+
+        public static Image[] ArachnutMoveImages
+        {
+            get
+            {
+                if (_arachnutImages == null)
+                {
+                    _arachnutImages = new Image[]
+                    {
+                        Properties.Resources.keen4_arachnut1,
+                        Properties.Resources.keen4_arachnut2,
+                        Properties.Resources.keen4_arachnut3,
+                        Properties.Resources.keen4_arachnut4
+                    };
+                }
+                return _arachnutImages;
+            }
+        }
+
+        #endregion
+
         #region Inchworm
 
         private static Image[] _inchwormLeftImages = new Image[]
@@ -1638,6 +1666,84 @@ namespace KeenReloaded2.Framework.SpriteSheet
 
                 }
                 return _wormmouthStunSprites;
+            }
+        }
+
+        public static readonly Image WormmouthStunned = Properties.Resources.keen4_wormmouth_stun1;
+
+        public static readonly Image WormmouthMove = Properties.Resources.keen4_wormmouth_move;
+
+        private static Image[] _wormmouthAttackLeftImages;
+
+        public static Image[] WormmouthAttackLeftImages
+        {
+            get
+            {
+                if (_wormmouthAttackLeftImages == null)
+                {
+                    _wormmouthAttackLeftImages = new Image[]
+                    {
+                        Properties.Resources.keen4_wormmouth_attack_left1,
+                        Properties.Resources.keen4_wormmouth_attack_left2,
+                        Properties.Resources.keen4_wormmouth_attack_left3
+                    };
+                }
+                return _wormmouthAttackLeftImages;
+            }
+        }
+
+        private static Image[] _wormmouthAttackRightImages;
+
+        public static Image[] WormmouthAttackRightImages
+        {
+            get
+            {
+                if (_wormmouthAttackRightImages == null)
+                {
+                    _wormmouthAttackRightImages = new Image[]
+                    {
+                        Properties.Resources.keen4_wormmouth_attack_right1,
+                        Properties.Resources.keen4_wormmouth_attack_right2,
+                        Properties.Resources.keen4_wormmouth_attack_right3
+                    };
+                }
+                return _wormmouthAttackRightImages;
+            }
+        }
+
+        private static Image[] _wormmouthPeekLeftImages;
+
+        public static Image[] WormmouthPeekLeftImages
+        {
+            get
+            {
+                if (_wormmouthPeekLeftImages == null)
+                {
+                    _wormmouthPeekLeftImages = new Image[]
+                    {
+                        Properties.Resources.keen4_wormmouth_peek_left1,
+                        Properties.Resources.keen4_wormmouth_peek_left2
+                    };
+                }
+                return _wormmouthPeekLeftImages;
+            }
+        }
+
+        private static Image[] _wormmouthPeekRightImages;
+
+        public static Image[] WormmouthPeekRightImages
+        {
+            get
+            {
+                if (_wormmouthPeekRightImages == null)
+                {
+                    _wormmouthPeekRightImages = new Image[]
+                    {
+                        Properties.Resources.keen4_wormmouth_peek_right1,
+                        Properties.Resources.keen4_wormmouth_peek_right2
+                    };
+                }
+                return _wormmouthPeekRightImages;
             }
         }
 
@@ -8532,6 +8638,7 @@ namespace KeenReloaded2.Framework.SpriteSheet
         }
 
         #endregion
+
 
 
         #endregion
