@@ -302,13 +302,13 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
         private void SetInitialStunnedSprite()
         {
             if (_color == Color.Red)
-                _sprite = Properties.Resources.keen6_blooglet_red_stunned1;
+                _sprite = SpriteSheet.SpriteSheet.BloogletRedStunnedImages[0];
             else if (_color == Color.Blue)
-                _sprite = Properties.Resources.keen6_blooglet_blue_stunned1;
+                _sprite = SpriteSheet.SpriteSheet.BloogletBlueStunnedImages[0];
             else if (_color == Color.Green)
-                _sprite = Properties.Resources.keen6_blooglet_green_stunned1;
+                _sprite = SpriteSheet.SpriteSheet.BloogletGreenStunnedImages[0];
             else if (_color == Color.Yellow)
-                _sprite = Properties.Resources.keen6_blooglet_yellow_stunned1;
+                _sprite = SpriteSheet.SpriteSheet.BloogletYellowStunnedImages[0];
         }
 
         private void Move()

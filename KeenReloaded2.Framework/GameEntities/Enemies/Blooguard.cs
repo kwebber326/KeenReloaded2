@@ -65,6 +65,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
             _walkLeftSprites = SpriteSheet.SpriteSheet.BlooguardWalkLeftImages;
             _walkRightSprites = SpriteSheet.SpriteSheet.BlooguardWalkRightImages;
             _stunnedSprites = SpriteSheet.SpriteSheet.BlooguardStunnedImages;
+            _intialStunImage = SpriteSheet.SpriteSheet.BlooguardStunnedImages[0];
             _smashLeftSprites = SpriteSheet.SpriteSheet.BlooguardSmashLeftImages;
             _smashRightSprites = SpriteSheet.SpriteSheet.BlooguardSmashRightImages;
 

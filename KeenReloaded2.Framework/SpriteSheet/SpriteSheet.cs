@@ -1662,6 +1662,120 @@ namespace KeenReloaded2.Framework.SpriteSheet
 
         #endregion
 
+        #region Blue Eagle
+
+        private static Image[] _blueEagleWalkLeftImages;
+
+        public static Image[] BlueEagleWalkLeftImages
+        {
+            get
+            {
+                if (_blueEagleWalkLeftImages == null)
+                {
+                    _blueEagleWalkLeftImages = new Image[]
+                    {
+                        Properties.Resources.keen4_blue_eagle_walk_left1,
+                        Properties.Resources.keen4_blue_eagle_walk_left2,
+                        Properties.Resources.keen4_blue_eagle_walk_left3,
+                        Properties.Resources.keen4_blue_eagle_walk_left4
+                    };
+                }
+                return _blueEagleWalkLeftImages;
+            }
+        }
+
+        private static Image[] _blueEagleWalkRightImages;
+
+        public static Image[] BlueEagleWalkRightImages
+        {
+            get
+            {
+                if (_blueEagleWalkRightImages == null)
+                {
+                    _blueEagleWalkRightImages = new Image[]
+                    {
+                        Properties.Resources.keen4_blue_eagle_walk_right1,
+                        Properties.Resources.keen4_blue_eagle_walk_right2,
+                        Properties.Resources.keen4_blue_eagle_walk_right3,
+                        Properties.Resources.keen4_blue_eagle_walk_right4
+                    };
+                }
+                return _blueEagleWalkRightImages;
+            }
+        }
+
+        private static Image[] _blueEagleFlyImages;
+
+        public static Image[] BlueEagleFlyImages
+        {
+            get
+            {
+                if (_blueEagleFlyImages == null)
+                {
+                    _blueEagleFlyImages = new Image[]
+                    {
+                        Properties.Resources.keen4_blue_eagle_fly1,
+                        Properties.Resources.keen4_blue_eagle_fly2,
+                        Properties.Resources.keen4_blue_eagle_fly3,
+                        Properties.Resources.keen4_blue_eagle_fly4
+                    };
+                }
+                return _blueEagleFlyImages;
+            }
+        }
+
+        private static Image _blueEagleStunned;
+
+        public static Image BlueEagleStunned
+        {
+            get
+            {
+                if (_blueEagleStunned == null)
+                {
+                    _blueEagleStunned = Properties.Resources.keen4_blue_eagle_stunned;
+                }
+                return _blueEagleStunned;
+            }
+        }
+
+        #endregion
+
+        #region Blue Eagle Egg
+
+        private static Image _blueEagleEggIdle;
+
+        public static Image BlueEagleEggIdle
+        {
+            get
+            {
+                if (_blueEagleEggIdle == null)
+                {
+                    _blueEagleEggIdle = Properties.Resources.keen4_blue_eagle_egg;
+                }
+                return _blueEagleEggIdle;
+            }
+        }
+
+        private static Image[] _blueEagleEggHatchImages;
+
+        public static Image[] BlueEagleEggHatchImages
+        {
+            get
+            {
+                if (_blueEagleEggHatchImages == null)
+                {
+                    _blueEagleEggHatchImages = new Image[]
+                    {
+                        Properties.Resources.keen4_blue_eagle_egg_hatch1,
+                        Properties.Resources.keen4_blue_eagle_egg_hatch2
+                    };
+                }
+                return _blueEagleEggHatchImages;
+            }
+        }
+
+        #endregion
+
         #region Inchworm
 
         private static Image[] _inchwormLeftImages = new Image[]

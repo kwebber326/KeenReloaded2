@@ -26,30 +26,12 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
         private int _spriteChangeDelayTick;
 
         private int _currentWalkSprite = 0;
-        private Image[] _walkRightImages = new Image[]
-        {
-            Properties.Resources.keen4_blue_eagle_walk_right1,
-            Properties.Resources.keen4_blue_eagle_walk_right2,
-            Properties.Resources.keen4_blue_eagle_walk_right3,
-            Properties.Resources.keen4_blue_eagle_walk_right4
-        };
+        private Image[] _walkRightImages = SpriteSheet.SpriteSheet.BlueEagleWalkRightImages;
 
-        private Image[] _walkLeftImages = new Image[]
-        {
-            Properties.Resources.keen4_blue_eagle_walk_left1,
-            Properties.Resources.keen4_blue_eagle_walk_left2,
-            Properties.Resources.keen4_blue_eagle_walk_left3,
-            Properties.Resources.keen4_blue_eagle_walk_left4
-        };
+        private Image[] _walkLeftImages = SpriteSheet.SpriteSheet.BlueEagleWalkLeftImages;
 
         private int _currentFlyingImage = 0;
-        private Image[] _flyImages = new Image[]
-        {
-            Properties.Resources.keen4_blue_eagle_fly1,
-            Properties.Resources.keen4_blue_eagle_fly2,
-            Properties.Resources.keen4_blue_eagle_fly3,
-            Properties.Resources.keen4_blue_eagle_fly4,
-        };
+        private Image[] _flyImages = SpriteSheet.SpriteSheet.BlueEagleFlyImages;
         private Direction _horizontalDirection;
 
         private const int STUN_TIME = 100;
@@ -532,7 +514,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
                     _walkHitBoxSize = new Size(_sprite.Width, _sprite.Height);
                     break;
                 case BirdMoveState.STUNNED:
-                    _sprite = Properties.Resources.keen4_blue_eagle_stunned;
+                    _sprite = SpriteSheet.SpriteSheet.BlueEagleStunned;
                     break;
                 case BirdMoveState.FLYING:
                     if (_currentFlyingImage >= _flyImages.Length)

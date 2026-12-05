@@ -38,7 +38,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
         private void Initialize()
         {
             this.Health = 1;
-            _sprite = Properties.Resources.keen4_blue_eagle_egg;
+            _sprite = SpriteSheet.SpriteSheet.BlueEagleEggIdle;
 
         }
 
@@ -101,13 +101,13 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
                 {
                     case 0:
                         _currentSprite++;
-                        _sprite = Properties.Resources.keen4_blue_eagle_egg_hatch1;
+                        _sprite = SpriteSheet.SpriteSheet.BlueEagleEggHatchImages[0];
                         this.HitBox = new Rectangle(this.HitBox.Location, _sprite.Size);
                         this.UpdateCollisionNodes(Direction.DOWN);
                         break;
                     case 1:
                         _currentSprite++;
-                        _sprite = Properties.Resources.keen4_blue_eagle_egg_hatch2;
+                        _sprite = SpriteSheet.SpriteSheet.BlueEagleEggHatchImages[1];
                         this.HitBox = new Rectangle(this.HitBox.Location, _sprite.Size);
                         this.UpdateCollisionNodes(Direction.DOWN);
                         _animationComplete = true;

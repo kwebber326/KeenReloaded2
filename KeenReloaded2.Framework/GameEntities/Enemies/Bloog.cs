@@ -30,7 +30,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
         protected readonly int _zIndex;
         protected int _currentChaseTick;
         protected CommanderKeen _keen;
-        protected Image _intialStunImage = Properties.Resources.keen6_bloog_stunned1;
+        protected Image _intialStunImage = SpriteSheet.SpriteSheet.BloogStunnedImages[0];
 
         public Bloog(Rectangle area, SpaceHashGrid grid, int zIndex)
             : base(grid, area)
