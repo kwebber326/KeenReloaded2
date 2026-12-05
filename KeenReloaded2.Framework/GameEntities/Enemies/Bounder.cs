@@ -45,33 +45,15 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
         private const int BOUNCES_TIL_STOP = 1;
         private readonly int _zIndex;
         private int _currentBounceSprite;
-        private Image[] _bouncingSprites = new Image[]
-        {
-            Properties.Resources.keen4_bounder1,
-            Properties.Resources.keen4_bounder2
-        };
+        private Image[] _bouncingSprites = SpriteSheet.SpriteSheet.BounderBounceImages;
 
         private int _currentBounceLeftSprite;
-        private Image[] _bouncingLeftSprites = new Image[]
-        {
-            Properties.Resources.keen4_bounder_bounceleft1,
-            Properties.Resources.keen4_bounder_bounceleft2
-        };
+        private Image[] _bouncingLeftSprites = SpriteSheet.SpriteSheet.BounderBounceLeftImages;
         private int _currentBounceRightSprite;
-        private Image[] _bouncingRightSprites = new Image[]
-        {
-            Properties.Resources.keen4_bounder_bounceright1,
-            Properties.Resources.keen4_bounder_bounceright2
-        };
+        private Image[] _bouncingRightSprites = SpriteSheet.SpriteSheet.BounderBounceRightImages;
 
         private int _currentStunnedSprite;
-        private Image[] _stunnedSprites = new Image[]
-        {
-            Properties.Resources.keen4_bounder_stun1,
-            Properties.Resources.keen4_bounder_stun2,
-            Properties.Resources.keen4_bounder_stun3,
-            Properties.Resources.keen4_bounder_stun4
-        };
+        private Image[] _stunnedSprites = SpriteSheet.SpriteSheet.BounderStunnedImages;
 
         private MovingPlatformTile _headTile;
         private bool _spriteAdjustedForStunnedState;

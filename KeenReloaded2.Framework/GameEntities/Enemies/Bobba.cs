@@ -363,19 +363,19 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
             {
                 case BobbaState.FALLING:
                     _sprite = this.Direction == Enums.Direction.LEFT
-                        ? Properties.Resources.keen6_bobba_fall_left
-                        : Properties.Resources.keen6_bobba_fall_right;
+                        ? SpriteSheet.SpriteSheet.BobbaFallLeft
+                        : SpriteSheet.SpriteSheet.BobbaFallRight;
                     break;
                 case BobbaState.JUMPING:
                     _sprite = this.Direction == Enums.Direction.LEFT
-                      ? Properties.Resources.keen6_bobba_jump_left
-                      : Properties.Resources.keen6_bobba_jump_right;
+                      ? SpriteSheet.SpriteSheet.BobbaJumpLeft
+                      : SpriteSheet.SpriteSheet.BobbaJumpRight;
                     break;
                 case BobbaState.LANDED:
                 case BobbaState.FIRING:
                     _sprite = this.Direction == Enums.Direction.LEFT
-                       ? Properties.Resources.keen6_bobba_land_left
-                       : Properties.Resources.keen6_bobba_land_right;
+                       ? SpriteSheet.SpriteSheet.BobbaLandLeft
+                       : SpriteSheet.SpriteSheet.BobbaLandRight;
                     break;
             }
         }

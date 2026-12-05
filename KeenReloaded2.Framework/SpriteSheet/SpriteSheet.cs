@@ -1776,6 +1776,84 @@ namespace KeenReloaded2.Framework.SpriteSheet
 
         #endregion
 
+        #region Bounder
+
+        private static Image[] _bounderBounceImages;
+
+        public static Image[] BounderBounceImages
+        {
+            get
+            {
+                if (_bounderBounceImages == null)
+                {
+                    _bounderBounceImages = new Image[]
+                    {
+                        Properties.Resources.keen4_bounder1,
+                        Properties.Resources.keen4_bounder2
+                    };
+                }
+                return _bounderBounceImages;
+            }
+        }
+
+        private static Image[] _bounderBounceLeftImages;
+
+        public static Image[] BounderBounceLeftImages
+        {
+            get
+            {
+                if (_bounderBounceLeftImages == null)
+                {
+                    _bounderBounceLeftImages = new Image[]
+                    {
+                        Properties.Resources.keen4_bounder_bounceleft1,
+                        Properties.Resources.keen4_bounder_bounceleft2
+                    };
+                }
+                return _bounderBounceLeftImages;
+            }
+        }
+
+        private static Image[] _bounderBounceRightImages;
+
+        public static Image[] BounderBounceRightImages
+        {
+            get
+            {
+                if (_bounderBounceRightImages == null)
+                {
+                    _bounderBounceRightImages = new Image[]
+                    {
+                        Properties.Resources.keen4_bounder_bounceright1,
+                        Properties.Resources.keen4_bounder_bounceright2
+                    };
+                }
+                return _bounderBounceRightImages;
+            }
+        }
+
+        private static Image[] _bounderStunnedImages;
+
+        public static Image[] BounderStunnedImages
+        {
+            get
+            {
+                if (_bounderStunnedImages == null)
+                {
+                    _bounderStunnedImages = new Image[]
+                    {
+                        Properties.Resources.keen4_bounder_stun1,
+                        Properties.Resources.keen4_bounder_stun2,
+                        Properties.Resources.keen4_bounder_stun3,
+                        Properties.Resources.keen4_bounder_stun4
+                    };
+                }
+                return _bounderStunnedImages;
+            }
+        }
+
+        #endregion
+
         #region Inchworm
 
         private static Image[] _inchwormLeftImages = new Image[]
@@ -3304,6 +3382,90 @@ namespace KeenReloaded2.Framework.SpriteSheet
                     };
                 }
                 return _bobbaFireBallImages;
+            }
+        }
+
+        private static Image _bobbaFallLeft;
+
+        public static Image BobbaFallLeft
+        {
+            get
+            {
+                if (_bobbaFallLeft == null)
+                {
+                    _bobbaFallLeft = Properties.Resources.keen6_bobba_fall_left;
+                }
+                return _bobbaFallLeft;
+            }
+        }
+
+        private static Image _bobbaFallRight;
+
+        public static Image BobbaFallRight
+        {
+            get
+            {
+                if (_bobbaFallRight == null)
+                {
+                    _bobbaFallRight = Properties.Resources.keen6_bobba_fall_right;
+                }
+                return _bobbaFallRight;
+            }
+        }
+
+        private static Image _bobbaJumpLeft;
+
+        public static Image BobbaJumpLeft
+        {
+            get
+            {
+                if (_bobbaJumpLeft == null)
+                {
+                    _bobbaJumpLeft = Properties.Resources.keen6_bobba_jump_left;
+                }
+                return _bobbaJumpLeft;
+            }
+        }
+
+        private static Image _bobbaJumpRight;
+
+        public static Image BobbaJumpRight
+        {
+            get
+            {
+                if (_bobbaJumpRight == null)
+                {
+                    _bobbaJumpRight = Properties.Resources.keen6_bobba_jump_right;
+                }
+                return _bobbaJumpRight;
+            }
+        }
+
+        private static Image _bobbaLandLeft;
+
+        public static Image BobbaLandLeft
+        {
+            get
+            {
+                if (_bobbaLandLeft == null)
+                {
+                    _bobbaLandLeft = Properties.Resources.keen6_bobba_land_left;
+                }
+                return _bobbaLandLeft;
+            }
+        }
+
+        private static Image _bobbaLandRight;
+
+        public static Image BobbaLandRight
+        {
+            get
+            {
+                if (_bobbaLandRight == null)
+                {
+                    _bobbaLandRight = Properties.Resources.keen6_bobba_land_right;
+                }
+                return _bobbaLandRight;
             }
         }
 
