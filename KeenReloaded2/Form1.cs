@@ -427,8 +427,9 @@ namespace KeenReloaded2
                 var rectangle = GetViewRectangle();
                 if (_gameMode == MainMenuConstants.OPTION_LABEL_NORMAL_MODE)
                     SetTimerLabel();
-
+                var oldFrame = pbGameImage.Image;
                 pbGameImage.Image = _game.UpdateGame(rectangle);
+                oldFrame?.Dispose();
 
                 if (_keen.IsDead())
                 {
@@ -573,6 +574,10 @@ namespace KeenReloaded2
             {
                 this.WorldMapState.LevelData = null;
             }
+
+            GC.Collect();
+            GC.WaitForPendingFinalizers();
+            GC.Collect();
         }
 
 

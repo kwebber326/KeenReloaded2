@@ -564,10 +564,6 @@ namespace KeenReloaded2.Entities
                 Debug.WriteLine($"{ex.Message}\n{ex}");
                 mapCanvas.Dispose();
             }
-            finally
-            {
-                GC.Collect();
-            }
             return null;
         }
 
@@ -646,6 +642,7 @@ namespace KeenReloaded2.Entities
             foreach (var obj in _updatableGameObjects)
             {
                 this.DetachEventsForObject(obj);
+                (obj as IDisposable)?.Dispose();
             }
 
             foreach (var obj in _animatedBackgrounds)

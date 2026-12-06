@@ -15,10 +15,12 @@ using System.Linq;
 
 namespace KeenReloaded2.Framework.GameEntities.Enemies
 {
-    public class Sphereful : CollisionObject, IUpdatable, ISprite, IEnemy
+    public class Sphereful : CollisionObject, IUpdatable, ISprite, IEnemy, IDisposable
     {
         private CommanderKeen _keen;
         private Image _sprite;
+        //owned: the frame + orbs composite built in UpdateSprite; the frames in _sprites are shared and must never be disposed
+        private Image _composite;
 
         private const int INITIAL_MOVE_VELOCITY = 5;
         private int _moveVelocity = INITIAL_MOVE_VELOCITY;
@@ -353,7 +355,7 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
             {
                 _currentSprite = 0;
             }
-            _sprite = _sprites[_currentSprite++];
+            var frame = _sprites[_currentSprite++];
             List<LocatedImage> imagesToDraw = _orbs
                 .Where(o => o.Visible)
                 .Select(o => new LocatedImage()
@@ -362,11 +364,20 @@ namespace KeenReloaded2.Framework.GameEntities.Enemies
                         Location = new Point(o.Location.X - this.HitBox.X, o.Location.Y - this.HitBox.Y)
                     })
                 .ToList();
-            Size size = _sprite.Size;
             Image[] orbImages = imagesToDraw.Select(i => i.Image).ToArray();
             Point[] orbLocations = imagesToDraw.Select(i => i.Location).ToArray();
-            var finalImage = BitMapTool.DrawImagesOnCanvas(size, _sprite, orbImages, orbLocations);
-            _sprite = finalImage;
+            var newComposite = BitMapTool.DrawImagesOnCanvas(frame.Size, frame, orbImages, orbLocations);
+            var oldComposite = _composite;
+            _composite = newComposite;
+            _sprite = newComposite;
+            oldComposite?.Dispose();
+        }
+
+        public void Dispose()
+        {
+            _sprite = _sprites[0];
+            _composite?.Dispose();
+            _composite = null;
         }
 
         public bool DeadlyTouch

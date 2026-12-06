@@ -132,8 +132,9 @@ namespace KeenReloaded2
             if (!_paused && !_game.IsDisposed)
             {
                 var rectangle = GetViewRectangle();
-
+                var oldFrame = pbGameImage.Image;
                 pbGameImage.Image = _game.UpdateGame(rectangle);
+                oldFrame?.Dispose();
             }
         }
 

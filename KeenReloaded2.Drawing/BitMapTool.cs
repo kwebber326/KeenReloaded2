@@ -249,10 +249,6 @@ namespace KeenReloaded.Framework.Utilities
                 bmp?.Dispose();
                 throw;
             }
-            finally
-            {
-                GC.Collect();
-            }
         }
 
         public static Bitmap DrawImagesOnCanvas(Size canvas, Image backgroundImage, Size backgroundImageSize, Image[] extraImages, Point[] locations)
@@ -280,10 +276,6 @@ namespace KeenReloaded.Framework.Utilities
                 Debug.WriteLine(ex);
                 bmp?.Dispose();
                 throw;
-            }
-            finally
-            {
-                GC.Collect();
             }
         }
 
