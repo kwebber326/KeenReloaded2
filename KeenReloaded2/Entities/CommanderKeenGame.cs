@@ -429,8 +429,11 @@ namespace KeenReloaded2.Entities
             Image[] images = new Image[] { img };
             Point[] locations = new Point[] { e.ObjectSprite.Location };
 
-            _backgroundImage = BitMapTool.DrawImagesOnCanvas(_backgroundImage.Size, _backgroundImage, images, locations);
+            var oldBackground = _backgroundImage;
+            _backgroundImage = BitMapTool.DrawImagesOnCanvas(oldBackground.Size, oldBackground, images, locations);
             BackgroundImageRedrawn?.Invoke(this, EventArgs.Empty);
+            //dispose only after subscribers have switched to the new background
+            oldBackground.Dispose();
         }
 
         private void Item_Acquired(object sender, EventArgs e)
