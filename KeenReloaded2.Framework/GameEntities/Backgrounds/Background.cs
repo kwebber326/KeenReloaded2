@@ -31,7 +31,7 @@ namespace KeenReloaded2.Framework.GameEntities.Backgrounds
             {
                 string directory = FileIOUtility.GetResourcePathForMainProject();
                 string imagePath = System.IO.Path.Combine(directory, imageName);
-                _image = Image.FromFile(imagePath);
+                _image = SpriteSheet.ImageCache.GetImage(imagePath);
 
                 this.Draw();
             }

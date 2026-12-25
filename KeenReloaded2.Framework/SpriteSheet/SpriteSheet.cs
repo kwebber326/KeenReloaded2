@@ -14472,5 +14472,29 @@ namespace KeenReloaded2.Framework.SpriteSheet
 
         #endregion
 
+        #region Levels
+
+        #region keen 6
+        private static Image[] _bloogwaterCrossingImages;
+
+        public static Image[] BloogwaterCrossingImages
+        {
+            get
+            {
+                if (_bloogwaterCrossingImages == null)
+                {
+                    _bloogwaterCrossingImages = new Image[]
+                    {
+                        Properties.Resources.keen6_world_map_bloogwater_crossing1,
+                        Properties.Resources.keen6_world_map_bloogwater_crossing2,
+                        Properties.Resources.keen6_world_map_bloogwater_crossing3,
+                    };
+                }
+                return _bloogwaterCrossingImages;
+            }
+        }
+        #endregion
+
+        #endregion
     }
 }

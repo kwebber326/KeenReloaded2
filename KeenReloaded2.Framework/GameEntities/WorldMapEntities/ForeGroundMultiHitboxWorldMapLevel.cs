@@ -14,7 +14,7 @@ namespace KeenReloaded2.Framework.GameEntities.WorldMapEntities
 {
     public class ForeGroundMultiHitboxWorldMapLevel : MultiHitBoxWorldMapLevel, IUpdatable, ICreateRemove
     {
-        protected readonly Rectangle[] _foregroundAreas;
+        protected Rectangle[] _foregroundAreas;
         protected bool _updated;
 
         public ForeGroundMultiHitboxWorldMapLevel(Rectangle area, SpaceHashGrid grid, int zIndex, Image sprite, string levelName, string levelEntryText, string episode, string music, Guid activationId, Rectangle[] entryPoints, Rectangle[] hitboxes, Rectangle[] foregroundAreas)

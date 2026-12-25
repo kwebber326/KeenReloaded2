@@ -1,10 +1,12 @@
 ﻿using KeenReloaded.Framework;
 using KeenReloaded2.Constants;
 using KeenReloaded2.Entities;
+using KeenReloaded2.Entities.ReferenceData;
 using KeenReloaded2.Framework.Enums;
 using KeenReloaded2.Framework.GameEntities.Tiles.CustomTiles;
 using KeenReloaded2.Framework.GameEntities.WorldMapEntities;
 using KeenReloaded2.Framework.GameEntities.WorldMapEntities.Transporters;
+using KeenReloaded2.Framework.SpriteSheet;
 using System;
 using System.Collections.Generic;
 using System.Drawing;
@@ -30,7 +32,7 @@ namespace KeenReloaded2.Utilities
         }
         public static MapMakerObject GetWorldMapLevelObject(string file, string currentDirectory)
         {
-            Image img = Image.FromFile(file);
+            Image img = ImageToObjectCreationFactory.GetImageFromFile(file);
             Rectangle area = new Rectangle(0, 0, img.Width, img.Height);
             string imgName = FileIOUtility.ExtractFileNameFromPath(file);
             img.Tag = file;
@@ -1395,13 +1397,74 @@ namespace KeenReloaded2.Utilities
                 obj = new MapMakerObject(typeof(Keen5SecretLevel),
                     file, false, properties.ToArray());
             }
+            else if (imgName.Contains("keen6_world_map_bloogwater_crossing_c2"))
+            {
+                properties.Add(new MapMakerObjectProperty()
+                {
+                    PropertyName = "hitboxes",
+                    DisplayName = "Hitboxes:",
+                    DataType = typeof(Rectangle[]),
+                    Value = new Rectangle[]
+                   {
+                        new Rectangle(64, 0, 64, 64),
+                        new Rectangle(0, 64, 64, 64)
+                   },
+                    Hidden = true
+                });
+
+                var entryPointProp = properties.FirstOrDefault(p => p.PropertyName == "entryPoints");
+                if (entryPointProp != null)
+                    entryPointProp.Value = new Rectangle[]
+                    {
+                        new Rectangle(34, 36, 60, 58),
+                    };
+
+                var episodeProp = properties.FirstOrDefault(p => p.PropertyName == "episode");
+                if (episodeProp != null) episodeProp.Value = GeneralGameConstants.Episodes.EPISODE_5;
+
+                properties.Add(new MapMakerObjectProperty()
+                {
+                    PropertyName = "foregroundAreas",
+                    DisplayName = "Foreground Areas:",
+                    DataType = typeof(Rectangle[]),
+                    Value = new Rectangle[0],
+                    Hidden = true
+                });
+
+                properties.Add(new MapMakerObjectProperty()
+                {
+                    PropertyName = "isActive",
+                    DataType = typeof(bool),
+                    Value = true,
+                    Hidden = true
+                });
+
+                properties.Add(new MapMakerObjectProperty()
+                {
+                    PropertyName = "spriteSheet",
+                    DataType = typeof(Image[]),
+                    Value = SpriteSheet.BloogwaterCrossingImages,
+                    Hidden = true
+                });
+
+                properties.Add(new MapMakerObjectProperty()
+                {
+                    PropertyName = "updateDelay",
+                    DisplayName = "Animation Delay:",
+                    DataType = typeof(int),
+                    Value = 2,
+                });
+
+                obj = new MapMakerObject(typeof(AnimatedBarrierLevel),
+                    file, false, properties.ToArray());
+            }
 
             return obj;
         }
 
         public static MapMakerObject GetWorldMapStructure(string file)
         {
-            Image img = Image.FromFile(file);
+            Image img = ImageToObjectCreationFactory.GetImageFromFile(file);
             Rectangle area = new Rectangle(0, 0, img.Width, img.Height);
             string imgName = FileIOUtility.ExtractFileNameFromPath(file);
             img.Tag = file;
@@ -1505,8 +1568,8 @@ namespace KeenReloaded2.Utilities
             }
             else if (file.Contains("keen5_world_map_circle_quadrant_top_right"))
             {
-                 hitBoxListProp.Value = new Rectangle[]
-                 {
+                hitBoxListProp.Value = new Rectangle[]
+                {
                      new Rectangle(0, 0, 32, 37),
                      new Rectangle(34, 12, 21, 30),
                      new Rectangle(55, 21, 23, 31),
@@ -1519,7 +1582,7 @@ namespace KeenReloaded2.Utilities
                      new Rectangle(150, 79, 17, 113),
                      new Rectangle(170, 105, 12, 88),
                      new Rectangle(182, 154, 15, 38)
-                 };
+                };
 
                 obj = new MapMakerObject(typeof(CustomStructure), file, false,
                     properties.ToArray());
@@ -1586,13 +1649,181 @@ namespace KeenReloaded2.Utilities
                 obj = new MapMakerObject(typeof(CustomStructure), file, false,
                     properties.ToArray());
             }
+            else if (file.Contains("keen6_world_map_planet_rock_edge_top_left_narrow"))
+            {
+                hitBoxListProp.Value = new Rectangle[]
+                {
+                    new Rectangle(30, 0, 2, 4),
+                    new Rectangle(24, 4, 8, 4),
+                    new Rectangle(20, 8, 12, 4),
+                    new Rectangle(18, 12, 14, 4),
+                    new Rectangle(12, 16, 20, 4),
+                    new Rectangle(8, 20, 24, 4),
+                    new Rectangle(4, 24, 28, 4),
+                    new Rectangle(0, 28, 32, 4)
+                };
+
+                obj = new MapMakerObject(typeof(CustomStructure), file, false,
+                    properties.ToArray());
+            }
+            else if (file.Contains("keen6_world_map_planet_ground_corner_bottom_left"))
+            {
+                hitBoxListProp.Value = new Rectangle[]
+                {
+                    new Rectangle(0, 0, 6, 4),
+                    new Rectangle(0, 4, 12, 4),
+                    new Rectangle(0, 8, 16, 4),
+                    new Rectangle(0, 12, 20, 4),
+                    new Rectangle(0, 16, 22, 4),
+                    new Rectangle(0, 20, 26, 4),
+                    new Rectangle(0, 24, 30, 4),
+                    new Rectangle(0, 28, 32, 4)
+                };
+
+                obj = new MapMakerObject(typeof(CustomStructure), file, false,
+                    properties.ToArray());
+            }
+            else if (file.Contains("keen6_world_map_planet_ground_corner_bottom_right"))
+            {
+                hitBoxListProp.Value = new Rectangle[]
+                {
+                    new Rectangle(24, 0, 8, 4),
+                    new Rectangle(20, 4, 12, 4),
+                    new Rectangle(16, 8, 16, 4),
+                    new Rectangle(12, 12, 20, 4),
+                    new Rectangle(8, 16, 24, 8),
+                    new Rectangle(0, 24, 32, 8)
+                };
+
+                obj = new MapMakerObject(typeof(CustomStructure), file, false,
+                    properties.ToArray());
+            }
+            else if (file.Contains("keen6_world_map_planet_ground_corner_top_left"))
+            {
+                hitBoxListProp.Value = new Rectangle[]
+                {
+                    new Rectangle(0, 0, 32, 4),
+                    new Rectangle(0, 4, 28, 4),
+                    new Rectangle(0, 8, 24, 4),
+                    new Rectangle(0, 12, 22, 4),
+                    new Rectangle(0, 16, 18, 4),
+                    new Rectangle(0, 20, 12, 4),
+                    new Rectangle(0, 24, 10, 4),
+                    new Rectangle(0, 28, 4, 4)
+                };
+
+                obj = new MapMakerObject(typeof(CustomStructure), file, false,
+                    properties.ToArray());
+            }
+            else if (file.Contains("keen6_world_map_planet_ground_corner_top_right"))
+            {
+                hitBoxListProp.Value = new Rectangle[]
+                {
+                    new Rectangle(0, 0, 32, 4),
+                    new Rectangle(4, 4, 28, 4),
+                    new Rectangle(6, 8, 26, 4),
+                    new Rectangle(12, 12, 20, 4),
+                    new Rectangle(14, 16, 18, 4),
+                    new Rectangle(20, 20, 12, 4),
+                    new Rectangle(22, 24, 10, 4),
+                    new Rectangle(28, 28, 4, 4)
+                };
+
+                obj = new MapMakerObject(typeof(CustomStructure), file, false,
+                    properties.ToArray());
+            }
+            else if (file.Contains("keen6_world_map_planet_ground_wide_corner_bottom_left"))
+            {
+                hitBoxListProp.Value = new Rectangle[]
+                {
+                    new Rectangle(0, 0, 8, 4),
+                    new Rectangle(0, 4, 18, 4),
+                    new Rectangle(0, 8, 30, 4),
+                    new Rectangle(0, 12, 34, 4),
+                    new Rectangle(0, 16, 40, 4),
+                    new Rectangle(0, 20, 50, 4),
+                    new Rectangle(0, 24, 58, 4),
+                    new Rectangle(0, 28, 64, 4)
+                };
+
+                obj = new MapMakerObject(typeof(CustomStructure), file, false,
+                    properties.ToArray());
+            }
+            else if (file.Contains("keen6_world_map_planet_ground_wide_corner_bottom_right"))
+            {
+                hitBoxListProp.Value = new Rectangle[]
+                {
+                    new Rectangle(56, 0, 8, 4),
+                    new Rectangle(44, 4, 20, 4),
+                    new Rectangle(40, 8, 24, 4),
+                    new Rectangle(32, 12, 32, 4),
+                    new Rectangle(24, 16, 40, 4),
+                    new Rectangle(14, 20, 50, 4),
+                    new Rectangle(8, 24, 56, 4),
+                    new Rectangle(0, 28, 64, 4)
+                };
+
+                obj = new MapMakerObject(typeof(CustomStructure), file, false,
+                    properties.ToArray());
+            }
+            else if (file.Contains("keen6_world_map_planet_ground_wide_corner_top_left"))
+            {
+                hitBoxListProp.Value = new Rectangle[]
+                {
+                    new Rectangle(0, 0, 64, 4),
+                    new Rectangle(0, 4, 62, 4),
+                    new Rectangle(0, 8, 50, 4),
+                    new Rectangle(0, 12, 44, 4),
+                    new Rectangle(0, 16, 38, 4),
+                    new Rectangle(0, 20, 28, 4),
+                    new Rectangle(0, 24, 20, 4),
+                    new Rectangle(0, 28, 12, 4)
+                };
+
+                obj = new MapMakerObject(typeof(CustomStructure), file, false,
+                    properties.ToArray());
+            }
+            else if (file.Contains("keen6_world_map_planet_ground_wide_corner_top_right"))
+            {
+                hitBoxListProp.Value = new Rectangle[]
+                {
+                    new Rectangle(0, 0, 64, 4),
+                    new Rectangle(8, 4, 56, 4),
+                    new Rectangle(14, 8, 50, 4),
+                    new Rectangle(24, 12, 40, 4),
+                    new Rectangle(30, 16, 34, 4),
+                    new Rectangle(38, 20, 26, 4),
+                    new Rectangle(48, 24, 16, 4),
+                    new Rectangle(54, 28, 10, 4)
+                };
+
+                obj = new MapMakerObject(typeof(CustomStructure), file, false,
+                    properties.ToArray());
+            }
+            else if (file.Contains("keen6_world_map_planet_rock_edge_top_left"))
+            {
+                hitBoxListProp.Value = new Rectangle[]
+                {
+                    new Rectangle(56, 0, 8, 4),
+                    new Rectangle(48, 4, 16, 4),
+                    new Rectangle(40, 8, 24, 4),
+                    new Rectangle(32, 12, 32, 4),
+                    new Rectangle(24, 16, 40, 4),
+                    new Rectangle(16, 20, 48, 4),
+                    new Rectangle(8, 24, 56, 4),
+                    new Rectangle(4, 28, 60, 4)
+                };
+
+                obj = new MapMakerObject(typeof(CustomStructure), file, false,
+                    properties.ToArray());
+            }
 
             return obj;
         }
 
         public static MapMakerObject GetWorldMapInteractiveTile(string file)
         {
-            Image img = Image.FromFile(file);
+            Image img = ImageToObjectCreationFactory.GetImageFromFile(file);
             Rectangle area = new Rectangle(0, 0, img.Width, img.Height);
             string imgName = FileIOUtility.ExtractFileNameFromPath(file);
             img.Tag = file;
@@ -1634,7 +1865,7 @@ namespace KeenReloaded2.Utilities
                              PropertyName = "isActive",
                              DataType = typeof(bool),
                              Value = true,
-                             DisplayName = "Active:"   
+                             DisplayName = "Active:"
                          }
                     };
 

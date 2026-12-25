@@ -20,6 +20,7 @@ using KeenReloaded2.Framework.GameEntities.Tiles.Platforms;
 using KeenReloaded2.Framework.GameEntities.Tiles.Walls;
 using KeenReloaded2.Framework.GameEntities.WorldMapEntities;
 using KeenReloaded2.Framework.ReferenceDataClasses;
+using KeenReloaded2.Framework.SpriteSheet;
 using KeenReloaded2.Utilities;
 using SharpDX.Direct3D11;
 using System;
@@ -5018,7 +5019,7 @@ namespace KeenReloaded2.Entities.ReferenceData
             //make reference data of different types based on category
             foreach (var file in files)
             {
-                Image img = Image.FromFile(file);
+                Image img = GetImageFromFile(file);
                 Rectangle area = new Rectangle(0, 0, img.Width, img.Height);
                 string imgName = FileIOUtility.ExtractFileNameFromPath(file);
                 img.Tag = file;
@@ -5363,8 +5364,6 @@ namespace KeenReloaded2.Entities.ReferenceData
              || string.IsNullOrEmpty(biomeFolder))
                 return path;
 
-
-
             if (categoryFolder == MapMakerConstants.Categories.OBJECT_CATEGORY_WEAPONS
               || categoryFolder == MapMakerConstants.Categories.OBJECT_CATEGORY_PLAYER
               || categoryFolder == MapMakerConstants.Categories.OBJECT_CATEGORY_GEMS
@@ -5383,6 +5382,16 @@ namespace KeenReloaded2.Entities.ReferenceData
                 path = Path.Combine(System.Environment.CurrentDirectory, mapMakerFolder, categoryFolder, episodeFolder);
             }
             return path;
+        }
+
+        /// <summary>
+        /// Gets the image for a file path from the shared image cache, loading it from disk and
+        /// caching it on first use. The returned image is shared: do not dispose it, wrap it in a
+        /// using block, or draw on it.
+        /// </summary>
+        public static Image GetImageFromFile(string imageFile)
+        {
+            return ImageCache.GetImage(imageFile);
         }
 
         public static MapMakerObject GetMapMakerObjectFromImageName(string imageName)

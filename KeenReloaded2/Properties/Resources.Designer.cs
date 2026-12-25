@@ -19483,6 +19483,36 @@ namespace KeenReloaded2.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap keen6_world_map_bloogwater_crossing1 {
+            get {
+                object obj = ResourceManager.GetObject("keen6_world_map_bloogwater_crossing1", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap keen6_world_map_bloogwater_crossing2 {
+            get {
+                object obj = ResourceManager.GetObject("keen6_world_map_bloogwater_crossing2", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap keen6_world_map_bloogwater_crossing3 {
+            get {
+                object obj = ResourceManager.GetObject("keen6_world_map_bloogwater_crossing3", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap key_card_acquired {
             get {
                 object obj = ResourceManager.GetObject("key_card_acquired", resourceCulture);

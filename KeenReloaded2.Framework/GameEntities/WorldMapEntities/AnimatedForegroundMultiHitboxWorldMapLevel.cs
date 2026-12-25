@@ -41,7 +41,7 @@ namespace KeenReloaded2.Framework.GameEntities.WorldMapEntities
                     var imageFiles = Directory.GetFiles(fullPath);
                     _imageList = imageFiles.Select(f =>
                     {
-                        Image image = Image.FromFile(Path.Combine(Environment.CurrentDirectory, f));
+                        Image image = SpriteSheet.ImageCache.GetImage(Path.Combine(Environment.CurrentDirectory, f));
                         image.Tag = f;
                         return image;
                     }).ToArray();

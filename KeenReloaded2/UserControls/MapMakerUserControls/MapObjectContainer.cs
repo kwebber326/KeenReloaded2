@@ -53,7 +53,7 @@ namespace KeenReloaded2.UserControls.MapMakerUserControls
                 string fileExtension = files[i].Substring(files[i].LastIndexOf('.') + 1);
                 if (fileExtension == "png" || fileExtension == "jpg" || fileExtension == "bmp")
                 {
-                    var image = Image.FromFile(files[i]);
+                    var image = ImageToObjectCreationFactory.GetImageFromFile(files[i]);
                     PictureBox pb = new PictureBox();
                     pb.Location = new Point(x, y);
                     pb.SizeMode = PictureBoxSizeMode.AutoSize;

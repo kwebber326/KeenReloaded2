@@ -1,4 +1,5 @@
-﻿using System;
+﻿using KeenReloaded2.Entities.ReferenceData;
+using System;
 using System.Collections.Generic;
 using System.Drawing;
 using System.Linq;
@@ -21,7 +22,7 @@ namespace KeenReloaded2.Entities
             this.ImageControl = new PictureBox();
             this.ImageControl.SizeMode = PictureBoxSizeMode.AutoSize;
             _imageFilePath = imageFilePath;
-            this.ImageControl.Image = Image.FromFile(imageFilePath);
+            this.ImageControl.Image = ImageToObjectCreationFactory.GetImageFromFile(imageFilePath);
             this.ImageControl.ImageLocation = imageFilePath;
             this.ConstructorParameters = constructorParamaters ?? new MapMakerObjectProperty[0];
         }

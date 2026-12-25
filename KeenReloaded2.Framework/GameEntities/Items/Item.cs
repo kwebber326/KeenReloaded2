@@ -38,7 +38,7 @@ namespace KeenReloaded2.Framework.GameEntities.Items
                 try
                 {
                     string imagePath = Path.Combine(resourcesDirectory, imageName + ".png");
-                    _sprite = Image.FromFile(imagePath);
+                    _sprite = SpriteSheet.ImageCache.GetImage(imagePath);
                 }
                 catch (Exception ex)
                 {

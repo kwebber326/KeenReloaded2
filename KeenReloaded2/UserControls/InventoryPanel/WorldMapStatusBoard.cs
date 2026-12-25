@@ -269,7 +269,7 @@ namespace KeenReloaded2.UserControls.InventoryPanel
             foreach (var key in keys)
             {
                 string imgPath = Path.Combine(mainPath, key);
-                Image img = Image.FromFile(imgPath);
+                Image img = ImageToObjectCreationFactory.GetImageFromFile(imgPath);
                 img = BitMapTool.ResizeImage(img, 32, 32);
                 images.Add(img);
                 locations.Add(new Point(x, y));

@@ -8,6 +8,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using KeenReloaded2.Entities;
+using KeenReloaded2.Entities.ReferenceData;
 using KeenReloaded2.Utilities;
 using KeenReloaded2.ControlEventArgs;
 using KeenReloaded2.Framework.GameEntities.Interfaces;
@@ -54,7 +55,7 @@ namespace KeenReloaded2.UserControls.MapMakerUserControls
             _mapMakerObject = mapMakerObject;
 
             if (!string.IsNullOrEmpty(mapMakerObject.ImageControl?.ImageLocation))
-                pbObjectImage.Image = Image.FromFile(mapMakerObject.ImageControl.ImageLocation);
+                pbObjectImage.Image = ImageToObjectCreationFactory.GetImageFromFile(mapMakerObject.ImageControl.ImageLocation);
 
             lblHeader.Text = $"{mapMakerObject.ObjectType.Name} Properties:";
             var gameObjects = _gameObjectMappings?.Select(g => g.GameObject).ToList();

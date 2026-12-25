@@ -341,6 +341,7 @@
     <Compile Include="GameEntities\Weapons\ShotgunNeuralStunner.cs" />
     <Compile Include="GameEntities\Weapons\SMGNeuralStunner.cs" />
     <Compile Include="GameEntities\Weapons\SnakeGun.cs" />
+    <Compile Include="GameEntities\WorldMapEntities\AnimatedBarrierLevel.cs" />
     <Compile Include="GameEntities\WorldMapEntities\AnimatedForegroundMultiHitboxWorldMapLevel.cs" />
     <Compile Include="GameEntities\WorldMapEntities\BarrierLevel.cs" />
     <Compile Include="GameEntities\WorldMapEntities\ForeGroundMultiHitboxWorldMapLevel.cs" />
@@ -6827,6 +6828,15 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\Keen_level_entry1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\keen6_world_map_bloogwater_crossing1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\keen6_world_map_bloogwater_crossing2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\keen6_world_map_bloogwater_crossing3.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
