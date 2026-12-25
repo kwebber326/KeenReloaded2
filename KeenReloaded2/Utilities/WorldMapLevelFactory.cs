@@ -1425,7 +1425,7 @@ namespace KeenReloaded2.Utilities
                     };
 
                 var episodeProp = properties.FirstOrDefault(p => p.PropertyName == "episode");
-                if (episodeProp != null) episodeProp.Value = GeneralGameConstants.Episodes.EPISODE_5;
+                if (episodeProp != null) episodeProp.Value = GeneralGameConstants.Episodes.EPISODE_6;
 
                 properties.Add(new MapMakerObjectProperty()
                 {

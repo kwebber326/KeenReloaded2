@@ -60,7 +60,7 @@ namespace KeenReloaded2.Framework.GameEntities.Constructs.Checkpoints
             string activatorGuids = string.Join(arraySeparator, this.ToggleObjects.Select(t => t.ActivationID));
             string activatorStr = arrayStart + activatorGuids + arrayEnd;
 
-            string imgTag = nameof(Properties.Resources.keen4_flag_base_yellow) + "_wm";
+            string imgTag = nameof(Properties.Resources.keen6_flag_hand_opened) + "_wm";
 
             return $"{imgTag}{separator}{area.X}{separator}{area.Y}{separator}{area.Width}{separator}{area.Height}{separator}{_zIndex}{separator}{activatorStr}";
         }
