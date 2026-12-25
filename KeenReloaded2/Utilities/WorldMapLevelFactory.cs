@@ -1399,16 +1399,21 @@ namespace KeenReloaded2.Utilities
             }
             else if (imgName.Contains("keen6_world_map_bloogwater_crossing_c2"))
             {
+                var hitboxesForCollision = new Rectangle[]
+                   {
+                        new Rectangle(0, 64, 28, 64),
+                        new Rectangle(32, 90, 34, 38),
+                        new Rectangle(64, 0, 64, 28),
+                        new Rectangle(99, 28, 28, 34),
+                        new Rectangle(46, 46, 34, 28),
+                        new Rectangle(73, 36, 20, 30)
+                   };
                 properties.Add(new MapMakerObjectProperty()
                 {
                     PropertyName = "hitboxes",
                     DisplayName = "Hitboxes:",
                     DataType = typeof(Rectangle[]),
-                    Value = new Rectangle[]
-                   {
-                        new Rectangle(64, 0, 64, 64),
-                        new Rectangle(0, 64, 64, 64)
-                   },
+                    Value = hitboxesForCollision,
                     Hidden = true
                 });
 
@@ -1444,7 +1449,8 @@ namespace KeenReloaded2.Utilities
                     PropertyName = "spriteSheet",
                     DataType = typeof(Image[]),
                     Value = SpriteSheet.BloogwaterCrossingImages,
-                    Hidden = true
+                    Hidden = true,
+                    IsIgnoredInMapData = true
                 });
 
                 properties.Add(new MapMakerObjectProperty()
@@ -1453,6 +1459,18 @@ namespace KeenReloaded2.Utilities
                     DisplayName = "Animation Delay:",
                     DataType = typeof(int),
                     Value = 2,
+                });
+
+                properties.Add(new MapMakerObjectProperty()
+                {
+                    PropertyName = "hitboxesToRemove",
+                    DataType = typeof(Rectangle[]),
+                    Value = new Rectangle[] {
+                        hitboxesForCollision[4],
+                        hitboxesForCollision.Last()
+                    },
+                    Hidden =true, 
+                    IsIgnoredInMapData=true
                 });
 
                 obj = new MapMakerObject(typeof(AnimatedBarrierLevel),
