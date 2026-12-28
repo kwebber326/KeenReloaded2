@@ -4561,6 +4561,9 @@
   <data name="keen6_rocket_card" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\keen6_rocket_card.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
+  <data name="keen6_roots_block" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\keen6_roots_block.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
   <data name="keen6_root_beer_float1" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\keen6_root_beer_float1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>

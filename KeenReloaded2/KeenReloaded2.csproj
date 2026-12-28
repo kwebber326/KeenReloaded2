@@ -7430,5 +7430,8 @@
   <ItemGroup>
     <None Include="Resources\keen6_world_map_bloogwater_crossing3.png" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\keen6_roots_block.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

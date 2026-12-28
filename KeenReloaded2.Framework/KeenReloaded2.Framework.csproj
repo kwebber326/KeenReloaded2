@@ -328,6 +328,7 @@
     <Compile Include="GameEntities\Tiles\Walls\Keen5AltWallRight.cs" />
     <Compile Include="GameEntities\Tiles\Walls\Keen5IronBeam.cs" />
     <Compile Include="GameEntities\Tiles\Walls\Keen5PortalWall.cs" />
+    <Compile Include="GameEntities\Tiles\Walls\Keen6RootsGround.cs" />
     <Compile Include="GameEntities\Tiles\Walls\LeftEdgeWallTile.cs" />
     <Compile Include="GameEntities\Tiles\Walls\MiddleWallTile.cs" />
     <Compile Include="GameEntities\Tiles\Walls\RightEdgeWallTile.cs" />
@@ -6837,6 +6838,9 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\keen6_world_map_bloogwater_crossing3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\keen6_roots_block.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

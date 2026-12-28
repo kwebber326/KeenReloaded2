@@ -2244,6 +2244,20 @@ namespace KeenReloaded2.Framework.SpriteSheet
 
         #region keen6
 
+        private static Image _keen6RootsBlock;
+
+        public static Image Keen6RootsBlock
+        {
+            get
+            {
+                if (_keen6RootsBlock == null)
+                {
+                    _keen6RootsBlock = Properties.Resources.keen6_roots_block;
+                }
+                return _keen6RootsBlock;
+            }
+        }
+
         private static Image _keen6DomeWallEdgeLeft;
 
         public static Image Keen6DomeWallEdgeLeft

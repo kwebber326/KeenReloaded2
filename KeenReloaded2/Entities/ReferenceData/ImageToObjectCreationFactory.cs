@@ -686,6 +686,10 @@ namespace KeenReloaded2.Entities.ReferenceData
             string ironBeamKey = nameof(Properties.Resources.keen5_iron_beam);
             AddSimpleGameObject(backgroundReferenceData, keen5BlackTileFiles, ironBeamKey, typeof(Keen5IronBeam), null, 10);
 
+            //keen 6 alt tiles
+            string rootsKey = nameof(Properties.Resources.keen6_roots_block);
+            AddSimpleGameObject(backgroundReferenceData, keen6ForestTileFiles, rootsKey, typeof(Keen6RootsGround), null, 10);
+
             //keen 6 final level platforms
             #region keen 6 final
             string keen6FinalTileDirectory = GetImageDirectory(MapMakerConstants.Categories.OBJECT_CATEGORY_TILES, "keen6", Biomes.BIOME_KEEN6_FINAL);
