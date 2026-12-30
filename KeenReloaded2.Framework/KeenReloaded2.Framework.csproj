@@ -278,6 +278,7 @@
     <Compile Include="GameEntities\SpaceHashGrid.cs" />
     <Compile Include="GameEntities\Tiles\Ceilings\CeilingTile.cs" />
     <Compile Include="GameEntities\Tiles\CustomTiles\CustomStructure.cs" />
+    <Compile Include="GameEntities\Tiles\CustomTiles\UpdatableCustomStructure.cs" />
     <Compile Include="GameEntities\Tiles\DestructibleCollisionTile.cs" />
     <Compile Include="GameEntities\Tiles\Floors\FloorToPlatformTile.cs" />
     <Compile Include="GameEntities\Tiles\Floors\Keen6SingleBlock.cs" />

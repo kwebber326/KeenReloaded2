@@ -18,12 +18,12 @@ namespace KeenReloaded2.Framework.GameEntities.Tiles.CustomTiles
     {
         private readonly CollisionType _collisionType;
         private readonly Rectangle[] _hitBoxes;
-        private readonly Rectangle _area;
-        private readonly string _imageFile;
-        private readonly string _imageName;
-        private readonly List<CollisionObject> _collisionTiles;
-        private readonly int _zIndex;
-        private Image _sprite;
+        protected readonly Rectangle _area;
+        protected readonly string _imageFile;
+        protected readonly string _imageName;
+        protected readonly List<CollisionObject> _collisionTiles;
+        protected readonly int _zIndex;
+        protected Image _sprite;
 
         public CustomStructure(Rectangle area, SpaceHashGrid grid, int zIndex,
             CollisionType collisionType, string imageFile, Rectangle[] hitBoxes) : base(grid, area)

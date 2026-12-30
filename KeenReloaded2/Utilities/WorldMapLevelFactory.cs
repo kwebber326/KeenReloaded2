@@ -1899,6 +1899,34 @@ namespace KeenReloaded2.Utilities
                 obj = new MapMakerObject(typeof(CustomStructure), file, false,
                     properties.ToArray());
             }
+            else if (file.Contains("keen6_world_map_tree"))
+            {
+
+                Rectangle baseOfTree = new Rectangle(0, img.Height - 10, img.Width, 10);
+                hitBoxListProp.Value = new Rectangle[]
+                {
+                    baseOfTree
+                };
+
+                Rectangle foreground = new Rectangle(0, 0, img.Width, img.Height);
+
+                var foregroundList = new Rectangle[]
+                {
+                    foreground
+                };
+                MapMakerObjectProperty foregroundProp = new MapMakerObjectProperty()
+                {
+                    PropertyName = "foregroundAreas",
+                    Hidden = true,
+                    DataType = typeof(Rectangle[]),
+                    Value = foregroundList
+                };
+
+                properties.Add(foregroundProp);
+
+                obj = new MapMakerObject(typeof(UpdatableCustomStructure), file, false,
+                      properties.ToArray());
+            }
 
             return obj;
         }
