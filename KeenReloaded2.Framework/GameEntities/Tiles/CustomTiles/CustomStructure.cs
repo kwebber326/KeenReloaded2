@@ -63,7 +63,7 @@ namespace KeenReloaded2.Framework.GameEntities.Tiles.CustomTiles
             string hitBoxArrStr = BuildRectangleArrayStringRepresentation(_hitBoxes);
             return $"{_imageName}{separator}{_area.X}{separator}{_area.Y}{separator}" +
                    $"{_area.Width}{separator}{_area.Height}{separator}{_zIndex}{separator}" +
-                   $"{_collisionType}{separator}{_imageFile}{separator}{hitBoxArrStr}";
+                   $"{_collisionType}{separator}{hitBoxArrStr}";
         }
     }
 }

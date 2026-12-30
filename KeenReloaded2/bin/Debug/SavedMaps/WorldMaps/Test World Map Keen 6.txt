@@ -10,28 +10,21 @@ keen6_world_map_rocky_surface17|100|460|32|32|keen6_world_map_rocky_surface17|Fa
 keen6_world_map_rocky_surface16|68|460|32|32|keen6_world_map_rocky_surface16|False|0
 keen6_world_map_rocky_surface1|68|428|32|32|keen6_world_map_rocky_surface1|False|0
 keen6_world_map_rocky_surface4|164|460|32|32|keen6_world_map_rocky_surface4|False|0
-keen6_world_map_planet_ground_corner_bottom_left|736|0|32|32|10|BLOCK|C:\Users\kjw2\Source\Repos\KeenReloaded2\KeenReloaded2\bin\Debug\MapMakerObjects\WorldMapObjects\world_map_keen6\Structures\keen6_world_map_planet_ground_corner_bottom_left.png|[0,0,6,4,0,4,12,4,0,8,16,4,0,12,20,4,0,16,22,4,0,20,26,4,0,24,30,4,0,28,32,4]
-keen6_world_map_planet_ground_corner_top_left|736|32|32|32|10|BLOCK|C:\Users\kjw2\Source\Repos\KeenReloaded2\KeenReloaded2\bin\Debug\MapMakerObjects\WorldMapObjects\world_map_keen6\Structures\keen6_world_map_planet_ground_corner_top_left.png|[0,0,32,4,0,4,28,4,0,8,24,4,0,12,22,4,0,16,18,4,0,20,12,4,0,24,10,4,0,28,4,4]
-keen6_world_map_planet_ground_wide_corner_bottom_right|672|64|64|32|10|BLOCK|C:\Users\kjw2\Source\Repos\KeenReloaded2\KeenReloaded2\bin\Debug\MapMakerObjects\WorldMapObjects\world_map_keen6\Structures\keen6_world_map_planet_ground_wide_corner_bottom_right.png|[56,0,8,4,44,4,20,4,40,8,24,4,32,12,32,4,24,16,40,4,14,20,50,4,8,24,56,4,0,28,64,4]
-keen6_world_map_planet_ground_wide_corner_bottom_right|608|96|64|32|10|BLOCK|C:\Users\kjw2\Source\Repos\KeenReloaded2\KeenReloaded2\bin\Debug\MapMakerObjects\WorldMapObjects\world_map_keen6\Structures\keen6_world_map_planet_ground_wide_corner_bottom_right.png|[56,0,8,4,44,4,20,4,40,8,24,4,32,12,32,4,24,16,40,4,14,20,50,4,8,24,56,4,0,28,64,4]
-keen6_world_map_planet_ground_corner_bottom_right|82|100|32|32|10|BLOCK|C:\Users\kjw2\Source\Repos\KeenReloaded2\KeenReloaded2\bin\Debug\MapMakerObjects\WorldMapObjects\world_map_keen6\Structures\keen6_world_map_planet_ground_corner_bottom_right.png|[24,0,8,4,20,4,12,4,16,8,16,4,12,12,20,4,8,16,24,8,0,24,32,8]
-keen6_world_map_planet_ground_corner_bottom_left|82|68|32|32|10|BLOCK|C:\Users\kjw2\Source\Repos\KeenReloaded2\KeenReloaded2\bin\Debug\MapMakerObjects\WorldMapObjects\world_map_keen6\Structures\keen6_world_map_planet_ground_corner_bottom_left.png|[0,0,6,4,0,4,12,4,0,8,16,4,0,12,20,4,0,16,22,4,0,20,26,4,0,24,30,4,0,28,32,4]
-keen6_world_map_planet_ground_wide_corner_top_right|62|374|64|32|10|BLOCK|C:\Users\kjw2\Source\Repos\KeenReloaded2\KeenReloaded2\bin\Debug\MapMakerObjects\WorldMapObjects\world_map_keen6\Structures\keen6_world_map_planet_ground_wide_corner_top_right.png|[0,0,64,4,8,4,56,4,14,8,50,4,24,12,40,4,30,16,34,4,38,20,26,4,48,24,16,4,54,28,10,4]
-keen6_world_map_planet_rock_edge_top_left|72|301|64|32|10|BLOCK|C:\Users\kjw2\Source\Repos\KeenReloaded2\KeenReloaded2\bin\Debug\MapMakerObjects\WorldMapObjects\world_map_keen6\Structures\keen6_world_map_planet_rock_edge_top_left.png|[56,0,8,4,48,4,16,4,40,8,24,4,32,12,32,4,24,16,40,4,16,20,48,4,8,24,56,4,4,28,60,4]
-keen6_world_map_planet_rock_edge_top_left_narrow|223|505|32|32|10|BLOCK|C:\Users\kjw2\Source\Repos\KeenReloaded2\KeenReloaded2\bin\Debug\MapMakerObjects\WorldMapObjects\world_map_keen6\Structures\keen6_world_map_planet_rock_edge_top_left_narrow.png|[30,0,2,4,24,4,8,4,20,8,12,4,18,12,14,4,12,16,20,4,8,20,24,4,4,24,28,4,0,28,32,4]
-keen6_world_map_planet_ground_wide_corner_top_right|469|421|64|32|10|BLOCK|C:\Users\kjw2\Source\Repos\KeenReloaded2\KeenReloaded2\bin\Debug\MapMakerObjects\WorldMapObjects\world_map_keen6\Structures\keen6_world_map_planet_ground_wide_corner_top_right.png|[0,0,64,4,8,4,56,4,14,8,50,4,24,12,40,4,30,16,34,4,38,20,26,4,48,24,16,4,54,28,10,4]
-keen6_world_map_bloogwater_crossing_c2|220|171|128|128|10|Bloogwater Blitz|Keen cautiously navigates the Bloogwater Crossing|Aliens Ate My Babysitter|bloogwater_original.wav|f654748f-ba60-42ef-b9c1-5aa7590c0d90|[34,36,60,58]|[0,64,28,64,32,90,34,38,64,0,64,28,99,28,28,34,46,46,34,28,73,36,20,30]|[]|True|2
-keen6_world_map_dome_c1|512|203|162|160|10|test level|sample text|Aliens Ate My Babysitter|keen6_dome.wav|f18216bb-9155-40fc-bd5c-33f3ab8931a3|[16,82,132,64]|[13,59,19,36,0,96,16,46,64,96,40,64,102,98,59,29,102,128,43,30,18,57,134,24,44,150,60,10]|[16,116,12,8,16,128,12,6,16,134,8,4,23,108,2,2,46,74,94,76,46,148,60,12,13,91,17,13,19,80,32,16,64,0,36,4,56,4,52,4,50,8,64,4,40,12,84,4,40,16,90,8,34,24,96,10,32,34,100,4,26,38,112,4,24,42,118,12,20,54,122,4,18,58,126,2]
-keen6_world_map_tree1|248|98|30|61|10|BLOCK|C:\Users\kjw2\Source\Repos\KeenReloaded2\KeenReloaded2\bin\Debug\MapMakerObjects\WorldMapObjects\world_map_keen6\Structures\keen6_world_map_tree1.png|[0,51,30,10]
-keen6_world_map_tree2|309|92|26|64|10|BLOCK|C:\Users\kjw2\Source\Repos\KeenReloaded2\KeenReloaded2\bin\Debug\MapMakerObjects\WorldMapObjects\world_map_keen6\Structures\keen6_world_map_tree2.png|[0,54,26,10]
-keen6_world_map_tree3|354|98|24|54|10|BLOCK|C:\Users\kjw2\Source\Repos\KeenReloaded2\KeenReloaded2\bin\Debug\MapMakerObjects\WorldMapObjects\world_map_keen6\Structures\keen6_world_map_tree3.png|[0,44,24,10]
-keen6_world_map_emerald_city_c1|745|151|96|116|10|test level|testing|Aliens Ate My Babysitter|keen6_dome.wav|7584e331-589f-45bd-a799-8631304f3096|[6,21,81,81]|[0,114,96,2]|[0,0,96,116]
-keen6_world_map_management_district_c1|783|376|114|60|10|test level|testing123|Aliens Ate My Babysitter|guard_post.wav|a8844048-f402-47a4-a68d-9278d8e56312|[0,0,114,60]|[]|[0,0,114,60]
-keen6_world_map_final_level_c1|296|402|128|160|10|test level||Aliens Ate My Babysitter|aliens.wav|e7f508c7-f36c-4f1f-a28f-b9d1bef7fd3a|[58,52,54,28,32,80,90,68,32,148,66,10]|[16,42,98,10,14,52,44,28,2,80,32,70,14,150,44,10,112,52,6,28,122,80,4,68]|[0,0,128,84,0,84,82,2,0,86,80,4,0,90,78,2,0,92,76,4,0,96,74,4,0,100,72,6,0,106,70,4,0,110,68,6,0,116,66,6,0,122,64,6,0,128,62,8,0,136,60,10,0,146,58,14,114,84,14,2,116,86,12,8,118,94,10,8,120,102,8,12,122,114,6,20,118,134,10,10,116,144,10,2,114,146,8,2,86,84,10,10,86,94,8,4,86,98,6,2,104,84,6,10,102,94,6,2,80,144,2,4,78,148,4,4,76,152,6,2,74,154,8,2,72,156,10,2]
-keen6_world_map_planet_ground_plain|220|171|32|32|keen6_world_map_planet_ground_plain|False|12
-keen6_world_map_planet_ground_plain|316|265|32|34|keen6_world_map_planet_ground_plain|False|12
-keen_stop_up|200|64|16|16
-keen6_flag_hand_opened_wm|354|175|32|32|10|[f654748f-ba60-42ef-b9c1-5aa7590c0d90]
-keen6_flag_hand_opened_wm|678|332|32|32|10|[f18216bb-9155-40fc-bd5c-33f3ab8931a3]
-keen6_flag_hand_opened_wm|909|405|32|32|10|[a8844048-f402-47a4-a68d-9278d8e56312]
-keen6_flag_hand_opened_wm|851|227|32|32|10|[7584e331-589f-45bd-a799-8631304f3096]
+keen6_world_map_planet_ground_corner_top_left|366|196|32|32|10|BLOCK|[0,0,32,4,0,4,28,4,0,8,24,4,0,12,22,4,0,16,18,4,0,20,12,4,0,24,10,4,0,28,4,4]
+keen6_world_map_planet_ground_corner_bottom_right|366|164|32|32|10|BLOCK|[24,0,8,4,20,4,12,4,16,8,16,4,12,12,20,4,8,16,24,8,0,24,32,8]
+keen6_world_map_planet_ground_corner_bottom_left|398|164|32|32|10|BLOCK|[0,0,6,4,0,4,12,4,0,8,16,4,0,12,20,4,0,16,22,4,0,20,26,4,0,24,30,4,0,28,32,4]
+keen6_world_map_planet_ground_wide_corner_bottom_right|302|196|64|32|10|BLOCK|[56,0,8,4,44,4,20,4,40,8,24,4,32,12,32,4,24,16,40,4,14,20,50,4,8,24,56,4,0,28,64,4]
+keen6_world_map_planet_ground_wide_corner_top_left|302|228|64|32|10|BLOCK|[0,0,64,4,0,4,62,4,0,8,50,4,0,12,44,4,0,16,38,4,0,20,28,4,0,24,20,4,0,28,12,4]
+keen6_world_map_planet_rock_border_bottom1|270|228|32|32|10|keen6_world_map_planet_rock_border_bottom1.png
+keen6_world_map_planet_rock_border_bottom2|238|228|32|32|10|keen6_world_map_planet_rock_border_bottom2.png
+keen6_world_map_planet_rock_border_bottom3|206|228|32|32|10|keen6_world_map_planet_rock_border_bottom3.png
+keen6_world_map_planet_forest|78|228|128|128|10|keen6_world_map_planet_forest.png
+keen6_world_map_planet_rock_purple1|78|196|32|32|10|keen6_world_map_planet_rock_purple1.png
+keen6_world_map_planet_rock_purple2|110|196|32|32|10|keen6_world_map_planet_rock_purple2.png
+keen6_world_map_planet_rock_red2|142|196|32|32|10|keen6_world_map_planet_rock_red2.png
+keen6_world_map_tree1|230|124|30|61|10|BLOCK|[0,51,30,10]
+keen6_world_map_tree2|148|121|26|64|10|BLOCK|[0,54,26,10]
+keen6_world_map_tree3|191|124|24|54|10|BLOCK|[0,44,24,10]
+keen6_world_map_bloogwater_crossing_c2|366|326|128|128|10|Bloogwater Blitz|Keen cautiously navigates the bloogwaters|Aliens Ate My Babysitter|bloogwater_original.wav|d0b10fb8-1714-4f20-a038-0cb0d45ca1a4|[34,36,60,58]|[0,64,28,64,32,90,34,38,64,0,64,28,99,28,28,34,46,46,34,28,73,36,20,30]|[]|True|2
+keen_stop_up|200|200|16|16
+keen6_flag_hand_opened_wm|514|409|32|32|10|[d0b10fb8-1714-4f20-a038-0cb0d45ca1a4]

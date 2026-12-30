@@ -1750,7 +1750,8 @@ namespace KeenReloaded2.Utilities
                              PropertyName = "imageFile",
                              DataType = typeof(string),
                              Value = file,
-                             Hidden = true
+                             Hidden = true,
+                             IsIgnoredInMapData = true
                          }
                     };
 

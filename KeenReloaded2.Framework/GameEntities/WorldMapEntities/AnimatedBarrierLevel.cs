@@ -31,11 +31,14 @@ namespace KeenReloaded2.Framework.GameEntities.WorldMapEntities
         {
             _isActive = false;
             _sprite = null;
-            var removalTiles = _collisionTiles.Where(t =>
-                _hitBoxesToRemove.Any(h => h.Equals(t.HitBox)));
-            foreach (InvisibleTile tile in removalTiles)
+            if (_hitBoxesToRemove != null)
             {
-                tile.RemoveTileFromGrid();
+                var removalTiles = _collisionTiles.Where(t =>
+                    _hitBoxesToRemove.Any(h => h.Equals(t.HitBox)));
+                foreach (InvisibleTile tile in removalTiles)
+                {
+                    tile.RemoveTileFromGrid();
+                }
             }
         }
 
