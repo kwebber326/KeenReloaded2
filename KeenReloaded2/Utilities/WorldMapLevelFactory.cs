@@ -1615,6 +1615,93 @@ namespace KeenReloaded2.Utilities
                 obj = new MapMakerObject(typeof(ForeGroundMultiHitboxWorldMapLevel),
                     file, false, properties.ToArray());
             }
+            else if (imgName.Contains("keen6_world_map_final_level_c1"))
+            {
+                properties.Add(new MapMakerObjectProperty()
+                {
+                    PropertyName = "hitboxes",
+                    DisplayName = "Hitboxes:",
+                    DataType = typeof(Rectangle[]),
+                    Value = new Rectangle[]
+                    {
+                        //ceiling, 32 pixels above the top of the entry way
+                        new Rectangle(16, 42, 98, 10),
+                        //left side
+                        new Rectangle(14, 52, 44, 28),
+                        new Rectangle(2, 80, 32, 70),
+                        new Rectangle(14, 150, 44, 10),
+                        //right side
+                        new Rectangle(112, 52, 6, 28),
+                        new Rectangle(122, 80, 4, 68)
+                    },
+                    Hidden = true
+                });
+
+                var entryPointProp = properties.FirstOrDefault(p => p.PropertyName == "entryPoints");
+                if (entryPointProp != null)
+                    entryPointProp.Value = new Rectangle[]
+                    {
+                        //inside of the dome, above the entry way
+                        new Rectangle(58, 52, 54, 28),
+                        //entry way
+                        new Rectangle(32, 80, 90, 68),
+                        new Rectangle(32, 148, 66, 10)
+                    };
+
+                var episodeProp = properties.FirstOrDefault(p => p.PropertyName == "episode");
+                if (episodeProp != null) episodeProp.Value = GeneralGameConstants.Episodes.EPISODE_6;
+
+                properties.Add(new MapMakerObjectProperty()
+                {
+                    PropertyName = "foregroundAreas",
+                    DisplayName = "Foreground Areas:",
+                    DataType = typeof(Rectangle[]),
+                    Value = new Rectangle[]
+                    {
+                        //everything above the entry way, including the dome cap
+                        new Rectangle(0, 0, 128, 84),
+                        //left side of the entry way
+                        new Rectangle(0, 84, 82, 2),
+                        new Rectangle(0, 86, 80, 4),
+                        new Rectangle(0, 90, 78, 2),
+                        new Rectangle(0, 92, 76, 4),
+                        new Rectangle(0, 96, 74, 4),
+                        new Rectangle(0, 100, 72, 6),
+                        new Rectangle(0, 106, 70, 4),
+                        new Rectangle(0, 110, 68, 6),
+                        new Rectangle(0, 116, 66, 6),
+                        new Rectangle(0, 122, 64, 6),
+                        new Rectangle(0, 128, 62, 8),
+                        new Rectangle(0, 136, 60, 10),
+                        new Rectangle(0, 146, 58, 14),
+                        //right side of the entry way
+                        new Rectangle(114, 84, 14, 2),
+                        new Rectangle(116, 86, 12, 8),
+                        new Rectangle(118, 94, 10, 8),
+                        new Rectangle(120, 102, 8, 12),
+                        new Rectangle(122, 114, 6, 20),
+                        new Rectangle(118, 134, 10, 10),
+                        new Rectangle(116, 144, 10, 2),
+                        new Rectangle(114, 146, 8, 2),
+                        //upper teeth
+                        new Rectangle(86, 84, 10, 10),
+                        new Rectangle(86, 94, 8, 4),
+                        new Rectangle(86, 98, 6, 2),
+                        new Rectangle(104, 84, 6, 10),
+                        new Rectangle(102, 94, 6, 2),
+                        //lower tooth
+                        new Rectangle(80, 144, 2, 4),
+                        new Rectangle(78, 148, 4, 4),
+                        new Rectangle(76, 152, 6, 2),
+                        new Rectangle(74, 154, 8, 2),
+                        new Rectangle(72, 156, 10, 2)
+                    },
+                    Hidden = true
+                });
+
+                obj = new MapMakerObject(typeof(ForeGroundMultiHitboxWorldMapLevel),
+                    file, false, properties.ToArray());
+            }
 
             return obj;
         }

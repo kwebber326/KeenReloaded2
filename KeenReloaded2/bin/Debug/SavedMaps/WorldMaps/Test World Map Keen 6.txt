@@ -27,6 +27,7 @@ keen6_world_map_tree2|309|92|26|64|10|BLOCK|C:\Users\kjw2\Source\Repos\KeenReloa
 keen6_world_map_tree3|354|98|24|54|10|BLOCK|C:\Users\kjw2\Source\Repos\KeenReloaded2\KeenReloaded2\bin\Debug\MapMakerObjects\WorldMapObjects\world_map_keen6\Structures\keen6_world_map_tree3.png|[0,44,24,10]
 keen6_world_map_emerald_city_c1|745|151|96|116|10|test level|testing|Aliens Ate My Babysitter|keen6_dome.wav|7584e331-589f-45bd-a799-8631304f3096|[6,21,81,81]|[0,114,96,2]|[0,0,96,116]
 keen6_world_map_management_district_c1|783|376|114|60|10|test level|testing123|Aliens Ate My Babysitter|guard_post.wav|a8844048-f402-47a4-a68d-9278d8e56312|[0,0,114,60]|[]|[0,0,114,60]
+keen6_world_map_final_level_c1|296|402|128|160|10|test level||Aliens Ate My Babysitter|aliens.wav|e7f508c7-f36c-4f1f-a28f-b9d1bef7fd3a|[58,52,54,28,32,80,90,68,32,148,66,10]|[16,42,98,10,14,52,44,28,2,80,32,70,14,150,44,10,112,52,6,28,122,80,4,68]|[0,0,128,84,0,84,82,2,0,86,80,4,0,90,78,2,0,92,76,4,0,96,74,4,0,100,72,6,0,106,70,4,0,110,68,6,0,116,66,6,0,122,64,6,0,128,62,8,0,136,60,10,0,146,58,14,114,84,14,2,116,86,12,8,118,94,10,8,120,102,8,12,122,114,6,20,118,134,10,10,116,144,10,2,114,146,8,2,86,84,10,10,86,94,8,4,86,98,6,2,104,84,6,10,102,94,6,2,80,144,2,4,78,148,4,4,76,152,6,2,74,154,8,2,72,156,10,2]
 keen6_world_map_planet_ground_plain|220|171|32|32|keen6_world_map_planet_ground_plain|False|12
 keen6_world_map_planet_ground_plain|316|265|32|34|keen6_world_map_planet_ground_plain|False|12
 keen_stop_up|200|64|16|16
