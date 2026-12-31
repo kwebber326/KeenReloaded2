@@ -4,7 +4,6 @@ using System.Linq;
 using System.Text;
 using System.Drawing;
 using KeenReloaded2.Framework.Enums;
-using KeenReloaded2.Framework.GameEntities.Tiles;
 using KeenReloaded2.Framework.GameEntities.Players;
 using KeenReloaded2.Framework.GameEntities;
 using KeenReloaded2.Utilities;
@@ -13,7 +12,6 @@ using KeenReloaded.Framework.Utilities;
 using KeenReloaded2.Framework.GameEntities.Constructs;
 using KeenReloaded2.Framework.GameEventArgs;
 using KeenReloaded2.Constants;
-using KeenReloaded2.Framework.GameEntities.Items;
 
 namespace KeenReloaded.Framework
 {

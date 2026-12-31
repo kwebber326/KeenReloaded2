@@ -1702,6 +1702,115 @@ namespace KeenReloaded2.Utilities
                 obj = new MapMakerObject(typeof(ForeGroundMultiHitboxWorldMapLevel),
                     file, false, properties.ToArray());
             }
+            else if (imgName.Contains("keen6_world_map_space_station_c1"))
+            {
+                properties.Add(new MapMakerObjectProperty()
+                {
+                    PropertyName = "hitboxes",
+                    DisplayName = "Hitboxes:",
+                    DataType = typeof(Rectangle[]),
+                    Value = new Rectangle[]
+                    {
+                        new Rectangle(74, 69, 112, 79),
+                        new Rectangle(44, 77, 31, 19),
+                        new Rectangle(62, 120, 36, 20)
+                    },
+                    Hidden = true
+                });
+
+                var entryPointProp = properties.FirstOrDefault(p => p.PropertyName == "entryPoints");
+                if (entryPointProp != null)
+                    entryPointProp.Value = new Rectangle[]
+                    {
+                       new Rectangle(23, 96, 79, 34),
+                       new Rectangle(49, 81, 33, 16)
+                    };
+
+                var episodeProp = properties.FirstOrDefault(p => p.PropertyName == "episode");
+                if (episodeProp != null) episodeProp.Value = GeneralGameConstants.Episodes.EPISODE_6;
+
+                properties.Add(new MapMakerObjectProperty()
+                {
+                    PropertyName = "foregroundAreas",
+                    DisplayName = "Foreground Areas:",
+                    DataType = typeof(Rectangle[]),
+                    Value = new Rectangle[]
+                      {
+                          //antenna and the tops of the bars where they converge
+                          new Rectangle(114, 0, 16, 24),
+                          new Rectangle(114, 0, 10, 40),
+                          new Rectangle(114, 0, 18, 4),
+                          new Rectangle(114, 0, 12, 38),
+                          new Rectangle(114, 0, 8, 42),
+                          new Rectangle(114, 0, 4, 48),
+                          new Rectangle(114, 4, 20, 10),
+                          new Rectangle(114, 6, 22, 6),
+                          new Rectangle(112, 8, 8, 38),
+                          new Rectangle(108, 10, 24, 6),
+                          new Rectangle(110, 10, 2, 7),
+                          new Rectangle(112, 18, 20, 6),
+                          //red bars
+                          new Rectangle(132, 20, 24, 18),
+                          new Rectangle(138, 20, 4, 20),
+                          new Rectangle(92, 22, 4, 2),
+                          new Rectangle(96, 22, 16, 44),
+                          new Rectangle(142, 22, 26, 20),
+                          new Rectangle(150, 22, 14, 44),
+                          new Rectangle(150, 22, 16, 40),
+                          new Rectangle(150, 22, 12, 48),
+                          new Rectangle(78, 24, 94, 12),
+                          new Rectangle(168, 24, 2, 36),
+                          new Rectangle(66, 26, 108, 10),
+                          new Rectangle(172, 26, 2, 38),
+                          new Rectangle(56, 28, 24, 12),
+                          new Rectangle(56, 28, 6, 22),
+                          new Rectangle(56, 28, 10, 16),
+                          new Rectangle(52, 30, 20, 12),
+                          new Rectangle(48, 32, 42, 6),
+                          new Rectangle(50, 32, 4, 54),
+                          new Rectangle(44, 34, 14, 46),
+                          new Rectangle(46, 34, 2, 48),
+                          new Rectangle(174, 34, 2, 34),
+                          new Rectangle(42, 36, 22, 10),
+                          new Rectangle(42, 36, 2, 40),
+                          new Rectangle(150, 36, 30, 22),
+                          new Rectangle(38, 38, 6, 30),
+                          new Rectangle(40, 38, 2, 34),
+                          new Rectangle(92, 38, 14, 98),
+                          new Rectangle(170, 38, 14, 24),
+                          new Rectangle(34, 40, 26, 18),
+                          new Rectangle(36, 40, 2, 24),
+                          new Rectangle(90, 40, 2, 84),
+                          new Rectangle(176, 40, 12, 70),
+                          new Rectangle(176, 40, 10, 72),
+                          new Rectangle(86, 42, 30, 10),
+                          new Rectangle(86, 42, 4, 78),
+                          new Rectangle(146, 42, 44, 2),
+                          new Rectangle(84, 44, 22, 74),
+                          new Rectangle(176, 44, 16, 58),
+                          new Rectangle(82, 46, 32, 10),
+                          new Rectangle(176, 46, 18, 50),
+                          new Rectangle(80, 48, 4, 54),
+                          new Rectangle(176, 48, 20, 38),
+                          new Rectangle(78, 50, 6, 48),
+                          new Rectangle(76, 54, 32, 28),
+                          new Rectangle(148, 58, 12, 16),
+                          new Rectangle(48, 72, 12, 12),
+                          new Rectangle(172, 90, 18, 16),
+                          new Rectangle(168, 102, 16, 18),
+                          new Rectangle(166, 106, 12, 16),
+                          new Rectangle(160, 116, 14, 12),
+                          new Rectangle(92, 122, 16, 14),
+                          new Rectangle(154, 122, 6, 14),
+                          new Rectangle(146, 124, 20, 10),
+                          new Rectangle(148, 124, 6, 12)
+                      },
+                    Hidden = true
+                });
+
+                obj = new MapMakerObject(typeof(ForeGroundMultiHitboxWorldMapLevel),
+                    file, false, properties.ToArray());
+            }
 
             return obj;
         }
