@@ -31,6 +31,7 @@ keen6_dome_of_darkness1_c2|580|370|192|178|10|test level|test|Aliens Ate My Baby
 keen6_world_map_emerald_city_c1|89|587|96|116|10|test level|sample text|Aliens Ate My Babysitter|aliens.wav|ba37eec0-c958-4111-aeab-752b2759f154|[6,21,81,81]|[0,114,96,2]|[0,0,96,116]
 keen6_world_map_management_district_c1|501|631|114|60|10|test level|sample text|Aliens Ate My Babysitter|aliens.wav|d5a67c78-864f-4d81-b66f-c7930e97e456|[0,0,114,60]|[]|[0,0,114,60]
 keen6_world_map_factory_c1|243|630|160|186|10|test level|sample text|Aliens Ate My Babysitter|aliens.wav|ebb2a71a-6fda-4733-b023-5687b902ce0c|[64,146,32,40]|[0,26,66,96,95,27,65,95,55,94,8,92,97,94,8,92,0,154,64,32,96,154,64,32]|[0,0,160,92]|[64,122,32,24]
+keen6_world_map_bloog_skyscraper_c1|525|732|160|248|10|Skyscraper|Keen valiantly scales the Bloogtown Skyscraper|Aliens Ate My Babysitter|aliens.wav|c69a1f65-8c34-4725-94fe-e5f430aa21a9|[64,95,31,120]|[0,84,160,94,0,189,64,59,96,156,64,92]|[0,0,160,216]
 keen_stop_up|200|200|16|16
 keen6_flag_hand_opened_wm|514|409|32|32|10|[d0b10fb8-1714-4f20-a038-0cb0d45ca1a4]
 keen6_flag_hand_opened_wm|410|784|32|32|10|[ebb2a71a-6fda-4733-b023-5687b902ce0c]
