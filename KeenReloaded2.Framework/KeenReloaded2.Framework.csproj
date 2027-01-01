@@ -6843,5 +6843,11 @@
   <ItemGroup>
     <None Include="Resources\keen6_roots_block.png" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\keen6_dome_of_darkness1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\keen6_dome_of_darkness2.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

@@ -31,11 +31,6 @@ namespace KeenReloaded2.DialogWindows
             ((System.ComponentModel.ISupportInitialize)(this.pbError)).BeginInit();
             this.SuspendLayout();
             // 
-            // lblText
-            // 
-            this.lblText.Size = new System.Drawing.Size(0, 18);
-            this.lblText.Text = "";
-            // 
             // pbError
             // 
             this.pbError.BackColor = System.Drawing.Color.Transparent;

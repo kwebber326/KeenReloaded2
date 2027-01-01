@@ -4000,6 +4000,12 @@
   <data name="keen6_dome_floor_middle" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\keen6_dome_floor_middle.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
+  <data name="keen6_dome_of_darkness1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\keen6_dome_of_darkness1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="keen6_dome_of_darkness2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\keen6_dome_of_darkness2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
   <data name="keen6_dome_platform_edge_left" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\keen6_dome_platform_edge_left.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>

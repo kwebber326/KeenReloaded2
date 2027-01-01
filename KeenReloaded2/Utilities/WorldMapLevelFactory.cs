@@ -1811,6 +1811,60 @@ namespace KeenReloaded2.Utilities
                 obj = new MapMakerObject(typeof(ForeGroundMultiHitboxWorldMapLevel),
                     file, false, properties.ToArray());
             }
+            else if (imgName.Contains("keen6_dome_of_darkness1_c2"))
+            {
+                properties.Add(new MapMakerObjectProperty()
+                {
+                    PropertyName = "hitboxes",
+                    DisplayName = "Hitboxes:",
+                    DataType = typeof(Rectangle[]),
+                    Value = new Rectangle[]
+                    {
+                            new Rectangle(64, 167, 53, 9),
+                            new Rectangle(116, 157, 28, 17),
+                            new Rectangle(32, 78, 128, 15),
+                            new Rectangle(20, 98, 5, 65),
+                            new Rectangle(27, 87, 33, 6),
+                            new Rectangle(143, 59, 5, 111)
+                    },
+                    Hidden = true
+                });
+
+                var entryPointProp = properties.FirstOrDefault(p => p.PropertyName == "entryPoints");
+                if (entryPointProp != null)
+                    entryPointProp.Value = new Rectangle[]
+                    {
+                        new Rectangle(25, 93, 123, 73)
+                    };
+
+                var episodeProp = properties.FirstOrDefault(p => p.PropertyName == "episode");
+                if (episodeProp != null) episodeProp.Value = GeneralGameConstants.Episodes.EPISODE_6;
+
+                properties.Add(new MapMakerObjectProperty()
+                {
+                    PropertyName = "foregroundAreas",
+                    DisplayName = "Foreground Areas:",
+                    DataType = typeof(Rectangle[]),
+                    Value = new Rectangle[]
+                    {
+                        new Rectangle(0, 0, 192, 112),
+                        new Rectangle(0, 93, 26, 85),
+                        new Rectangle(64, 120, 128, 58),
+                        new Rectangle(56, 115, 6, 7),
+                        new Rectangle(57, 122, 6, 12),
+                        new Rectangle(55, 109, 106, 13),
+                        new Rectangle(25, 100, 17, 16),
+                        new Rectangle(24, 113, 8, 17),
+                        new Rectangle(25, 117, 5, 23),
+                        new Rectangle(28, 114, 10, 14)
+                    },
+                    Hidden = true
+                });
+                properties.AddRange(animatedWorldMapProperties);
+
+                obj = new MapMakerObject(typeof(AnimatedForegroundMultiHitboxWorldMapLevel),
+                    file, false, properties.ToArray());
+            }
 
             return obj;
         }
