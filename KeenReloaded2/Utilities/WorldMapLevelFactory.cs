@@ -1865,6 +1865,61 @@ namespace KeenReloaded2.Utilities
                 obj = new MapMakerObject(typeof(AnimatedForegroundMultiHitboxWorldMapLevel),
                     file, false, properties.ToArray());
             }
+            else if (imgName.Contains("keen6_world_map_factory_c1"))
+            {
+                properties.Add(new MapMakerObjectProperty()
+                {
+                    PropertyName = "hitboxes",
+                    DisplayName = "Hitboxes:",
+                    DataType = typeof(Rectangle[]),
+                    Value = new Rectangle[]
+                   {
+                        new Rectangle(0, 26, 66, 96),
+                        new Rectangle(95, 27, 65, 95),
+                        new Rectangle(55, 94, 8, 92),
+                        new Rectangle(97, 94, 8, 92),
+                        new Rectangle(0, 154, 64, 32),
+                        new Rectangle(96, 154, 64, 32)
+                   },
+                    Hidden = true
+                });
+
+                var entryPointProp = properties.FirstOrDefault(p => p.PropertyName == "entryPoints");
+                if (entryPointProp != null)
+                    entryPointProp.Value = new Rectangle[]
+                    {
+                       new Rectangle(64, 146, 32, 40)
+                    };
+
+                var episodeProp = properties.FirstOrDefault(p => p.PropertyName == "episode");
+                if (episodeProp != null) episodeProp.Value = GeneralGameConstants.Episodes.EPISODE_6;
+
+                properties.Add(new MapMakerObjectProperty()
+                {
+                    PropertyName = "foregroundAreas",
+                    DisplayName = "Foreground Areas:",
+                    DataType = typeof(Rectangle[]),
+                    Value = new Rectangle[]
+                      {
+                         new Rectangle(0, 0, 160, 92)
+                      },
+                    Hidden = true
+                });
+
+                properties.Add(new MapMakerObjectProperty()
+                {
+                    PropertyName = "removableHitboxes",
+                    Hidden = true,
+                    DataType = typeof(Rectangle[]),
+                    Value = new Rectangle[]
+                    {
+                        new Rectangle(64, 122, 32, 24)
+                    }
+                });
+
+                obj = new MapMakerObject(typeof(HitBoxRemovingWorldMapLevel),
+                    file, false, properties.ToArray());
+            }
 
             return obj;
         }
